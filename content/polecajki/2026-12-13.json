@@ -8,7 +8,17 @@
       "where": "Prime Video",
       "genre": "komedia akcji",
       "why": "Od 02.12. Świąteczny skok po skradziony worek Mikołaja, z Alanem Ritchsonem i Arnoldem Schwarzeneggerem.",
-      "url": "https://rozrywka.spidersweb.pl/amazon-prime-video-grudzien-2026-nowosci-premiery-filmy-seriale-maxton-hall-3-diabelska-godzina"
+      "url": "https://rozrywka.spidersweb.pl/amazon-prime-video-grudzien-2026-nowosci-premiery-filmy-seriale-maxton-hall-3-diabelska-godzina",
+      "description": "Obrażony elf kradnie Świętemu Mikołajowi magiczny worek, przez co święta stają pod znakiem zapytania. Mikołaj sięga po listę niegrzecznych i werbuje z niej doświadczonego złodzieja Vance'a. Razem z elfami, reniferami i ekipą specjalistów od włamań planują nietypowy skok, który ma uratować Boże Narodzenie.",
+      "filmweb": {
+        "rating": 5.3,
+        "votes": 3381,
+        "url": "https://www.filmweb.pl/film/The+Man+with+the+Bag-2026-10101028"
+      },
+      "image": "https://fwcdn.pl/fpo/10/28/10101028/8270653.3.jpg",
+      "trailer": {
+        "youtubeId": "JfZ7rKknJBo"
+      }
     },
     {
       "title": "Zły dzień",
@@ -16,21 +26,51 @@
       "where": "Netflix",
       "genre": "komedia akcji",
       "why": "Od 11.12. Nowa komedia akcji z Cameron Diaz w roli głównej.",
-      "url": "https://hdtvpolska.com/netflix-nowosci-grudzien-2026-premiery-filmy-seriale/"
+      "url": "https://hdtvpolska.com/netflix-nowosci-grudzien-2026-premiery-filmy-seriale/",
+      "description": "Samotna matka obiecuje młodszej córce, że zjawi się na jej meczu piłkarskim. Tego samego dnia musi jednak zawieźć ojca na dializę i odeprzeć oskarżenie o oszustwo bankowe, a kolejne przeszkody tylko się piętrzą. Zwykła obietnica zamienia się w szaloną gonitwę przez najgorszy dzień jej życia.",
+      "filmweb": {
+        "rating": 5.5,
+        "votes": 522,
+        "url": "https://www.filmweb.pl/film/Z%C5%82y+dzie%C5%84-2026-10135645"
+      },
+      "image": "https://fwcdn.pl/fpo/56/45/10135645/8286779.3.jpg",
+      "trailer": {
+        "youtubeId": "m_F0Mabj28Y"
+      }
     },
     {
       "title": "Constantine",
       "kind": "Film",
       "where": "HBO Max",
       "why": "Od 11.12. Keanu Reeves jako detektyw od spraw nadprzyrodzonych w adaptacji komiksu „Hellblazer”.",
-      "url": "https://naekranie.pl/aktualnosci/hbo-max-nowosci-na-1-15-grudzien-2026-cormoran-strike-constantine-1796216695"
+      "url": "https://naekranie.pl/aktualnosci/hbo-max-nowosci-na-1-15-grudzien-2026-cormoran-strike-constantine-1796216695",
+      "description": "John Constantine widzi demony ukrywające się pod ludzką postacią i od lat odsyła je do piekła, licząc na odkupienie własnych win. Gdy policyjna detektyw prosi go o pomoc w wyjaśnieniu śmierci swojej siostry bliźniaczki, oboje trafiają w sam środek ukrytego konfliktu między aniołami a demonami.",
+      "filmweb": {
+        "rating": 7.4,
+        "votes": 251510,
+        "url": "https://www.filmweb.pl/film/Constantine-2005-107101"
+      },
+      "image": "https://fwcdn.pl/fpo/71/01/107101/7115945_1.3.jpg",
+      "trailer": {
+        "youtubeId": "819JCbGfZpg"
+      }
     },
     {
       "title": "13 godzin: Tajna misja w Benghazi",
       "kind": "Film",
       "where": "HBO Max",
       "why": "Od 11.12. Kino wojenne o ataku na amerykańską placówkę dyplomatyczną w Benghazi.",
-      "url": "https://naekranie.pl/aktualnosci/hbo-max-nowosci-na-1-15-grudzien-2026-cormoran-strike-constantine-1796216695"
+      "url": "https://naekranie.pl/aktualnosci/hbo-max-nowosci-na-1-15-grudzien-2026-cormoran-strike-constantine-1796216695",
+      "description": "Rok 2012, libijskie Benghazi. Gdy uzbrojeni napastnicy atakują amerykańską placówkę dyplomatyczną, sześciu byłych żołnierzy pracujących jako ochroniarze rusza na pomoc. Przez długie godziny muszą bronić się przed znacznie liczniejszym przeciwnikiem. Film oparto na prawdziwych wydarzeniach.",
+      "filmweb": {
+        "rating": 7.3,
+        "votes": 42317,
+        "url": "https://www.filmweb.pl/film/13+godzin%3A+Tajna+misja+w+Benghazi-2016-732993"
+      },
+      "image": "https://fwcdn.pl/fpo/29/93/732993/7762550_1.3.jpg",
+      "trailer": {
+        "youtubeId": "4CJBuUwd0Os"
+      }
     },
     {
       "title": "Złap mnie, jeśli potrafisz",
@@ -38,7 +78,17 @@
       "where": "HBO Max",
       "genre": "biograficzny",
       "why": "Od 02.12. Spielberg, DiCaprio jako młody fałszerz i Tom Hanks jako ścigający go agent FBI.",
-      "url": "https://naekranie.pl/aktualnosci/hbo-max-nowosci-na-1-15-grudzien-2026-cormoran-strike-constantine-1796216695"
+      "url": "https://naekranie.pl/aktualnosci/hbo-max-nowosci-na-1-15-grudzien-2026-cormoran-strike-constantine-1796216695",
+      "description": "Nastoletni Frank Abagnale Jr. z niezwykłą łatwością podszywa się pod pilota, lekarza i prawnika, a przy okazji fałszuje czeki na ogromne sumy. Jego tropem uparcie podąża agent FBI Carl Hanratty. Między ściganym a ścigającym zaczyna się wieloletnia gra w kotka i myszkę, oparta na prawdziwej historii.",
+      "filmweb": {
+        "rating": 7.9,
+        "votes": 358745,
+        "url": "https://www.filmweb.pl/film/Z%C5%82ap+mnie%2C+je%C5%9Bli+potrafisz-2002-32362"
+      },
+      "image": "https://fwcdn.pl/fpo/23/62/32362/7519166_1.3.jpg",
+      "trailer": {
+        "youtubeId": "s-7pyIxz8Qg"
+      }
     },
     {
       "title": "Monachium",
@@ -46,21 +96,43 @@
       "where": "HBO Max",
       "genre": "dramat",
       "why": "Od 02.12. Thriller Spielberga o agentach Mossadu tropiących odpowiedzialnych za zamach na igrzyskach w 1972 roku.",
-      "url": "https://naekranie.pl/aktualnosci/hbo-max-nowosci-na-1-15-grudzien-2026-cormoran-strike-constantine-1796216695"
+      "url": "https://naekranie.pl/aktualnosci/hbo-max-nowosci-na-1-15-grudzien-2026-cormoran-strike-constantine-1796216695",
+      "description": "Po zamachu na izraelskich sportowców podczas igrzysk olimpijskich w Monachium w 1972 roku Mosad powołuje tajny zespół. Ma on odnaleźć i zlikwidować osoby uznane za odpowiedzialne za atak. Dowodzący grupą Avner coraz mocniej odczuwa, jaką cenę on i jego ludzie płacą za tę misję.",
+      "filmweb": {
+        "rating": 7.4,
+        "votes": 59220,
+        "url": "https://www.filmweb.pl/film/Monachium-2005-181198"
+      },
+      "image": "https://fwcdn.pl/fpo/11/98/181198/7106226_2.3.jpg",
+      "trailer": {
+        "youtubeId": "MFLFXfnvbg4"
+      }
     },
     {
       "title": "Saga Zmierzch",
       "kind": "Film",
       "where": "Prime Video",
       "why": "Od 02.12. Wszystkie części wampirzej serii trafiły do biblioteki naraz.",
-      "url": "https://naekranie.pl/aktualnosci/amazon-prime-video-nowosci-na-grudzien-2026-facet-z-workiem-maxton-hall-1796040388"
+      "url": "https://naekranie.pl/aktualnosci/amazon-prime-video-nowosci-na-grudzien-2026-facet-z-workiem-maxton-hall-1796040388",
+      "description": "Nieśmiała nastolatka Bella Swan przeprowadza się do deszczowego miasteczka Forks i poznaje w szkole tajemniczego Edwarda Cullena. Okazuje się, że chłopak jest wampirem, a rodzące się między nimi uczucie wystawia Bellę na niebezpieczeństwo. Tak zaczyna się historia, którą rozwijają kolejne części serii.",
+      "image": "https://fwcdn.pl/fpo/24/41/462441/7210352_1.3.jpg"
     },
     {
       "title": "Kill Bill",
       "kind": "Film",
       "where": "Prime Video",
       "why": "Od 02.12. Obie części filmu Quentina Tarantino dostępne w bibliotece.",
-      "url": "https://naekranie.pl/aktualnosci/amazon-prime-video-nowosci-na-grudzien-2026-facet-z-workiem-maxton-hall-1796040388"
+      "url": "https://naekranie.pl/aktualnosci/amazon-prime-video-nowosci-na-grudzien-2026-facet-z-workiem-maxton-hall-1796040388",
+      "description": "Była płatna zabójczyni zostaje postrzelona w dniu własnego ślubu przez dawnego szefa i jego ludzi. Po czterech latach budzi się ze śpiączki i układa listę osób, na których zamierza się zemścić. Na jej końcu znajduje się Bill.",
+      "filmweb": {
+        "rating": 7.4,
+        "votes": 393085,
+        "url": "https://www.filmweb.pl/film/Kill+Bill-2003-33200"
+      },
+      "image": "https://fwcdn.pl/fpo/32/00/33200/6900531_1.3.jpg",
+      "trailer": {
+        "youtubeId": "RvUQqdKoM_k"
+      }
     },
     {
       "pick": true,
@@ -69,14 +141,34 @@
       "where": "Netflix",
       "genre": "dramat więzienny",
       "why": "Od 09.12. Polski serial inspirowany prawdziwymi wydarzeniami, z Borysem Szycem i Filipem Pławiakiem.",
-      "url": "https://www.serialowa.pl/659830/netflix-premiery-grudzien-2026/"
+      "url": "https://www.serialowa.pl/659830/netflix-premiery-grudzien-2026/",
+      "description": "Polska, rok 1989. Dawni więźniowie polityczni wchodzą do władzy, a osadzeni w zakładach karnych zaczynają domagać się amnestii także dla siebie. Reagan i Janek, kiedyś koledzy z celi, stoją teraz po przeciwnych stronach muru i próbują nie dopuścić do rozlewu krwi. Serial jest inspirowany prawdziwymi wydarzeniami.",
+      "filmweb": {
+        "rating": 7.7,
+        "votes": 957,
+        "url": "https://www.filmweb.pl/serial/Bunt-2026-10102249"
+      },
+      "image": "https://fwcdn.pl/fpo/22/49/10102249/8286105.3.jpg",
+      "trailer": {
+        "youtubeId": "jm0R_ufFl90"
+      }
     },
     {
       "title": "Duma i uprzedzenie",
       "kind": "Serial",
       "where": "Netflix",
       "why": "Od 03.12. Nowa miniserialowa adaptacja Jane Austen z Emmą Corrin i Jackiem Lowdenem.",
-      "url": "https://www.serialowa.pl/659830/netflix-premiery-grudzien-2026/"
+      "url": "https://www.serialowa.pl/659830/netflix-premiery-grudzien-2026/",
+      "description": "W sąsiedztwie rodziny Bennetów pojawiają się zamożni kawalerowie, co wywraca życie pięciu sióstr do góry nogami. Jane zbliża się do sympatycznego pana Bingleya, a Elizabeth od pierwszego spotkania ściera się z jego wyniosłym przyjacielem, panem Darcym. Sześcioodcinkowa adaptacja powieści Jane Austen.",
+      "filmweb": {
+        "rating": 5.9,
+        "votes": 1079,
+        "url": "https://www.filmweb.pl/serial/Duma+i+uprzedzenie-2026-10078749"
+      },
+      "image": "https://fwcdn.pl/fpo/87/49/10078749/8275569_1.3.jpg",
+      "trailer": {
+        "youtubeId": "2W7NTFpgGBs"
+      }
     },
     {
       "title": "Trinity",
@@ -84,7 +176,17 @@
       "where": "Netflix",
       "genre": "thriller",
       "why": "Od 01.12. Brytyjski thriller Jeda Mercurio o oficerce marynarki i sekretarzu obrony, z Gugu Mbathą-Raw i Richardem Maddenem.",
-      "url": "https://www.serialowa.pl/659830/netflix-premiery-grudzien-2026/"
+      "url": "https://www.serialowa.pl/659830/netflix-premiery-grudzien-2026/",
+      "description": "Komandor Katherine Decker, zastępczyni dowódcy atomowego okrętu podwodnego, trafia w sam środek kryzysu po incydencie, który omal nie skończył się odpaleniem broni jądrowej. Jej drogi krzyżują się z nowym, charyzmatycznym sekretarzem obrony USA, z którym łączy ją coraz bliższa relacja. Gdy na jaw wychodzi istnienie tajnego programu „Trinity”, Decker musi rozstrzygnąć, komu może ufać.",
+      "filmweb": {
+        "rating": 4.8,
+        "votes": 863,
+        "url": "https://www.filmweb.pl/serial/Trinity-2026-10087146"
+      },
+      "image": "https://fwcdn.pl/fpo/71/46/10087146/8283896.3.jpg",
+      "trailer": {
+        "youtubeId": "b6CQ38mBz-E"
+      }
     },
     {
       "title": "Morderstwo JonBenét Ramsey",
@@ -92,7 +194,17 @@
       "where": "Netflix",
       "genre": "true crime",
       "why": "Od 10.12. Miniserial o głośnej sprawie z lat 90., z Melissą McCarthy i Clive'em Owenem jako rodzicami.",
-      "url": "https://www.serialowa.pl/659830/netflix-premiery-grudzien-2026/"
+      "url": "https://www.serialowa.pl/659830/netflix-premiery-grudzien-2026/",
+      "description": "Fabularny miniserial o jednej z najgłośniejszych nierozwiązanych spraw kryminalnych w USA. W Boże Narodzenie 1996 roku w domu zamożnej rodziny Ramseyów w Boulder ginie sześcioletnia JonBenét, a jej rodzice, Patsy i John, z dnia na dzień trafiają pod lupę policji i mediów. Serial pokazuje śledztwo oraz to, jak tragedia i publiczne podejrzenia zmieniają życie rodziny.",
+      "filmweb": {
+        "rating": 6.4,
+        "votes": 339,
+        "url": "https://www.filmweb.pl/serial/Morderstwo+JonBen%C3%A9t+Ramsey-2026-10086189"
+      },
+      "image": "https://fwcdn.pl/fpo/61/89/10086189/8286464.3.jpg",
+      "trailer": {
+        "youtubeId": "3cSNBmJxHhg"
+      }
     },
     {
       "title": "Cormoran Strike (sezon 5)",
@@ -100,7 +212,17 @@
       "where": "HBO Max",
       "genre": "kryminał",
       "why": "Od 08.12. Robin przenika do sekty w nowej sprawie duetu Tom Burke i Holliday Grainger; na start 1 odcinek z 4.",
-      "url": "https://www.serialowa.pl/660572/hbo-max-seriale-premiery-grudzien-2026/"
+      "url": "https://www.serialowa.pl/660572/hbo-max-seriale-premiery-grudzien-2026/",
+      "description": "Brytyjski serial kryminalny na podstawie powieści Roberta Galbraitha o prywatnym detektywie Cormoranie Strike'u, weteranie wojennym, i jego wspólniczce Robin Ellacott. W nowej serii „The Running Grave” para przyjmuje zlecenie od rodziców, których syn zerwał kontakt z bliskimi po wstąpieniu do tajemniczego kościoła o cechach sekty. Żeby zdobyć dowody przeciwko organizacji, detektywi muszą przyjrzeć się jej od środka.",
+      "filmweb": {
+        "rating": 7.2,
+        "votes": 6697,
+        "url": "https://www.filmweb.pl/serial/Cormoran+Strike-2017-783794"
+      },
+      "image": "https://fwcdn.pl/fpo/37/94/783794/7845236_1.3.jpg",
+      "trailer": {
+        "youtubeId": "3fr1pHrgL_A"
+      }
     },
     {
       "title": "Maxton Hall (sezon 3)",
@@ -108,7 +230,17 @@
       "where": "Prime Video",
       "genre": "dramat",
       "why": "Od 09.12. Finałowy sezon niemieckiego hitu o Ruby i Jamesie, oparty na trzecim tomie Mony Kasten.",
-      "url": "https://rozrywka.spidersweb.pl/amazon-prime-video-grudzien-2026-nowosci-premiery-filmy-seriale-maxton-hall-3-diabelska-godzina"
+      "url": "https://rozrywka.spidersweb.pl/amazon-prime-video-grudzien-2026-nowosci-premiery-filmy-seriale-maxton-hall-3-diabelska-godzina",
+      "description": "Niemiecki serial młodzieżowy na podstawie powieści Mony Kasten o Ruby Bell, stypendystce elitarnej szkoły Maxton Hall, i Jamesie Beauforcie, dziedzicu fortuny, których dzieli niemal wszystko. W trzecim, finałowym sezonie marzenie Ruby o studiach w Oksfordzie staje pod znakiem zapytania przez poważne oskarżenie, a James próbuje dowieść jej niewinności.",
+      "filmweb": {
+        "rating": 7.1,
+        "votes": 6141,
+        "url": "https://www.filmweb.pl/serial/Maxton+Hall+Dwa+%C5%9Bwiaty-2024-10048705"
+      },
+      "image": "https://fwcdn.pl/fpo/87/05/10048705/8270061.3.jpg",
+      "trailer": {
+        "youtubeId": "vPAoANfZ-ps"
+      }
     },
     {
       "title": "Diabelska godzina (sezon 3)",
@@ -116,7 +248,14 @@
       "where": "Prime Video",
       "genre": "thriller",
       "why": "Od 04.12. Jessica Raine i Peter Capaldi wspólnie tropią zabójcę w finałowej odsłonie serii.",
-      "url": "https://rozrywka.spidersweb.pl/amazon-prime-video-grudzien-2026-nowosci-premiery-filmy-seriale-maxton-hall-3-diabelska-godzina"
+      "url": "https://rozrywka.spidersweb.pl/amazon-prime-video-grudzien-2026-nowosci-premiery-filmy-seriale-maxton-hall-3-diabelska-godzina",
+      "description": "Brytyjski thriller psychologiczny o Lucy Chambers, która każdej nocy budzi się dokładnie o 3:33, oraz o tajemniczym Gideonie Shepherdzie, powiązanym z serią brutalnych zbrodni. W trzecim, finałowym sezonie Lucy zaczyna odzyskiwać wspomnienia ze swoich poprzednich żyć. Razem z dawnym przeciwnikiem próbuje wytropić mordercę dzieci, który wymykał się jej wielokrotnie.",
+      "filmweb": {
+        "rating": 7.2,
+        "votes": 4922,
+        "url": "https://www.filmweb.pl/serial/Diabelska+godzina-2022-870422"
+      },
+      "image": "https://fwcdn.pl/fpo/04/22/870422/8032801_1.3.jpg"
     },
     {
       "title": "Małpi biznes (sezon 2)",
@@ -124,7 +263,17 @@
       "where": "Apple TV",
       "genre": "komedia kryminalna",
       "why": "Od 02.12. Vince Vaughn wraca jako Andrew Yancy i pakuje się w wojnę gangów na Florydzie; odcinki co tydzień.",
-      "url": "https://www.serialowa.pl/660114/apple-tv-grudzien-2026-premiery-nowosci/"
+      "url": "https://www.serialowa.pl/660114/apple-tv-grudzien-2026-premiery-nowosci/",
+      "description": "Komedia kryminalna na podstawie prozy Carla Hiaasena o Andrew Yancym, byłym detektywie z Florydy, który ma talent do pakowania się w kłopoty. W drugim sezonie Yancy jest świadkiem morderstwa i zostaje przydzielony do śledztwa razem z księgową śledczą, co wciąga go w konflikt rywalizujących grup przestępczych.",
+      "filmweb": {
+        "rating": 6.7,
+        "votes": 1528,
+        "url": "https://www.filmweb.pl/serial/Ma%C5%82pi+biznes-2024-10037961"
+      },
+      "image": "https://fwcdn.pl/fpo/79/61/10037961/8137668.3.jpg",
+      "trailer": {
+        "youtubeId": "9ZiePpwIlAE"
+      }
     },
     {
       "title": "Timberlake",
@@ -132,7 +281,17 @@
       "where": "Apple TV",
       "genre": "dokument",
       "why": "Od 11.12. Czteroodcinkowy dokument o trzech dekadach kariery Justina Timberlake'a; na start 2 odcinki.",
-      "url": "https://www.serialowa.pl/660114/apple-tv-grudzien-2026-premiery-nowosci/"
+      "url": "https://www.serialowa.pl/660114/apple-tv-grudzien-2026-premiery-nowosci/",
+      "description": "Czteroodcinkowy serial dokumentalny, w którym Justin Timberlake opowiada o trzech dekadach swojej kariery. Materiały archiwalne przeplatają się z rozmowami z rodziną, przyjaciółmi i współpracownikami. Artysta wraca zarówno do sukcesów, jak i do głośnych kontrowersji.",
+      "filmweb": {
+        "rating": 5.6,
+        "votes": 16,
+        "url": "https://www.filmweb.pl/serial/Timberlake-2026-10139894"
+      },
+      "image": "https://fwcdn.pl/fpo/98/94/10139894/8281481.3.jpg",
+      "trailer": {
+        "youtubeId": "sDMNuKvCXOc"
+      }
     },
     {
       "title": "Święty klejnot",
@@ -140,7 +299,17 @@
       "where": "Prime Video",
       "genre": "historyczny",
       "why": "Od 05.12. Koreańska produkcja kostiumowa o wyprawie wojowników po relikwię w XIII-wiecznym Goryeo.",
-      "url": "https://naekranie.pl/aktualnosci/amazon-prime-video-nowosci-na-grudzien-2026-facet-z-workiem-maxton-hall-1796040388"
+      "url": "https://naekranie.pl/aktualnosci/amazon-prime-video-nowosci-na-grudzien-2026-facet-z-workiem-maxton-hall-1796040388",
+      "description": "Koreański serial historyczny osadzony w 1258 roku, pod koniec niemal trzydziestoletniej wojny Goryeo z Mongołami. Gdy królestwo stoi na skraju upadku, oddział elitarnych wojowników pod wodzą młodego Baek Gyeola wyrusza przez terytorium wroga, by odzyskać klejnot Awalokiteśwary, relikwię, która ma chronić kraj.",
+      "filmweb": {
+        "rating": 5.6,
+        "votes": 10,
+        "url": "https://www.filmweb.pl/serial/%C5%9Awi%C4%99ty+klejnot-2026-10089674"
+      },
+      "image": "https://fwcdn.pl/fpo/96/74/10089674/8267103.3.jpg",
+      "trailer": {
+        "youtubeId": "7tcOmzjf2m0"
+      }
     },
     {
       "title": "Wiklinowy mąż",
@@ -148,7 +317,17 @@
       "where": "Kino",
       "genre": "komedia romantyczna",
       "why": "Od 11.12. Olivia Colman jako rybaczka, która zamawia sobie męża z wikliny, a gra go Alexander Skarsgård.",
-      "url": "https://www.rmf.fm/rozrywka/filmy-i-seriale/news,n1027859,nie-tylko-diuna-i-avengers-te-filmy-takze-beda-mialy-premiere-kinowa-w-grudniu.html"
+      "url": "https://www.rmf.fm/rozrywka/filmy-i-seriale/news,n1027859,nie-tylko-diuna-i-avengers-te-filmy-takze-beda-mialy-premiere-kinowa-w-grudniu.html",
+      "description": "W małej nadmorskiej wiosce samotna rybaczka ma dość docinków sąsiadów z powodu braku męża. Zamawia więc u miejscowego wikliniarza męża uplecionego z wikliny, a ten ożywa i okazuje się kimś znacznie bardziej niezwykłym, niż ktokolwiek przypuszczał. Jego obecność budzi we wsi zazdrość i fascynację.",
+      "filmweb": {
+        "rating": 6.7,
+        "votes": 1163,
+        "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008"
+      },
+      "image": "https://fwcdn.pl/fpo/80/08/10108008/8279451.3.jpg",
+      "trailer": {
+        "youtubeId": "RChp6-h7ze0"
+      }
     },
     {
       "title": "Behemot!",
@@ -156,7 +335,17 @@
       "where": "Kino",
       "genre": "dramat",
       "why": "Od 04.12. Pedro Pascal jako wiolonczelista wracający po latach do rodzinnego miasta, w reżyserii Tony'ego Gilroya.",
-      "url": "https://www.rankino.pl/premiery/grudzien-2026"
+      "url": "https://www.rankino.pl/premiery/grudzien-2026",
+      "description": "Alex Serian, utalentowany wiolonczelista, po dwudziestu latach spędzonych w trasie wraca do rodzinnego Los Angeles. Film wyreżyserował Tony Gilroy, a obok Pedro Pascala grają Olivia Wilde i Will Arnett.",
+      "filmweb": {
+        "rating": 6.5,
+        "votes": 1518,
+        "url": "https://www.filmweb.pl/film/Behemot-2026-10091549"
+      },
+      "image": "https://fwcdn.pl/fpo/15/49/10091549/8274417.3.jpg",
+      "trailer": {
+        "youtubeId": "LH6Ddczl4XE"
+      }
     },
     {
       "title": "Dzika noc 2",
@@ -164,7 +353,17 @@
       "where": "Kino",
       "genre": "komedia akcji",
       "why": "Od 04.12. David Harbour znów jako Święty Mikołaj, który rozdaje ciosy zamiast prezentów.",
-      "url": "https://www.rankino.pl/premiery/grudzien-2026"
+      "url": "https://www.rankino.pl/premiery/grudzien-2026",
+      "description": "Zgorzkniały Święty Mikołaj, który potrafi walczyć jak mało kto, znów musi sięgnąć po swoje umiejętności. Tym razem staje naprzeciw bezwzględnego gangstera terroryzującego sprzedawców w centrum handlowym Silver Bell. Gdy czas zaczyna się kończyć, wzywa na pomoc panią Mikołajową.",
+      "filmweb": {
+        "rating": 6.3,
+        "votes": 786,
+        "url": "https://www.filmweb.pl/film/Dzika+noc+2-2026-10088876"
+      },
+      "image": "https://fwcdn.pl/fpo/88/76/10088876/8279224.3.jpg",
+      "trailer": {
+        "youtubeId": "1LPEGB7Y-ZE"
+      }
     },
     {
       "title": "Asteriks i Obeliks: Królestwo Nubii",
@@ -172,7 +371,17 @@
       "where": "Kino",
       "genre": "animacja",
       "why": "Od 04.12. Dla dzieci: odmłodzeni Galowie ruszają do Nubii, w dubbingu Paweł Domagała i Wiktor Zborowski.",
-      "url": "https://www.rankino.pl/premiery/grudzien-2026"
+      "url": "https://www.rankino.pl/premiery/grudzien-2026",
+      "description": "Do kociołka z magicznym napojem Galów przez przypadek trafia eliksir młodości i większość mieszkańców wioski zamienia się w dzieci. Osada staje się łatwym celem dla Rzymian. Asteriks i Obeliks wyruszają do dalekiej Nubii po nasiono baobabu potrzebne do antidotum.",
+      "filmweb": {
+        "rating": 6.6,
+        "votes": 447,
+        "url": "https://www.filmweb.pl/film/Asteriks+i+Obeliks:+Kr%C3%B3lestwo+Nubii-2026-10053410"
+      },
+      "image": "https://fwcdn.pl/fpo/34/10/10053410/8271988.3.jpg",
+      "trailer": {
+        "youtubeId": "0S5foqi9y40"
+      }
     },
     {
       "title": "Narodzenie Króla. Zero A.D.",
@@ -180,7 +389,17 @@
       "where": "Kino",
       "genre": "dramat",
       "why": "Od 04.12. Biblijna opowieść Alejandro Monteverde z Jimem Caviezelem jako Herodem.",
-      "url": "https://www.rankino.pl/premiery/grudzien-2026"
+      "url": "https://www.rankino.pl/premiery/grudzien-2026",
+      "description": "W Betlejem przychodzi na świat dziecko, w którym król Herod widzi zapowiadanego nowego władcę Judei. Rozkazuje więc zabić wszystkich nowo narodzonych chłopców. Maria i Józef uciekają z niemowlęciem przed żołnierzami przeczesującymi okolicę.",
+      "filmweb": {
+        "rating": 6.3,
+        "votes": 218,
+        "url": "https://www.filmweb.pl/film/Narodzenie+Kr%C3%B3la.+Zero+A.D.-2026-10085610"
+      },
+      "image": "https://fwcdn.pl/fpo/56/10/10085610/8265741.3.jpg",
+      "trailer": {
+        "youtubeId": "mA9UattSrnI"
+      }
     },
     {
       "title": "Buddy",
@@ -188,7 +407,17 @@
       "where": "Kino",
       "genre": "horror komediowy",
       "why": "Od 04.12. Horror z humorem Caspera Kelly'ego, pokazywany wcześniej na Sundance.",
-      "url": "https://www.rankino.pl/premiery/grudzien-2026"
+      "url": "https://www.rankino.pl/premiery/grudzien-2026",
+      "description": "W kolorowym świecie programu telewizyjnego dla dzieci grupką maluchów opiekuje się pluszowy jednorożec Buddy. Dni mijają im na śpiewaniu, tańcach i zabawie, dopóki jedno z dzieci nie odmawia udziału w kolejnej grze. Wtedy spod wesołej powierzchni zaczyna wyłaniać się coś mrocznego.",
+      "filmweb": {
+        "rating": 6.2,
+        "votes": 3787,
+        "url": "https://www.filmweb.pl/film/Buddy-2026-10112372"
+      },
+      "image": "https://fwcdn.pl/fpo/23/72/10112372/8277684.3.jpg",
+      "trailer": {
+        "youtubeId": "UW38SsZPfzY"
+      }
     },
     {
       "title": "Holiday",
@@ -196,15 +425,35 @@
       "where": "Kino",
       "genre": "komedia romantyczna",
       "why": "Od 11.12. Świąteczny klasyk Nancy Meyers z Cameron Diaz i Kate Winslet wraca na ekrany na 20-lecie.",
-      "url": "https://www.rankino.pl/premiery/grudzien-2026"
+      "url": "https://www.rankino.pl/premiery/grudzien-2026",
+      "description": "Iris z Anglii i Amanda z Los Angeles nie znają się, ale obie mają za sobą sercowe rozczarowania. Poznają się na stronie do wymiany domów i postanawiają zamienić się mieszkaniami na święta. Jedna trafia do słonecznej Kalifornii, druga do zaśnieżonej angielskiej wsi, gdzie każda poznaje kogoś nowego.",
+      "filmweb": {
+        "rating": 7.2,
+        "votes": 214995,
+        "url": "https://www.filmweb.pl/film/Holiday-2006-261979"
+      },
+      "image": "https://fwcdn.pl/fpo/19/79/261979/7533463_2.3.jpg",
+      "trailer": {
+        "youtubeId": "TDMP0j_aLEI"
+      }
     },
     {
-      "title": "Chmurka i burza",
+      "title": "Chmurka i Burza",
       "kind": "Film",
       "where": "Kino",
       "genre": "animacja",
       "why": "Od 04.12. Polska animacja dla najmłodszych o dwóch psich siostrach.",
-      "url": "https://www.rankino.pl/premiery/grudzien-2026"
+      "url": "https://www.rankino.pl/premiery/grudzien-2026",
+      "description": "Chmurka i Burza to dwie psie siostry, które różnią się wyglądem i charakterem, ale z równym zapałem poznają świat. Razem z puchatymi przyjaciółmi codziennie pakują się w nowe przygody, a zwykłe sytuacje zamieniają się w zabawne perypetie.",
+      "filmweb": {
+        "rating": 4.7,
+        "votes": 29,
+        "url": "https://www.filmweb.pl/film/Chmurka+i+Burza-2026-10130202"
+      },
+      "image": "https://fwcdn.pl/fpo/02/02/10130202/8276532.3.jpg",
+      "trailer": {
+        "youtubeId": "YxWjIjMGhqw"
+      }
     },
     {
       "title": "Mój pies Barry",
@@ -212,7 +461,17 @@
       "where": "Kino",
       "genre": "familijny",
       "why": "Od 04.12. Przygoda chłopca i bernardyna w szwajcarskich Alpach.",
-      "url": "https://www.rankino.pl/premiery/grudzien-2026"
+      "url": "https://www.rankino.pl/premiery/grudzien-2026",
+      "description": "Barry przychodzi na świat jako najsłabszy szczeniak w miocie i ma niewielkie szanse na przeżycie. Ratuje go chłopiec o imieniu Georg, który potajemnie wychowuje psa w szwajcarskich Alpach. Kiedy pojawia się groźba, że zostaną rozdzieleni, Georg musi przeciwstawić się surowym zasadom, którym podlega.",
+      "filmweb": {
+        "rating": 6.7,
+        "votes": 54,
+        "url": "https://www.filmweb.pl/film/M%C3%B3j+pies+Barry-2026-10118901"
+      },
+      "image": "https://fwcdn.pl/fpo/89/01/10118901/8268355.3.jpg",
+      "trailer": {
+        "youtubeId": "gWNVkGIZB1k"
+      }
     },
     {
       "title": "Sekrety i kłamstwa",
@@ -220,7 +479,14 @@
       "where": "Kino",
       "genre": "dramat",
       "why": "Od 04.12. Wznowienie nagrodzonego Złotą Palmą dramatu Mike'a Leigh z 1996 roku.",
-      "url": "https://www.rankino.pl/premiery/grudzien-2026"
+      "url": "https://www.rankino.pl/premiery/grudzien-2026",
+      "description": "Hortense, młoda czarnoskóra optometrystka z Londynu, po śmierci przybranej matki postanawia odszukać kobietę, która ją urodziła. Trafia na Cynthię, robotnicę z fabryki mieszkającą z dorosłą córką w zaniedbanym domu. Cynthia z oporami zgadza się na spotkanie.",
+      "filmweb": {
+        "rating": 7.7,
+        "votes": 10028,
+        "url": "https://www.filmweb.pl/film/Sekrety+i+k%C5%82amstwa-1996-701"
+      },
+      "image": "https://fwcdn.pl/fpo/07/01/701/8277702.3.jpg"
     }
   ]
 }
