@@ -2,6 +2,7 @@
 import { ref, computed, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import Icon from '../components/Icon.vue';
+import NavBar from '../components/NavBar.vue';
 import { getEdition, sectionColor } from '../data.js';
 
 const route = useRoute();
@@ -50,25 +51,21 @@ watch(date, async () => {
 
 <template>
   <div class="reader">
-    <div class="progress" aria-hidden="true"><div :style="{ width: progress + '%', background: color }"></div></div>
-    <main class="screen" style="gap: 24px; padding-bottom: calc(var(--safe-bottom) + 110px)">
-      <div class="topbar">
-        <router-link :to="`/prasowka/${date}`" class="icon-btn" aria-label="Wróć do wydania"><Icon name="back" /></router-link>
-        <div class="top-actions">
-          <button class="icon-btn" style="width: auto; padding: 0 14px; font-weight: 600" :aria-pressed="big" aria-label="Większa czcionka" @click="toggleSize">Aa</button>
-          <button class="icon-btn" aria-label="Udostępnij" @click="share"><Icon name="share" /></button>
-        </div>
-      </div>
+    <NavBar :title="section ? section.name : 'Wydanie'" :back="`/prasowka/${date}`" back-label="Wróć do wydania">
+      <template #right>
+        <button class="nav-btn" :aria-pressed="big" aria-label="Większa czcionka" @click="toggleSize">Aa</button>
+        <button class="nav-btn" aria-label="Udostępnij" @click="share"><Icon name="share" /></button>
+      </template>
+      <template #bottom><div class="progress" aria-hidden="true"><div :style="{ width: progress + '%', background: color }"></div></div></template>
+    </NavBar>
+    <main class="screen" style="gap: 20px; padding-bottom: calc(var(--safe-bottom) + 110px)">
 
       <p v-if="error" class="state" role="alert">{{ error }}</p>
 
       <template v-if="section && item">
-        <div style="display: flex; align-items: baseline; justify-content: space-between; gap: 12px">
-          <h1 class="display" style="font-size: 44px; display: flex; align-items: center; gap: 12px">
-            <span class="dot" :style="{ width: '14px', height: '14px', borderRadius: '7px', background: color }"></span>{{ section.name }}
-          </h1>
-          <span style="font-size: 14px; color: var(--muted); white-space: nowrap">{{ i + 1 }} z {{ section.items.length }}</span>
-        </div>
+        <p style="margin: 0; display: flex; align-items: center; gap: 8px; font-size: 14px; color: var(--muted)">
+          <span class="dot" :style="{ background: color }"></span>Wiadomość {{ i + 1 }} z {{ section.items.length }}
+        </p>
 
         <article class="article" style="display: flex; flex-direction: column; gap: 14px">
           <h2>{{ item.title }}</h2>

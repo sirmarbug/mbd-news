@@ -1,5 +1,6 @@
 <script setup>
 import Icon from '../components/Icon.vue';
+import NavBar from '../components/NavBar.vue';
 import { theme } from '../theme.js';
 
 const version = __APP_VERSION__;
@@ -15,10 +16,8 @@ const options = [
 </script>
 
 <template>
-  <main class="screen" style="min-height: 100dvh">
-    <header class="navbar">
-      <h1>Ustawienia</h1>
-    </header>
+  <NavBar title="Ustawienia" />
+  <main class="screen" style="min-height: calc(100dvh - 53px - var(--safe-top))">
 
     <section class="group" aria-labelledby="theme-heading">
       <h2 id="theme-heading">Motyw</h2>

@@ -2,6 +2,7 @@
 import { ref, computed, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import Icon from '../components/Icon.vue';
+import NavBar from '../components/NavBar.vue';
 import { getIndex, getEdition, weekday, longDate } from '../data.js';
 
 const route = useRoute();
@@ -11,6 +12,7 @@ const error = ref('');
 const filter = ref('Wszystko');
 
 const date = computed(() => route.params.date || index.value?.polecajki?.[0]?.date);
+const isLatest = computed(() => !route.params.date || route.params.date === index.value?.polecajki?.[0]?.date);
 const items = computed(() => edition.value?.items || []);
 const pick = computed(() => items.value.find((x) => x.pick) || items.value[0]);
 const places = computed(() => ['Wszystko', ...new Set(items.value.map((x) => x.where))]);
@@ -29,18 +31,17 @@ watch(() => route.params.date, async () => {
 </script>
 
 <template>
+  <NavBar :title="isLatest ? 'Polecajki' : 'Zestawienie'" :back="isLatest ? '' : '/archiwum/polecajki'" back-label="Wróć do archiwum">
+    <template #right><router-link to="/archiwum/polecajki" class="nav-btn" aria-label="Archiwum polecajek"><Icon name="calendar" /></router-link></template>
+  </NavBar>
   <main class="screen" style="gap: 20px">
-    <div class="topbar">
-      <span style="font-size: 17px; font-weight: 700">Polecajki</span>
-      <router-link to="/archiwum/polecajki" class="pill"><Icon name="calendar" />Archiwum</router-link>
-    </div>
 
     <p v-if="error" class="state" role="alert">{{ error }}</p>
     <p v-else-if="index && !date" class="state">Pierwsze polecajki pojawią się w piątek o 16:00.</p>
 
     <template v-if="edition">
       <header>
-        <h1 class="display" style="font-size: clamp(48px, 14vw, 64px)">Na weekend</h1>
+        <h2 class="display" style="font-size: clamp(48px, 14vw, 64px)">Na weekend</h2>
         <p class="subtitle">Wszystko dostępne najpóźniej do: {{ weekday(edition.validUntil || date).toLowerCase() }}, {{ longDate(edition.validUntil || date) }}</p>
       </header>
 

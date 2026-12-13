@@ -1,7 +1,7 @@
 <script setup>
 import { ref, onMounted } from 'vue';
 import Icon from '../components/Icon.vue';
-import BackButton from '../components/BackButton.vue';
+import NavBar from '../components/NavBar.vue';
 import { getIndex, weekday, dayNum, monthShort } from '../data.js';
 
 const list = ref(null);
@@ -13,12 +13,9 @@ onMounted(async () => {
 </script>
 
 <template>
+  <NavBar title="Archiwum polecajek" back="/polecajki" />
   <main class="screen" style="gap: 18px">
-    <BackButton to="/polecajki" label="Polecajki" />
-    <header>
-      <h1 class="display" style="font-size: 44px">Archiwum polecajek</h1>
-      <p class="subtitle" style="font-size: 14px; line-height: 1.45">Zestawienia z ostatnich 4 tygodni. Nowe w każdy piątek o 16:00.</p>
-    </header>
+    <p class="subtitle" style="margin: 0; font-size: 14px; line-height: 1.45">Zestawienia z ostatnich 4 tygodni. Nowe w każdy piątek o 16:00.</p>
     <p v-if="error" class="state" role="alert">{{ error }}</p>
     <p v-else-if="list && !list.length" class="state">Archiwum jest puste. Pierwsze polecajki pojawią się w piątek o 16:00.</p>
     <div class="archive">

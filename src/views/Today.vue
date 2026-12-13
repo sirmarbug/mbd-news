@@ -2,6 +2,7 @@
 import { ref, computed, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import Icon from '../components/Icon.vue';
+import NavBar from '../components/NavBar.vue';
 import { getIndex, getEdition, sectionColor, weekday, weekdayShort, dayNum, longDate, addDays } from '../data.js';
 
 const route = useRoute();
@@ -11,6 +12,7 @@ const error = ref('');
 
 const latest = computed(() => index.value?.prasowka?.[0]?.date);
 const date = computed(() => route.params.date || latest.value);
+const isLatest = computed(() => !route.params.date || route.params.date === latest.value);
 const available = computed(() => new Set((index.value?.prasowka || []).map((e) => e.date)));
 
 const week = computed(() => {
@@ -40,20 +42,18 @@ watch(() => route.params.date, load, { immediate: true });
 </script>
 
 <template>
+  <NavBar :title="isLatest ? 'Dziś' : 'Wydanie'" :back="isLatest ? '' : '/archiwum/prasowka'" back-label="Wróć do archiwum">
+    <template v-if="isLatest" #left><img class="nav-logo" :src="'favicon.svg'" alt="mbd-news" /></template>
+    <template #right><router-link to="/archiwum/prasowka" class="nav-btn" aria-label="Archiwum prasówki"><Icon name="calendar" /></router-link></template>
+  </NavBar>
   <main class="screen">
-    <div class="topbar">
-      <div class="brand"><img :src="'favicon.svg'" alt="" />mbd-news</div>
-      <div class="top-actions">
-        <router-link to="/archiwum/prasowka" class="pill"><Icon name="calendar" />Archiwum</router-link>
-      </div>
-    </div>
 
     <p v-if="error" class="state" role="alert">{{ error }}</p>
     <p v-else-if="index && !date" class="state">Pierwsze wydanie pojawi się jutro o 5:00.</p>
 
     <template v-if="edition">
       <header>
-        <h1 class="display" style="font-size: clamp(52px, 16vw, 72px)">{{ weekday(date) }},<br />{{ longDate(date) }}</h1>
+        <h2 class="display" style="font-size: clamp(52px, 16vw, 72px)">{{ weekday(date) }},<br />{{ longDate(date) }}</h2>
         <p class="subtitle">
           Wydanie z 5:00<template v-if="edition.readingMinutes">, czytanie ok. {{ edition.readingMinutes }} min</template>
         </p>
