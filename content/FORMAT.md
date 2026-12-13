@@ -64,9 +64,47 @@ Nazwa pliku to data wydania: `RRRR-MM-DD.json`. Resztę robi GitHub Actions.
 - `kind`: `Film` albo `Serial`.
 - `pick: true` ma jeden tytuł: „Wybór tygodnia”.
 
+## Wydarzenia: `content/wydarzenia/RRRR-MM-DD.json` (data poniedziałku)
+
+Tygodniowy przegląd wydarzeń w Kielcach i okolicy, publikowany w niedzielę wieczorem na tydzień od poniedziałku do niedzieli.
+
+```json
+{
+  "date": "2026-12-14",
+  "until": "2026-12-20",
+  "headline": "Jedno zdanie: najważniejsze w tym tygodniu.",
+  "items": [
+    {
+      "pick": true,
+      "title": "Nazwa wydarzenia",
+      "category": "miasto",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "time": "18:00",
+      "place": "Rynek",
+      "town": "Kielce",
+      "price": "wstęp wolny",
+      "description": "1–2 zdania własnymi słowami.",
+      "url": "https://..."
+    }
+  ],
+  "next": [
+    { "title": "…", "category": "kultura", "start": "2026-12-21", "place": "KCK" }
+  ],
+  "sources": [{ "name": "Nazwa źródła", "url": "https://..." }]
+}
+```
+
+- `category`: `miasto`, `kultura`, `sport`, `rodzina`, `targi` albo `okolica` (wszystko poza Kielcami).
+- `start` jest wymagany. `end` podaj tylko przy wydarzeniach trwających kilka dni: trafiają wtedy do grupy „Przez cały tydzień”. Pozostałe są pogrupowane dzień po dniu i posortowane według `time`.
+- Każde wydarzenie z `items` musi wypadać w okresie `date`–`until`. `next` („Zaraz potem”) to 2–4 pozycje z kolejnych dni, opcjonalnie.
+- `time`: `GG:MM` albo `GG:MM–GG:MM`; pomiń, jeśli źródło nie podaje godziny. `town` pomiń dla Kielc.
+- `pick: true` ma najwyżej jedno wydarzenie: trafia na ciemną kartę „Wybór tygodnia”.
+- Pola `time`, `end`, `town`, `price`, `description`, `url`, `next`, `sources` są opcjonalne. Brak pola jest lepszy niż zgadywanie.
+
 ## Przechowywanie
 
-Prasówka: 7 dni. Polecajki: 28 dni. Starsze pliki usuwa workflow `Publikacja` (codziennie po północy i przy każdym pushu).
+Prasówka: 7 dni. Polecajki i wydarzenia: 28 dni.
 
 ## Sprawdzenie przed pushem
 

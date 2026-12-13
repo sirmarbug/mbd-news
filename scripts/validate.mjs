@@ -5,6 +5,8 @@ import { basename } from 'node:path';
 const SECTION_IDS = ['apple', 'nowe-technologie', 'ai', 'gry-wideo', 'motoryzacja', 'nauka', 'pilka-nozna', 'inne'];
 const PLACES = ['Kino', 'Netflix', 'HBO Max', 'Prime Video', 'Apple TV'];
 const KINDS = ['Film', 'Serial'];
+const CATEGORIES = ['miasto', 'kultura', 'sport', 'rodzina', 'targi', 'okolica'];
+const ISO = /^\d{4}-\d{2}-\d{2}$/;
 
 const file = process.argv[2];
 if (!file) { console.error('Podaj ścieżkę pliku.'); process.exit(2); }
@@ -62,8 +64,29 @@ if (file.includes('prasowka')) {
     if (it.description !== undefined && (typeof it.description !== 'string' || !it.description.trim())) err(`${at}: "description" nie może być pusty`);
   }
   if (!errors.length) console.log(`OK: polecajki ${name}, pozycji ${data.items.length}`);
+} else if (file.includes('wydarzenia')) {
+  if (!ISO.test(data.until || '')) err('Brak "until" (ostatni dzień tygodnia) w postaci RRRR-MM-DD');
+  else if (data.until < data.date) err('"until" nie może być wcześniej niż "date"');
+  if (!Array.isArray(data.items) || !data.items.length) err('Brak wydarzeń w "items"');
+  const checkItem = (it, at, inWeek) => {
+    if (!it.title) err(`${at}: brak "title"`);
+    if (!CATEGORIES.includes(it.category)) err(`${at}: "category" musi być jednym z: ${CATEGORIES.join(', ')}`);
+    if (!ISO.test(it.start || '')) err(`${at}: brak "start" w postaci RRRR-MM-DD`);
+    if (it.end !== undefined && (!ISO.test(it.end) || it.end < it.start)) err(`${at}: "end" musi być datą RRRR-MM-DD nie wcześniejszą niż "start"`);
+    if (inWeek && ISO.test(it.start || '') && ((it.end || it.start) < data.date || it.start > data.until)) err(`${at}: wydarzenie nie wypada w tygodniu ${data.date}–${data.until}`);
+    if (!it.place) err(`${at}: brak "place"`);
+    if (it.time !== undefined && !/^\d{1,2}:\d{2}(–\d{1,2}:\d{2})?$/.test(it.time)) err(`${at}: "time" w postaci GG:MM albo GG:MM–GG:MM`);
+    if (it.url !== undefined && !isUrl(it.url)) err(`${at}: "url" musi być adresem http(s)`);
+    if (it.description !== undefined && (typeof it.description !== 'string' || !it.description.trim())) err(`${at}: "description" nie może być pusty`);
+  };
+  (data.items || []).forEach((it, i) => checkItem(it, `Wydarzenie ${i + 1}`, true));
+  (data.next || []).forEach((it, i) => checkItem(it, `Zaraz potem ${i + 1}`, false));
+  const picks = (data.items || []).filter((x) => x.pick).length;
+  if (picks > 1) err(`"pick": true ma ${picks} wydarzeń, dozwolone jedno`);
+  for (const [i, s] of (data.sources || []).entries()) if (!s || !s.name || !isUrl(s.url)) err(`Źródło ${i + 1}: potrzebne "name" i adres http(s)`);
+  if (!errors.length) console.log(`OK: wydarzenia ${name}, pozycji ${data.items.length}${data.next ? `, zaraz potem ${data.next.length}` : ''}`);
 } else {
-  err('Plik musi leżeć w content/prasowka/ albo content/polecajki/');
+  err('Plik musi leżeć w content/prasowka/, content/polecajki/ albo content/wydarzenia/');
 }
 
 if (errors.length) {

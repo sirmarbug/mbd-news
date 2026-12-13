@@ -20,7 +20,7 @@ export default defineConfig({
       manifest: {
         name: 'mbd-news',
         short_name: 'mbd-news',
-        description: 'Codzienna prasówka i weekendowe polecajki filmowe.',
+        description: 'Codzienna prasówka, weekendowe polecajki filmowe i wydarzenia w Kielcach.',
         lang: 'pl',
         start_url: './',
         scope: './',

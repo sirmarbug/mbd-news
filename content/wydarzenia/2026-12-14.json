@@ -1,0 +1,133 @@
+{
+  "date": "2026-12-14",
+  "until": "2026-12-20",
+  "headline": "Cały tydzień jarmark na Rynku, w weekend jarmarki w regionie",
+  "items": [
+    {
+      "pick": true,
+      "title": "Jarmark Świąteczny na Rynku",
+      "category": "miasto",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "place": "Rynek",
+      "description": "Stoiska z rękodziełem i jedzeniem, koło młyńskie, karuzela i zjeżdżalnia. Codziennie po południu na scenie występują m.in. MDK, chóry, Kielecki Teatr Tańca, studenci UJK, a do tego kolędowanie z Radiem Kielce. Godziny według programu na magicznygrudzien.pl.",
+      "price": "wstęp wolny",
+      "url": "https://kielce.eu/pl/aktualnosci/swieta-w-sercu-kielc-nabiora-blasku-przed-nami-magiczny-grudzien-2026.html"
+    },
+    {
+      "title": "Warsztaty świąteczne przy jarmarku",
+      "category": "rodzina",
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "place": "Rynek",
+      "description": "Ozdoby świąteczne z Galerią Winda, eksperymenty Energetycznego Centrum Nauki, zdobienie pierników i darmowe pakowanie prezentów.",
+      "url": "https://kielce.eu/pl/aktualnosci/swieta-w-sercu-kielc-nabiora-blasku-przed-nami-magiczny-grudzien-2026.html"
+    },
+    {
+      "title": "Jarmark bożonarodzeniowy w Busku-Zdroju",
+      "category": "okolica",
+      "start": "2026-12-19",
+      "time": "10:00–14:00",
+      "place": "Plac Zwycięstwa",
+      "town": "Busko-Zdrój",
+      "price": "wstęp wolny",
+      "description": "Ozdoby, regionalne produkty, rękodzieło i świąteczne przysmaki.",
+      "url": "https://infoturystyka.pl/informacje/jarmarki-bozonarodzeniowe-w-swietokrzyskiem-2026-kielce-sandomierz-starachowice-i-inne-miasta"
+    },
+    {
+      "title": "Jarmark i Przegląd Kolęd w Solcu-Zdroju",
+      "category": "okolica",
+      "start": "2026-12-19",
+      "time": "10:00–17:00",
+      "place": "Sala Widowiskowa",
+      "town": "Solec-Zdrój",
+      "description": "Stroiki, lokalne wyroby i domowe wypieki, a do tego Międzygminny Przegląd Kolęd i Pastorałek.",
+      "url": "https://infoturystyka.pl/informacje/jarmarki-bozonarodzeniowe-w-swietokrzyskiem-2026-kielce-sandomierz-starachowice-i-inne-miasta"
+    },
+    {
+      "title": "Rock przy świecach",
+      "category": "kultura",
+      "start": "2026-12-19",
+      "place": "Filharmonia Świętokrzyska",
+      "description": "Rockowe ballady przy świecach. Godzina i bilety na eBilecie.",
+      "url": "https://www.ebilet.pl/miejsce/filharmonia-swietokrzyska-im-oskara-kolberga-w-kielcach"
+    },
+    {
+      "title": "Energa MMTS Kwidzyn – Industria Kielce",
+      "category": "sport",
+      "start": "2026-12-19",
+      "time": "20:15",
+      "place": "mecz wyjazdowy",
+      "town": "Kwidzyn",
+      "description": "Lotto Superliga. Ostatni mecz Industrii w 2026 roku w Hali Legionów odbył się 12 grudnia.",
+      "url": "https://www.kielcehandball.pl/terminarz1"
+    },
+    {
+      "title": "Dzień otwarty w Teatrze Żeromskiego",
+      "category": "rodzina",
+      "start": "2026-12-20",
+      "time": "11:00–13:00",
+      "place": "Teatr im. Stefana Żeromskiego",
+      "price": "wstęp wolny",
+      "description": "Czytanie „Bożego Narodzenia w Bullerbyn”, kolędowanie i warsztaty.",
+      "url": "https://kielce.eu/pl/aktualnosci/swieta-w-sercu-kielc-nabiora-blasku-przed-nami-magiczny-grudzien-2026.html"
+    },
+    {
+      "title": "Kiermasz świąteczny w Tokarni",
+      "category": "okolica",
+      "start": "2026-12-20",
+      "time": "11:00–16:00",
+      "place": "Muzeum Wsi Kieleckiej, Park Etnograficzny",
+      "town": "Tokarnia",
+      "description": "Święty Mikołaj z prezentami dla dzieci, przejażdżki bryczką, kolędowanie na żywo i pieczone jabłka przy ognisku.",
+      "url": "https://infoturystyka.pl/informacje/jarmarki-bozonarodzeniowe-w-swietokrzyskiem-2026-kielce-sandomierz-starachowice-i-inne-miasta"
+    },
+    {
+      "title": "Spotkanie autorskie z Anną Orkisz-Izydorek",
+      "category": "kultura",
+      "start": "2026-12-20",
+      "time": "15:30",
+      "place": "Poczytalnia na dVoRcu",
+      "url": "https://kielce.eu/pl/aktualnosci/swieta-w-sercu-kielc-nabiora-blasku-przed-nami-magiczny-grudzien-2026.html"
+    },
+    {
+      "title": "Betlejemskie Światło Pokoju na finał jarmarku",
+      "category": "miasto",
+      "start": "2026-12-20",
+      "time": "18:00",
+      "place": "Rynek",
+      "description": "Harcerze ZHP przejdą w pochodzie i przekażą mieszkańcom Betlejemskie Światło Pokoju.",
+      "url": "https://kielce.eu/pl/aktualnosci/swieta-w-sercu-kielc-nabiora-blasku-przed-nami-magiczny-grudzien-2026.html"
+    }
+  ],
+  "next": [
+    {
+      "title": "KOMBII – Białe Święta",
+      "category": "kultura",
+      "start": "2026-12-21",
+      "place": "Kieleckie Centrum Kultury",
+      "url": "https://www.ebilet.pl/miejsce/kieleckie-centrum-kultury"
+    },
+    {
+      "title": "Silent Disco na Rynku",
+      "category": "miasto",
+      "start": "2026-12-26",
+      "time": "18:00–22:00",
+      "place": "Rynek"
+    },
+    {
+      "title": "Sylwester pod Gwiazdami z Sarsą",
+      "category": "miasto",
+      "start": "2026-12-31",
+      "time": "22:00",
+      "place": "Rynek"
+    }
+  ],
+  "sources": [
+    { "name": "Miasto Kielce: Magiczny Grudzień 2026", "url": "https://kielce.eu/pl/aktualnosci/swieta-w-sercu-kielc-nabiora-blasku-przed-nami-magiczny-grudzien-2026.html" },
+    { "name": "Infoturystyka: jarmarki w Świętokrzyskiem 2026", "url": "https://infoturystyka.pl/informacje/jarmarki-bozonarodzeniowe-w-swietokrzyskiem-2026-kielce-sandomierz-starachowice-i-inne-miasta" },
+    { "name": "Naszemiasto Kielce: Industria Kielce", "url": "https://kielce.naszemiasto.pl/doping-na-meczu-industria-kielce-piotrkowianin-piotrkow-trybunalski-to-byl-ostatni-w-2026-roku-mecz-w-hali-legionow-tak-kibicowaliscie/ar/c2p2-29607065" },
+    { "name": "eBilet: Filharmonia Świętokrzyska", "url": "https://www.ebilet.pl/miejsce/filharmonia-swietokrzyska-im-oskara-kolberga-w-kielcach" },
+    { "name": "eBilet: Kieleckie Centrum Kultury", "url": "https://www.ebilet.pl/miejsce/kieleckie-centrum-kultury" }
+  ]
+}

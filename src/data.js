@@ -19,6 +19,17 @@ const SECTION_COLORS = {
   gry: '#E0475B', 'gry-wideo': '#E0475B', motoryzacja: '#F0A92E', nauka: '#1FA39A',
   pilka: '#2E9E4F', 'pilka-nozna': '#2E9E4F', inne: '#E2B93B',
 };
+const EVENT_CATEGORIES = {
+  miasto: { name: 'Miasto', color: '#3D5BE0' },
+  kultura: { name: 'Kultura', color: '#7B4DE0' },
+  sport: { name: 'Sport', color: '#2E9E4F' },
+  rodzina: { name: 'Dla rodzin', color: '#E0475B' },
+  targi: { name: 'Targi', color: '#F0A92E' },
+  okolica: { name: 'Okolica', color: '#1FA39A' },
+};
+export const categoryName = (id) => EVENT_CATEGORIES[id]?.name || id;
+export const categoryColor = (id) => EVENT_CATEGORIES[id]?.color || '#8A94A6';
+
 export function sectionColor(id) {
   return SECTION_COLORS[id] || '#8A94A6';
 }

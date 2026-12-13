@@ -2,12 +2,12 @@
 
 # mbd-news
 
-Codzienna prasówka (5:00) i weekendowe polecajki filmowe (piątek, 16:00) jako aplikacja PWA. Treści dodają zaplanowane zadania Claude, a publikacją i sprzątaniem zajmuje się GitHub Actions.
+Codzienna prasówka (5:00), weekendowe polecajki filmowe (piątek, 16:00) i tygodniowy przegląd wydarzeń w Kielcach (niedziela wieczorem) jako aplikacja PWA. Treści dodają zaplanowane zadania Claude, a publikacją i sprzątaniem zajmuje się GitHub Actions.
 
 ## Jak to działa
 
-1. Zadanie zapisuje wydanie w `content/prasowka/` albo `content/polecajki/` (format: [`content/FORMAT.md`](content/FORMAT.md)) i robi `git push`.
-2. Workflow `Publikacja` usuwa wydania po okresie przechowywania (7 dni / 28 dni), buduje aplikację i publikuje ją na GitHub Pages.
+1. Zadanie zapisuje wydanie w `content/prasowka/`, `content/polecajki/` albo `content/wydarzenia/` (format: [`content/FORMAT.md`](content/FORMAT.md)) i robi `git push`.
+2. Workflow `Publikacja` usuwa wydania po okresie przechowywania (prasówka 7 dni, polecajki i wydarzenia 28 dni), buduje aplikację i publikuje ją na GitHub Pages.
 3. Czytelnicy otwierają stronę i mogą dodać ją do ekranu głównego jako aplikację.
 
 ## Pierwsze uruchomienie

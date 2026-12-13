@@ -5,6 +5,7 @@ defineProps({ active: String });
 const tabs = [
   { id: 'prasowka', to: '/', icon: 'sun', label: 'Dziś' },
   { id: 'polecajki', to: '/polecajki', icon: 'film', label: 'Polecajki' },
+  { id: 'wydarzenia', to: '/wydarzenia', icon: 'pin', label: 'Wydarzenia' },
   { id: 'ustawienia', to: '/ustawienia', icon: 'settings', label: 'Ustawienia' },
 ];
 </script>

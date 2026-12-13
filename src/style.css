@@ -173,8 +173,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
   position: fixed; left: 50%; transform: translateX(-50%);
   /* Nisko jak natywny pasek iOS: ok. 21 pt nad krawędzią ekranu na iPhone'ach z Face ID. */
   bottom: max(12px, calc(var(--safe-bottom) - 13px));
-  width: 320px; height: 66px; border-radius: 33px; padding: 5px;
-  display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 4px;
+  width: min(380px, calc(100vw - 24px)); height: 66px; border-radius: 33px; padding: 5px;
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 4px;
   background: var(--glass-bg);
   backdrop-filter: blur(22px) saturate(180%);
   -webkit-backdrop-filter: blur(22px) saturate(180%);
@@ -309,6 +309,28 @@ span.cover { min-height: 0; font-size: 20px; background: var(--poster); color: v
 }
 .action svg { width: 18px; height: 18px; }
 .action.primary { background: var(--strong-bg); color: var(--strong-fg); }
+
+/* Wydarzenia */
+.lead .ev-when { font-size: 14px; font-weight: 600; color: var(--strong-sub); }
+.ev-group { display: flex; flex-direction: column; }
+.ev-group h3 { margin: 0 0 2px; font-size: 20px; line-height: 1.15; font-weight: 800; font-stretch: 85%; }
+.ev { display: grid; grid-template-columns: 56px 1fr 18px; gap: 12px; align-items: start; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.ev-time {
+  min-height: 46px; border-radius: 14px; background: var(--surface); color: var(--accent);
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  font-size: 15px; font-weight: 700; font-variant-numeric: tabular-nums;
+}
+.ev-time.multi { font-size: 11px; line-height: 1.2; padding: 4px; }
+:root.dark .ev-time { background: var(--surface-2); }
+.ev-body { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.ev-cat { display: flex; align-items: center; gap: 6px; font-size: 12px; color: var(--muted); }
+.ev .t { font-size: 17px; line-height: 1.25; font-weight: 600; }
+.ev .m { font-size: 13px; color: var(--muted); }
+.ev .d { font-family: var(--reading); font-size: 14px; line-height: 1.5; color: var(--reader-text); }
+.ev .chev { width: 16px; height: 16px; color: var(--muted); margin-top: 4px; }
+.ev-sources { font-size: 14px; color: var(--muted); }
+.ev-sources summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; }
+.ev-sources a { display: block; padding: 6px 0; color: var(--accent); }
 
 /* Ustawienia */
 .group { display: flex; flex-direction: column; gap: 10px; }

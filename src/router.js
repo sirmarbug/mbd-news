@@ -5,6 +5,8 @@ import PrasowkaArchive from './views/PrasowkaArchive.vue';
 import Picks from './views/Picks.vue';
 import PicksArchive from './views/PicksArchive.vue';
 import Settings from './views/Settings.vue';
+import Events from './views/Events.vue';
+import EventsArchive from './views/EventsArchive.vue';
 import PickDetail from './views/PickDetail.vue';
 
 export const router = createRouter({
@@ -18,6 +20,9 @@ export const router = createRouter({
     { path: '/polecajki/:date', name: 'picks-edition', component: Picks, meta: { tab: 'polecajki' } },
     { path: '/polecajki/:date/:i(\\d+)', name: 'pick', component: PickDetail, meta: { tab: 'polecajki' } },
     { path: '/archiwum/polecajki', name: 'picks-archive', component: PicksArchive, meta: { tab: 'polecajki' } },
+    { path: '/wydarzenia', name: 'events', component: Events, meta: { tab: 'wydarzenia' } },
+    { path: '/wydarzenia/:date', name: 'events-edition', component: Events, meta: { tab: 'wydarzenia' } },
+    { path: '/archiwum/wydarzenia', name: 'events-archive', component: EventsArchive, meta: { tab: 'wydarzenia' } },
     { path: '/ustawienia', name: 'settings', component: Settings, meta: { tab: 'ustawienia' } },
     { path: '/:pathMatch(.*)*', redirect: '/' },
   ],

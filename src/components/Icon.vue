@@ -9,6 +9,7 @@ defineProps({ name: { type: String, required: true } });
   </svg>
   <svg v-else viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
     <template v-if="name === 'film'"><rect x="3" y="7" width="18" height="13" rx="3" /><path d="M8 3l4 4 4-4" /></template>
+    <template v-else-if="name === 'pin'"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" /><circle cx="12" cy="10" r="2.4" /></template>
     <template v-else-if="name === 'calendar'"><rect x="4" y="5" width="16" height="15" rx="3" /><path d="M4 10h16M9 3v4M15 3v4" /></template>
     <path v-else-if="name === 'back'" d="M15 5l-7 7 7 7" stroke-width="2" />
     <path v-else-if="name === 'next'" d="M9 5l7 7-7 7" stroke-width="2" />

@@ -18,10 +18,14 @@ for (const kind of Object.keys(KINDS)) {
       const lead = items.find((i) => i.lead) || items[0];
       return { date: ed.date, lead: lead ? lead.title : '', count: items.length };
     }
+    if (kind === 'wydarzenia') {
+      const count = (data.items || []).length;
+      return { date: ed.date, until: data.until, summary: data.headline || `${count} wydarzeń w Kielcach i okolicy` };
+    }
     const items = data.items || [];
     const streaming = items.filter((i) => i.where !== 'Kino').length;
     return { date: ed.date, validUntil: data.validUntil, summary: data.summary || `${streaming} na streamingu, ${items.length - streaming} w kinach` };
   });
 }
 writeFileSync(join(out, 'index.json'), JSON.stringify(index));
-console.log(`Indeks: prasówka ${index.prasowka.length}, polecajki ${index.polecajki.length}`);
+console.log(`Indeks: prasówka ${index.prasowka.length}, polecajki ${index.polecajki.length}, wydarzenia ${index.wydarzenia.length}`);

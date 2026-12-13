@@ -5,6 +5,7 @@ import { join } from 'node:path';
 export const KINDS = {
   prasowka: { dir: 'content/prasowka', keepDays: 7 },
   polecajki: { dir: 'content/polecajki', keepDays: 28 },
+  wydarzenia: { dir: 'content/wydarzenia', keepDays: 28 },
 };
 
 export function todayInWarsaw(now = new Date()) {

@@ -1,4 +1,4 @@
-// Usuwa wydania starsze niż okres przechowywania: prasówka 7 dni, polecajki 28 dni.
+// Usuwa wydania starsze niż okres przechowywania: prasówka 7 dni, polecajki i wydarzenia 28 dni.
 import { rmSync } from 'node:fs';
 import { KINDS, listEditions, todayInWarsaw, daysBetween } from './lib.mjs';
 
