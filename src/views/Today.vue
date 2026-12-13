@@ -3,6 +3,7 @@ import { ref, computed, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import Icon from '../components/Icon.vue';
 import NavBar from '../components/NavBar.vue';
+import { arrangeSections } from '../sections.js';
 import { getIndex, getEdition, sectionColor, weekday, weekdayShort, dayNum, longDate, addDays } from '../data.js';
 
 const route = useRoute();
@@ -24,7 +25,8 @@ const week = computed(() => {
   });
 });
 
-const flat = computed(() => (edition.value?.sections || []).flatMap((s) =>
+const sections = computed(() => arrangeSections(edition.value?.sections));
+const flat = computed(() => sections.value.flatMap((s) =>
   (s.items || []).map((item, i) => ({ ...item, section: s, i }))));
 const lead = computed(() => flat.value.find((x) => x.lead) || flat.value[0]);
 const rest = computed(() => flat.value.filter((x) => x !== lead.value));
@@ -77,8 +79,10 @@ watch(() => route.params.date, load, { immediate: true });
         </template>
       </nav>
 
+      <p v-if="edition.sections?.length && !sections.length" class="state">Wszystkie działy tego wydania są ukryte. Możesz je włączyć w <router-link to="/ustawienia" style="color: var(--accent)">Ustawieniach</router-link>.</p>
+
       <div class="chips" role="list" aria-label="Działy">
-        <router-link v-for="s in edition.sections" :key="s.id" role="listitem" class="chip" :to="`/prasowka/${date}/${s.id}`">
+        <router-link v-for="s in sections" :key="s.id" role="listitem" class="chip" :to="`/prasowka/${date}/${s.id}`">
           <span class="dot" :style="{ background: sectionColor(s.id) }"></span>{{ s.name }}
         </router-link>
       </div>

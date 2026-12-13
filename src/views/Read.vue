@@ -4,6 +4,7 @@ import { useRoute } from 'vue-router';
 import Icon from '../components/Icon.vue';
 import NavBar from '../components/NavBar.vue';
 import { getEdition, sectionColor } from '../data.js';
+import { arrangeSections } from '../sections.js';
 
 const route = useRoute();
 const edition = ref(null);
@@ -12,7 +13,13 @@ const big = ref(false);
 try { big.value = localStorage.getItem('mbd-big-text') === '1'; } catch {}
 
 const date = computed(() => route.params.date);
-const sections = computed(() => edition.value?.sections || []);
+// Kolejność i widoczność działów jak w Ustawieniach; dział otwarty bezpośrednio pokazujemy nawet, gdy jest ukryty.
+const sections = computed(() => {
+  const all = edition.value?.sections || [];
+  const arranged = arrangeSections(all);
+  const current = all.find((s) => s.id === route.params.section);
+  return current && !arranged.includes(current) ? [...arranged, current] : arranged;
+});
 const sIdx = computed(() => Math.max(0, sections.value.findIndex((s) => s.id === route.params.section)));
 const section = computed(() => sections.value[sIdx.value]);
 const i = computed(() => Math.min(Number(route.query.i) || 0, Math.max(0, (section.value?.items?.length || 1) - 1)));
