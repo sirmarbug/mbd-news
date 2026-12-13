@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-13",
+  "title": "Codziennik AI",
+  "readingMinutes": 3,
+  "sections": [
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "lead": true,
+          "title": "Przykładowe wydanie: tak będzie wyglądać najważniejsza wiadomość dnia",
+          "summary": "To wydanie pokazuje układ aplikacji mbd-news. Pierwsze prawdziwe wydanie doda tu skill prasowka-dzienna o 5:00. Każda wiadomość ma do sześciu zdań streszczenia i link do źródła.",
+          "sources": [{ "name": "Repozytorium mbd-news", "url": "https://github.com/sirmarbug/mbd-news" }]
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "name": "Apple",
+      "items": [
+        {
+          "title": "Każdy dział ma swój kolor i własny ekran do czytania",
+          "summary": "Kropka przy nagłówku mówi, z którego działu jest wiadomość. Na ekranie czytania przechodzisz do kolejnej wiadomości jednym przyciskiem.",
+          "sources": []
+        }
+      ]
+    },
+    {
+      "id": "inne",
+      "name": "Inne, dobre wieści",
+      "items": [
+        {
+          "title": "Wydania starsze niż 7 dni znikają same",
+          "summary": "Codziennie rano GitHub Actions usuwa stare pliki i publikuje stronę na nowo.",
+          "sources": []
+        }
+      ]
+    }
+  ]
+}

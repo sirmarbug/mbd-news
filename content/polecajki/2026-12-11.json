@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-11",
+  "validUntil": "2026-12-13",
+  "items": [
+    {
+      "pick": true,
+      "title": "Przykładowy wybór tygodnia",
+      "kind": "Serial",
+      "where": "HBO Max",
+      "genre": "kryminał",
+      "why": "Tu skill polecajki-filmowe wpisze, dlaczego warto obejrzeć ten tytuł w weekend.",
+      "url": ""
+    },
+    { "title": "Przykładowy film w kinie", "kind": "Film", "where": "Kino", "genre": "dramat", "why": "Krótkie uzasadnienie wyboru.", "url": "" },
+    { "title": "Przykładowy serial", "kind": "Serial", "where": "Netflix", "genre": "komedia", "why": "Krótkie uzasadnienie wyboru.", "url": "" },
+    { "title": "Przykładowy film", "kind": "Film", "where": "Apple TV", "genre": "science fiction", "why": "Krótkie uzasadnienie wyboru.", "url": "" },
+    { "title": "Przykładowa komedia", "kind": "Film", "where": "Prime Video", "genre": "komedia", "why": "Krótkie uzasadnienie wyboru.", "url": "" }
+  ]
+}

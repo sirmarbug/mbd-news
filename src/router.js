@@ -1,0 +1,21 @@
+import { createRouter, createWebHashHistory } from 'vue-router';
+import Today from './views/Today.vue';
+import Read from './views/Read.vue';
+import PrasowkaArchive from './views/PrasowkaArchive.vue';
+import Picks from './views/Picks.vue';
+import PicksArchive from './views/PicksArchive.vue';
+
+export const router = createRouter({
+  history: createWebHashHistory(),
+  routes: [
+    { path: '/', name: 'today', component: Today, meta: { tab: 'prasowka' } },
+    { path: '/prasowka/:date', name: 'edition', component: Today, meta: { tab: 'prasowka' } },
+    { path: '/prasowka/:date/:section', name: 'read', component: Read, meta: { tab: 'prasowka', hideTabs: true } },
+    { path: '/archiwum/prasowka', name: 'prasowka-archive', component: PrasowkaArchive, meta: { tab: 'prasowka' } },
+    { path: '/polecajki', name: 'picks', component: Picks, meta: { tab: 'polecajki', dark: true } },
+    { path: '/polecajki/:date', name: 'picks-edition', component: Picks, meta: { tab: 'polecajki', dark: true } },
+    { path: '/archiwum/polecajki', name: 'picks-archive', component: PicksArchive, meta: { tab: 'polecajki', dark: true } },
+    { path: '/:pathMatch(.*)*', redirect: '/' },
+  ],
+  scrollBehavior: () => ({ top: 0 }),
+});
