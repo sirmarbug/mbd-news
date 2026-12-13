@@ -6,6 +6,9 @@
   <title>mbd-news</title>
   <meta name="description" content="Codzienna prasówka i weekendowe polecajki filmowe.">
   <meta name="theme-color" content="#EEF1F7">
+  <script>
+    try { if (localStorage.getItem('mbd-theme') === 'dark') { document.documentElement.classList.add('dark'); document.querySelector('meta[name="theme-color"]').setAttribute('content', '#17122B'); } } catch (e) {}
+  </script>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="mbd-news">

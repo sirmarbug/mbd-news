@@ -64,14 +64,14 @@ watch(() => route.params.date, load, { immediate: true });
           <router-link v-if="day.has" :to="`/prasowka/${day.d}`" :class="{ current: day.current }" :aria-current="day.current ? 'date' : undefined">
             <span class="wd">{{ day.wd }}</span>
             <svg width="30" height="18" viewBox="0 0 30 18" aria-hidden="true">
-              <path d="M2 16h26" stroke="#C9D0E0" stroke-width="2" stroke-linecap="round" />
-              <path :d="day.arc" :fill="day.current ? '#F0A92E' : '#AEB8D0'" />
+              <path d="M2 16h26" style="stroke: var(--week-line)" stroke-width="2" stroke-linecap="round" />
+              <path :d="day.arc" :style="{ fill: day.current ? 'var(--sun)' : 'var(--week-arc)' }" />
             </svg>
             <span class="n">{{ day.n }}</span>
           </router-link>
           <span v-else class="day empty" :aria-label="`${day.n}: brak wydania`">
             <span class="wd">{{ day.wd }}</span>
-            <svg width="30" height="18" viewBox="0 0 30 18" aria-hidden="true"><path d="M2 16h26" stroke="#C9D0E0" stroke-width="2" stroke-linecap="round" /></svg>
+            <svg width="30" height="18" viewBox="0 0 30 18" aria-hidden="true"><path d="M2 16h26" style="stroke: var(--week-line)" stroke-width="2" stroke-linecap="round" /></svg>
             <span class="n">{{ day.n }}</span>
           </span>
         </template>

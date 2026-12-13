@@ -25,6 +25,10 @@ npm run build    # wersja produkcyjna do dist/
 npm run prune    # ręczne sprzątanie starych wydań
 ```
 
+## Ustawienia
+
+Zakładka Ustawienia pozwala wybrać motyw jasny albo ciemny (zapisywany na urządzeniu) i pokazuje wersję aplikacji z `package.json`.
+
 ## Struktura
 
 - `src/` aplikacja Vue 3 (Vite, vue-router, vite-plugin-pwa)
