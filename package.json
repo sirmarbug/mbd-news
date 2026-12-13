@@ -8,7 +8,8 @@
     "build": "node scripts/build-index.mjs && vite build",
     "preview": "vite preview",
     "index": "node scripts/build-index.mjs",
-    "prune": "node scripts/prune.mjs"
+    "prune": "node scripts/prune.mjs",
+    "validate": "node scripts/validate.mjs"
   },
   "dependencies": {
     "vue": "^3.5.47",

@@ -59,3 +59,11 @@ Nazwa pliku to data wydania: `RRRR-MM-DD.json`. Resztę robi GitHub Actions.
 ## Przechowywanie
 
 Prasówka: 7 dni. Polecajki: 28 dni. Starsze pliki usuwa workflow `Publikacja` (codziennie po północy i przy każdym pushu).
+
+## Sprawdzenie przed pushem
+
+```bash
+node scripts/validate.mjs content/prasowka/RRRR-MM-DD.json
+```
+
+Skrypt nie wymaga `npm install`. Workflow `Publikacja` sprawdza wszystkie pliki i nie opublikuje strony, jeśli któryś jest błędny.
