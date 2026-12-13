@@ -26,17 +26,13 @@ const i = computed(() => Math.min(Number(route.query.i) || 0, Math.max(0, (secti
 const item = computed(() => section.value?.items?.[i.value]);
 const color = computed(() => sectionColor(section.value?.id));
 
-const next = computed(() => {
-  if (!section.value) return null;
-  if (i.value + 1 < section.value.items.length) return { to: `/prasowka/${date.value}/${section.value.id}?i=${i.value + 1}`, label: 'Następna wiadomość' };
-  const ns = sections.value[sIdx.value + 1];
-  return ns ? { to: `/prasowka/${date.value}/${ns.id}`, label: `Dalej: ${ns.name}` } : null;
-});
-const progress = computed(() => {
-  const all = sections.value.flatMap((s, si) => s.items.map((_, ii) => `${si}:${ii}`));
-  const pos = all.indexOf(`${sIdx.value}:${i.value}`) + 1;
-  return all.length ? (pos / all.length) * 100 : 0;
-});
+// Płaska lista wiadomości w kolejności działów z Ustawień; z niej liczymy poprzednią i następną.
+const order = computed(() => sections.value.flatMap((sec) => (sec.items || []).map((_, ii) => ({ id: sec.id, ii }))));
+const pos = computed(() => order.value.findIndex((x) => x.id === section.value?.id && x.ii === i.value));
+const linkFor = (x) => `/prasowka/${date.value}/${x.id}?i=${x.ii}`;
+const prev = computed(() => (pos.value > 0 ? linkFor(order.value[pos.value - 1]) : null));
+const next = computed(() => (pos.value > -1 && pos.value < order.value.length - 1 ? linkFor(order.value[pos.value + 1]) : null));
+const progress = computed(() => (order.value.length ? ((pos.value + 1) / order.value.length) * 100 : 0));
 const paragraphs = computed(() => (item.value?.summary || '').split(/\n+/).filter(Boolean));
 
 function toggleSize() {
@@ -86,10 +82,11 @@ watch(date, async () => {
       </template>
     </main>
 
-    <div class="reader-actions">
-      <router-link :to="`/prasowka/${date}`">Spis działów</router-link>
-      <router-link v-if="next" class="primary" :to="next.to">{{ next.label }}<Icon name="next" style="width: 18px; height: 18px" /></router-link>
+    <nav class="reader-actions" aria-label="Wiadomości">
+      <router-link v-if="prev" :to="prev"><Icon name="back" style="width: 18px; height: 18px" />Poprzednia</router-link>
+      <span v-else class="disabled" aria-disabled="true"><Icon name="back" style="width: 18px; height: 18px" />Poprzednia</span>
+      <router-link v-if="next" class="primary" :to="next">Następna<Icon name="next" style="width: 18px; height: 18px" /></router-link>
       <router-link v-else class="primary" :to="`/prasowka/${date}`">Koniec wydania</router-link>
-    </div>
+    </nav>
   </div>
 </template>

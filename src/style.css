@@ -228,12 +228,14 @@ button { font: inherit; color: inherit; cursor: pointer; }
   position: fixed; left: 50%; transform: translateX(-50%); width: min(560px, 100%);
   bottom: calc(var(--safe-bottom) + 18px); padding: 0 16px; display: flex; gap: 10px; z-index: 10;
 }
-.reader-actions a {
+.reader-actions a, .reader-actions .disabled {
   flex: 1; height: 60px; border-radius: 30px; display: flex; align-items: center; justify-content: center; gap: 10px;
   font-size: 15px; font-weight: 600; background: var(--glass-bg); border: 1px solid var(--glass-border);
   backdrop-filter: blur(20px); -webkit-backdrop-filter: blur(20px);
 }
-.reader-actions a.primary { flex: 1.4; background: var(--strong-bg); color: var(--strong-fg); border-color: transparent; }
+.reader-actions a:not(.primary), .reader-actions .disabled { background: var(--surface-2); border-color: transparent; }
+.reader-actions .disabled { opacity: 0.4; }
+.reader-actions a.primary { flex: 1; background: var(--strong-bg); color: var(--strong-fg); border-color: transparent; }
 
 /* Polecajki */
 .filters { display: flex; gap: 8px; overflow-x: auto; margin: 0 -22px; padding: 0 22px; scrollbar-width: none; }
