@@ -51,6 +51,15 @@ if (file.includes('prasowka')) {
     if (!KINDS.includes(it.kind)) err(`${at}: "kind" musi być "Film" albo "Serial"`);
     if (!it.why) err(`${at}: brak "why"`);
     if (it.url && !isUrl(it.url)) err(`${at}: "url" musi być adresem http(s) albo pustym tekstem`);
+    if (it.filmweb !== undefined) {
+      const f = it.filmweb || {};
+      if (typeof f.rating !== 'number' || f.rating < 1 || f.rating > 10) err(`${at}: "filmweb.rating" musi być liczbą od 1 do 10`);
+      if (f.votes !== undefined && !(Number.isInteger(f.votes) && f.votes >= 0)) err(`${at}: "filmweb.votes" musi być liczbą całkowitą`);
+      if (!/^https:\/\/(www\.)?filmweb\.pl\/\S+$/.test(f.url || '')) err(`${at}: "filmweb.url" musi być adresem strony tytułu na filmweb.pl`);
+    }
+    if (it.image !== undefined && !/^https:\/\/\S+$/.test(it.image)) err(`${at}: "image" musi być adresem https`);
+    if (it.trailer !== undefined && !/^[A-Za-z0-9_-]{11}$/.test((it.trailer || {}).youtubeId || '')) err(`${at}: "trailer.youtubeId" musi być 11-znakowym identyfikatorem filmu z YouTube`);
+    if (it.description !== undefined && (typeof it.description !== 'string' || !it.description.trim())) err(`${at}: "description" nie może być pusty`);
   }
   if (!errors.length) console.log(`OK: polecajki ${name}, pozycji ${data.items.length}`);
 } else {

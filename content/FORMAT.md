@@ -46,12 +46,20 @@ Nazwa pliku to data wydania: `RRRR-MM-DD.json`. Resztę robi GitHub Actions.
       "where": "Netflix",
       "genre": "komedia",
       "why": "Jedno, dwa zdania: dlaczego warto.",
-      "url": "https://..."
+      "url": "https://...",
+      "description": "2–4 zdania opisu fabuły własnymi słowami (ekran szczegółów).",
+      "filmweb": { "rating": 7.4, "votes": 12500, "url": "https://www.filmweb.pl/film/..." },
+      "image": "https://.../plakat.jpg",
+      "trailer": { "youtubeId": "dQw4w9WgXcQ" }
     }
   ]
 }
 ```
 
+- Pola `description`, `filmweb`, `image` i `trailer` są opcjonalne. Wpisuj je tylko wtedy, gdy dane zostały znalezione; brak pola jest lepszy niż zgadywanie.
+- `filmweb.rating` to średnia ocen ze strony tytułu na filmweb.pl (skala 1–10), `votes` to liczba ocen, `url` to adres tej strony.
+- `image` to adres plakatu albo grafiki tytułu (np. `og:image` ze strony tytułu na Filmwebie lub u dystrybutora).
+- `trailer.youtubeId` to identyfikator oficjalnego zwiastunu na YouTube (11 znaków z adresu `youtube.com/watch?v=…`), najlepiej po polsku.
 - `where`: `Kino`, `Netflix`, `HBO Max`, `Prime Video` albo `Apple TV`.
 - `kind`: `Film` albo `Serial`.
 - `pick: true` ma jeden tytuł: „Wybór tygodnia”.

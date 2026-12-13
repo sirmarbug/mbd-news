@@ -1,8 +1,9 @@
 <script setup>
-import { ref, computed, watch } from 'vue';
+import { ref, reactive, computed, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import Icon from '../components/Icon.vue';
 import NavBar from '../components/NavBar.vue';
+import Rating from '../components/Rating.vue';
 import { getIndex, getEdition, weekday, longDate } from '../data.js';
 
 const route = useRoute();
@@ -10,6 +11,7 @@ const index = ref(null);
 const edition = ref(null);
 const error = ref('');
 const filter = ref('Wszystko');
+const failed = reactive({});
 
 const date = computed(() => route.params.date || index.value?.polecajki?.[0]?.date);
 const isLatest = computed(() => !route.params.date || route.params.date === index.value?.polecajki?.[0]?.date);
@@ -18,6 +20,7 @@ const pick = computed(() => items.value.find((x) => x.pick) || items.value[0]);
 const places = computed(() => ['Wszystko', ...new Set(items.value.map((x) => x.where))]);
 const visible = computed(() => items.value.filter((x) => x !== pick.value && (filter.value === 'Wszystko' || x.where === filter.value)));
 const TAGS = { Kino: 'KINO', Netflix: 'NFX', 'HBO Max': 'HBO', 'Prime Video': 'PRM', 'Apple TV': 'APL', 'Apple TV+': 'APL' };
+const linkTo = (it) => `/polecajki/${date.value}/${items.value.indexOf(it)}`;
 const tag = (w) => TAGS[w] || w.slice(0, 3).toUpperCase();
 
 watch(() => route.params.date, async () => {
@@ -49,25 +52,30 @@ watch(() => route.params.date, async () => {
         <button v-for="p in places" :key="p" :aria-pressed="filter === p" @click="filter = p">{{ p }}</button>
       </div>
 
-      <component :is="pick.url ? 'a' : 'div'" v-if="pick && (filter === 'Wszystko' || filter === pick.where)" class="pick" :href="pick.url || undefined" target="_blank" rel="noopener">
-        <span class="poster" aria-hidden="true">{{ pick.title }}</span>
+      <router-link v-if="pick && (filter === 'Wszystko' || filter === pick.where)" class="pick" :to="linkTo(pick)">
+        <img v-if="pick.image && !failed[pick.title]" class="poster-img" :src="pick.image" alt="" referrerpolicy="no-referrer" @error="failed[pick.title] = true" />
+        <span v-else class="poster" aria-hidden="true">{{ pick.title }}</span>
         <span class="info">
           <span class="k">Wybór tygodnia</span>
           <span class="t">{{ pick.title }}</span>
+          <Rating :filmweb="pick.filmweb" />
           <span class="why">{{ pick.why }}</span>
           <span class="w">{{ pick.kind }}, {{ pick.where }}</span>
         </span>
-      </component>
+      </router-link>
 
       <div class="titles">
-        <component :is="it.url ? 'a' : 'div'" v-for="it in visible" :key="it.title" :class="{ row: !it.url }" :href="it.url || undefined" target="_blank" rel="noopener">
-          <span class="tag" aria-hidden="true">{{ tag(it.where) }}</span>
-          <span style="display: flex; flex-direction: column; gap: 2px">
+        <router-link v-for="it in visible" :key="it.title" :to="linkTo(it)">
+          <img v-if="it.image && !failed[it.title]" class="thumb" :src="it.image" alt="" loading="lazy" referrerpolicy="no-referrer" @error="failed[it.title] = true" />
+          <span v-else class="tag" aria-hidden="true">{{ tag(it.where) }}</span>
+          <span style="display: flex; flex-direction: column; gap: 3px; min-width: 0">
             <span class="t">{{ it.title }}</span>
             <span class="m">{{ it.kind }}, {{ it.where }}<template v-if="it.genre">, {{ it.genre }}</template></span>
+            <Rating :filmweb="it.filmweb" />
             <span v-if="it.why" class="m" style="font-family: var(--reading)">{{ it.why }}</span>
           </span>
-        </component>
+          <Icon name="next" class="chev" />
+        </router-link>
       </div>
     </template>
   </main>

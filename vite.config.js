@@ -43,6 +43,11 @@ export default defineConfig({
             options: { cacheName: 'wydania', networkTimeoutSeconds: 4, expiration: { maxEntries: 80, maxAgeSeconds: 60 * 60 * 24 * 35 } },
           },
           {
+            urlPattern: ({ request, url }) => request.destination === 'image' && url.origin !== self.location.origin,
+            handler: 'CacheFirst',
+            options: { cacheName: 'okladki', expiration: { maxEntries: 150, maxAgeSeconds: 60 * 60 * 24 * 30 }, cacheableResponse: { statuses: [0, 200] } },
+          },
+          {
             urlPattern: ({ url }) => url.origin.includes('fonts.googleapis.com') || url.origin.includes('fonts.gstatic.com'),
             handler: 'CacheFirst',
             options: { cacheName: 'fonty', expiration: { maxEntries: 20, maxAgeSeconds: 60 * 60 * 24 * 365 } },

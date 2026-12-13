@@ -258,7 +258,7 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .pick .t { font-size: 24px; line-height: 1.05; font-weight: 700; font-stretch: 85%; }
 .pick .why { font-family: var(--reading); font-size: 14px; line-height: 1.5; color: var(--reader-text); }
 .pick .w { font-size: 13px; color: var(--accent); font-weight: 600; }
-.titles a, .titles div.row { display: grid; grid-template-columns: 46px 1fr; gap: 14px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.titles a, .titles div.row { display: grid; grid-template-columns: 46px 1fr 20px; gap: 14px; align-items: center; padding: 12px 0; border-bottom: 1px solid var(--line); }
 .tag {
   width: 46px; height: 46px; border-radius: 14px; background: var(--surface); color: var(--accent);
   display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 700;
@@ -266,6 +266,46 @@ button { font: inherit; color: inherit; cursor: pointer; }
 :root.dark .tag { background: var(--surface-2); }
 .titles .t { font-size: 17px; font-weight: 600; }
 .titles .m { font-size: 13px; color: var(--muted); }
+
+/* Ocena, okładki, szczegóły polecajki */
+.rating { display: inline-flex; align-items: center; gap: 5px; font-size: 13px; color: var(--text); }
+.rating svg { width: 15px; height: 15px; fill: var(--sun); flex: none; }
+.rating b { font-weight: 700; }
+.rating .src { color: var(--muted); }
+.rating.lg { font-size: 15px; gap: 6px; }
+.rating.lg svg { width: 20px; height: 20px; }
+.rating.lg b { font-size: 22px; font-stretch: 85%; }
+.titles .chev { width: 18px; height: 18px; color: var(--muted); }
+.thumb { width: 46px; height: 66px; border-radius: 10px; object-fit: cover; background: var(--surface-2); }
+.poster-img { width: 112px; height: 168px; border-radius: 16px; object-fit: cover; background: var(--surface-2); }
+.detail-head { display: grid; grid-template-columns: 132px 1fr; gap: 16px; align-items: end; }
+.cover { width: 132px; height: 198px; border-radius: 18px; object-fit: cover; background: var(--surface-2); box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18); }
+span.cover { min-height: 0; font-size: 20px; background: var(--poster); color: var(--poster-fg); box-shadow: none; }
+.detail-meta { display: flex; flex-direction: column; gap: 8px; padding-bottom: 4px; }
+.detail-meta h2 { margin: 0; font-size: 28px; line-height: 1.05; font-weight: 800; font-stretch: 80%; text-wrap: balance; }
+.detail-meta p { margin: 0; font-size: 14px; color: var(--muted); }
+.trailer { position: relative; aspect-ratio: 16 / 9; border-radius: 20px; overflow: hidden; background: #000; }
+.trailer iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.trailer-cover { position: absolute; inset: 0; border: 0; padding: 0; background: #000; }
+.trailer-cover img { width: 100%; height: 100%; object-fit: cover; opacity: 0.85; }
+.trailer-cover .play {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  width: 68px; height: 68px; border-radius: 34px; display: flex; align-items: center; justify-content: center;
+  background: rgba(255, 255, 255, 0.28); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+}
+.trailer-cover .play svg { width: 30px; height: 30px; fill: #fff; margin-left: 4px; }
+.trailer-label { position: absolute; left: 14px; bottom: 12px; color: #fff; font-size: 14px; font-weight: 600; text-shadow: 0 1px 8px rgba(0, 0, 0, 0.6); }
+.detail-text { font-family: var(--reading); font-size: 17px; line-height: 1.6; color: var(--reader-text); }
+.detail-text p { margin: 0 0 12px; }
+.detail-text .why { font-size: 15px; color: var(--muted); }
+.detail-actions { display: flex; flex-direction: column; gap: 10px; }
+.action {
+  display: flex; align-items: center; justify-content: center; gap: 8px; min-height: 54px; border-radius: 27px;
+  background: var(--surface); color: var(--text); font-size: 16px; font-weight: 600;
+}
+.action svg { width: 18px; height: 18px; }
+.action.primary { background: var(--strong-bg); color: var(--strong-fg); }
 
 /* Ustawienia */
 .group { display: flex; flex-direction: column; gap: 10px; }
