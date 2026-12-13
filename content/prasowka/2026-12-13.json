@@ -1,36 +1,182 @@
 {
   "date": "2026-12-13",
   "title": "Codziennik AI",
-  "readingMinutes": 3,
+  "readingMinutes": 5,
   "sections": [
     {
-      "id": "ai",
-      "name": "AI",
+      "id": "apple",
+      "name": "Apple",
       "items": [
         {
-          "lead": true,
-          "title": "Przykładowe wydanie: tak będzie wyglądać najważniejsza wiadomość dnia",
-          "summary": "To wydanie pokazuje układ aplikacji mbd-news. Pierwsze prawdziwe wydanie doda tu skill prasowka-dzienna o 5:00. Każda wiadomość ma do sześciu zdań streszczenia i link do źródła.",
+          "title": "PayPal Pay Later trafia do Apple Pay",
+          "summary": "PayPal zaczął udostępniać usługę Pay Later jako opcję płatności odroczonej przy zakupach przez Apple Pay. Według MacRumors z 12 grudnia funkcja trafia do uprawnionych klientów w USA i działa w sieci oraz w aplikacjach na iPhonie i iPadzie, a w sklepach stacjonarnych na iPhonie. Do wyboru są dwa warianty: „Pay in 4” i „Pay Monthly”, widoczne w sekcji „Other Cards & Pay Later Options”. PayPal zapowiada, że opcja dotrze do wszystkich uprawnionych klientów w USA w ciągu najbliższych tygodni. Apple wycofało własną usługę Apple Pay Later w 2024 roku i od tego czasu polega na partnerach, takich jak Klarna, Affirm i Synchrony.",
           "sources": [
             {
-              "name": "Repozytorium mbd-news",
-              "url": "https://github.com/sirmarbug/mbd-news"
+              "name": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/12/paypal-pay-later-via-apple-pay/"
             }
           ]
         }
       ]
     },
     {
-      "id": "apple",
-      "name": "Apple",
+      "id": "nowe-technologie",
+      "name": "Nowe technologie",
       "items": [
         {
-          "title": "Każdy dział ma swój kolor i własny ekran do czytania",
-          "summary": "Kropka przy nagłówku mówi, z którego działu jest wiadomość. Na ekranie czytania przechodzisz do kolejnej wiadomości jednym przyciskiem.",
+          "title": "Awaria logowania w aplikacjach Microsoft 365",
+          "summary": "12 grudnia użytkownicy desktopowych aplikacji Microsoft 365, m.in. Worda, Excela i Outlooka, trafiali na błędy logowania. Objawy to powtarzające się prośby o zalogowanie, błędy skryptów i komunikat „Unlicensed Product”. Część osób mogła nadal pracować przez przeglądarkę. Microsoft prowadził incydent pod numerem OP1589375, a później poinformował, że telemetria pokazuje powrót do normy. Firma nie podała przyczyny awarii ani liczby poszkodowanych użytkowników.",
           "sources": [
             {
-              "name": "Repozytorium mbd-news",
-              "url": "https://github.com/sirmarbug/mbd-news"
+              "name": "Cyber Security News",
+              "url": "https://cybersecuritynews.com/microsoft-365-outage-sign-in-loops/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "Sztuczna inteligencja",
+      "items": [
+        {
+          "lead": true,
+          "title": "Byli pracownicy OpenAI i Anthropic idą do ustawodawców",
+          "summary": "Gavin Weinberg, wcześniej w Anthropic, i Jasmine Wang, niedawno zwolniona z OpenAI, dołączyli do organizacji Encode jako doradcy ds. polityki AI. Encode współtworzy kalifornijski projekt ustawy SB 27, „Keeping Human Control of AI Act”. Pozwoliłby on stanowi ograniczać moc obliczeniową dla prac nad najbardziej zaawansowanymi modelami, w tym nad rekurencyjnym samodoskonaleniem AI. Weinberg twierdzi, że Anthropic świadomie ściga się w stronę takiego samodoskonalenia. Rzecznik OpenAI odpowiada, że kierownictwo dwa razy wstrzymywało trening i opóźniło model GPT-6.1 Astra ze względów bezpieczeństwa. Opisał to 12 grudnia TechCrunch.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/"
+            }
+          ]
+        },
+        {
+          "title": "OpenAI poniżej celów przychodowych, według WSJ",
+          "summary": "Według „Wall Street Journal” OpenAI w listopadzie nie osiągało celów przychodowych na czwarty kwartał niemal w każdym segmencie. Produkt dla firm miał być o 42 proc. poniżej kwartalnego celu. Gazeta wiąże to z przyjęciem modelu GPT-6.2 Astra, mniejszymi wydatkami klientów i wcześniejszymi obniżkami cen. CNBC szacowało roczne tempo przychodów firmy na blisko 50 mld dolarów pod koniec listopada. Doniesienia pojawiły się dzień po premierze GPT-6.3 Astra, a 12 grudnia temat podjął TechCrunch.",
+          "sources": [
+            {
+              "name": "ByteBrief",
+              "url": "https://bytebrief.ai/brief/2026-12-12"
+            },
+            {
+              "name": "AIE News",
+              "url": "https://aienews.org/digest/2026-12-12/"
+            },
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-6-3-astra/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja",
+      "items": [
+        {
+          "title": "Nowe maksymalne ceny paliw od soboty",
+          "summary": "Od soboty 12 do poniedziałku 14 grudnia obowiązują w Polsce nowe maksymalne ceny paliw: 5,92 zł za litr benzyny 95, 6,51 zł za benzynę 98 i 6,92 zł za olej napędowy. W porównaniu z piątkiem benzyna potaniała o 2 grosze, a diesel o 7 groszy. Ceny ustala minister energii Miłosz Motyka. Trzecia edycja programu „Ceny Paliwa Niżej” wygasa 31 grudnia, a minister zapowiedział w TVN24, że przynajmniej częściowo zarekomenduje jego przedłużenie. Za sprzedaż powyżej ceny maksymalnej grozi kara do 1 mln zł.",
+          "sources": [
+            {
+              "name": "Interia Motoryzacja",
+              "url": "https://motoryzacja.interia.pl/wiadomosci/news-nowe-ceny-paliw-od-soboty-minister-ma-dobre-wiadomosci-dla-k,nId,23586958"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauka",
+      "name": "Nauka",
+      "items": [
+        {
+          "title": "Webb widzi rozbłyski na obiektach o masie planet",
+          "summary": "Kosmiczny Teleskop Jamesa Webba zarejestrował 13 możliwych rozbłysków na 11 młodych obiektach w Mgławicy Oriona, w tym na takich, które mają masę planety. Najciekawszy jest STORM 80, obiekt o masie około dziewięciu Jowiszów, którego jasność nagle wzrosła w dwóch zakresach podczerwieni. Jeśli odkrycie się potwierdzi, będzie to pierwszy udokumentowany rozbłysk podobny do gwiazdowego na obiekcie o masie planety. Badaniem kierowała Maggie Ju z Uniwersytetu Wisconsin–Madison, a wyniki ukazały się w „The Astrophysical Journal Letters”. Opisał je 12 grudnia serwis ZME Science.",
+          "sources": [
+            {
+              "name": "ZME Science",
+              "url": "https://www.zmescience.com/space/jupiter-may-have-once-erupted-like-the-sun/"
+            },
+            {
+              "name": "The Astrophysical Journal Letters",
+              "url": "https://iopscience.iop.org/article/10.3847/2041-8213/aec1da"
+            }
+          ]
+        },
+        {
+          "title": "Lek na anemię sierpowatą zmniejszył liczbę kryzysów o ponad połowę",
+          "summary": "W badaniu fazy 2 doustny lek epeleuton zmniejszył średnią roczną liczbę kryzysów bólowych u chorych na anemię sierpowatokrwinkową z 3,97 do 1,95. To spadek o 57,4 proc., a u 62,1 proc. pacjentów liczba kryzysów spadła co najmniej o połowę. Wyniki przedstawił zespół Biree Andemariam z Uniwersytetu Connecticut na 68. kongresie Amerykańskiego Towarzystwa Hematologicznego w Nowym Orleanie. Badanie było małe, krótkie i bez grupy placebo, a sponsorem jest producent leku, firma Afimmune. Planowane jest większe badanie fazy 3 z grupą kontrolną.",
+          "sources": [
+            {
+              "name": "GSM Global News",
+              "url": "https://gsmglobalnews.com/article/d20261212-sub12216-sicklecell1.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pilka-nozna",
+      "name": "Piłka nożna",
+      "items": [
+        {
+          "title": "Szalony remis Manchesteru City z Chelsea",
+          "summary": "Manchester City zremisował na Etihad Stadium z Chelsea 3:3 w sobotnim meczu Premier League. Chelsea prowadziła po golu Leviego Colwilla z 20. minuty, a City odpowiedziało trafieniami Erlinga Haalanda (52.) i Iliman Ndiaye (62.). Goście znów wyszli na prowadzenie dzięki golom Morgana Rogersa i Cole'a Palmera. W 84. minucie Colwill wbił piłkę do własnej bramki po dośrodkowaniu Joško Gvardiola i ustalił wynik. Według Sky Sports VAR sprawdzał sporne sytuacje łącznie przez ponad osiem minut.",
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/football/manchester-city-vs-chelsea/report/559592"
+            },
+            {
+              "name": "ESPN",
+              "url": "https://www.espn.com/soccer/report/_/gameId/401878742"
+            }
+          ]
+        },
+        {
+          "title": "Barcelona rozbiła Málagę 6:0",
+          "summary": "Lider La Liga FC Barcelona wygrał na wyjeździe z Málagą 6:0 w 17. kolejce. Dwa gole strzelił Fermín López, dwa Gabriel Jesus, a po jednym Raphinha z rzutu karnego i Karim Adeyemi. Barcelona ma 48 punktów po 17 meczach i 11 punktów przewagi nad Realem Madryt, który rozegrał jedno spotkanie mniej. Málaga pozostaje ostatnia z 5 punktami i bez zwycięstwa w sezonie.",
+          "sources": [
+            {
+              "name": "Estrella Digital",
+              "url": "https://www.estrelladigital.es/deportes/futbol/malaga-barcelona-0-6-fermin-gabriel-jesus-levante-alaves-villarreal-rayo-betis-racing-clasificacion-laliga/20261213044934455066.html"
+            },
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/football-scores-fixtures/2026-12-12"
+            }
+          ]
+        },
+        {
+          "title": "Como odwraca mecz z Bologną i goni Lazio",
+          "summary": "Como pokonało u siebie Bolognę 2:1 w 15. kolejce Serie A, choć przegrywało po golu Fergusona z 31. minuty. Zwycięstwo dały gole Ramóna (70.) i Valle (76.). Como ma 32 punkty, cztery mniej od lidera Lazio, i w lidze wciąż nie przegrało u siebie. W innych sobotnich meczach Sassuolo wygrało w Lecce 1:0 po golu Thorstvedta i opuściło strefę spadkową, a Cagliari zremisowało z Venezią 0:0. W niedzielę Lazio podejmuje Romę w derbach stolicy.",
+          "sources": [
+            {
+              "name": "Kisskiss.it",
+              "url": "https://kisskiss.it/sport/serie-a-risultati-delle-partite-di-ieri-12-dicembre-2026-il-como-rimonta-il-bologna-il-sassuolo-torna-a-vincere/"
+            },
+            {
+              "name": "CalcioNapoli24",
+              "url": "https://www.calcionapoli24.it/serie_a/classifica-serie-a-oggi-n384313.html"
+            }
+          ]
+        },
+        {
+          "title": "Lider Ekstraklasy stracił punkty we Wrocławiu",
+          "summary": "Górnik Zabrze, lider PKO BP Ekstraklasy, zremisował w sobotę na wyjeździe z ostatnim w tabeli Śląskiem Wrocław 1:1. Gola dla Górnika strzelił w 22. minucie Peter Federico, a w 70. minucie wyrównał Ieltsin Camoes. Górnik ma 38 punktów, a drugi Lech Poznań traci do niego dwa punkty i ma dwa mecze rozegrane mniej. W innym sobotnim meczu Widzew Łódź wygrał w Lublinie z Motorem 3:1, a Wieczysta Kraków pokonała Radomiaka Radom 2:1.",
+          "sources": [
+            {
+              "name": "Interia Sport",
+              "url": "https://sport.interia.pl/pilka-nozna/ekstraklasa/news-lider-ekstraklasy-zagral-z-ostatnim-miejscem-zdecydowaly-dwa,nId,23587248"
+            },
+            {
+              "name": "PilkaNozna.pl",
+              "url": "https://pilkanozna.pl/skrot-meczu-slask-wroclaw-11-gornik-zabrze/"
+            },
+            {
+              "name": "Mecze24",
+              "url": "https://www.mecze24.pl/skroty-meczow/motor-lublin-widzew-lodz-12-12-2026"
             }
           ]
         }
@@ -41,12 +187,16 @@
       "name": "Inne, dobre wieści",
       "items": [
         {
-          "title": "Wydania starsze niż 7 dni znikają same",
-          "summary": "Codziennie rano GitHub Actions usuwa stare pliki i publikuje stronę na nowo.",
+          "title": "Czterech Polaków punktuje w Titisee-Neustadt",
+          "summary": "Sobotni konkurs Pucharu Świata w skokach narciarskich w Titisee-Neustadt wygrał Norweg Marius Lindvik (307,9 pkt), przed Ryoyu Kobayashim i Stephanem Embacherem. Najlepszy z Polaków, Kacper Tomasiak, zajął 9. miejsce po skokach na 137,5 i 138 m. Punkty zdobyli też Paweł Wąsek (21.), Klemens Joniak (27.) i Aleksander Zniszczoł (29.). Według „Dziennika Polskiego” to najlepszy punktowy występ polskiej drużyny w tym sezonie.",
           "sources": [
             {
-              "name": "Repozytorium mbd-news",
-              "url": "https://github.com/sirmarbug/mbd-news"
+              "name": "Dziennik Bałtycki",
+              "url": "https://dziennikbaltycki.pl/skoki-narciarskie-titisee-neustadt-na-zywo-12-12-2026-r-wyniki-relacja-gdzie-ogladac-konkursy-kacper-tomasiak-znowu-pokazal-klase/ar/c2p2-29594267"
+            },
+            {
+              "name": "Dziennik Polski",
+              "url": "https://dziennikpolski24.pl/wyniki-polakow-w-skokach-narciarskich-coraz-lepsze-dzisiaj-w-pucharze-swiata-titisee-neustadt-czterech-zdobylo-punkty/ar/c2p2-29607085"
             }
           ]
         }
