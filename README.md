@@ -27,7 +27,7 @@ npm run prune    # ręczne sprzątanie starych wydań
 
 ## Ustawienia
 
-Zakładka Ustawienia pozwala wybrać motyw jasny albo ciemny (zapisywany na urządzeniu) i pokazuje wersję aplikacji z `package.json`.
+Zakładka Ustawienia pozwala wybrać motyw: System (zgodnie z ustawieniem urządzenia, domyślny), Jasny albo Ciemny; wybór jest zapisywany na urządzeniu i pokazuje wersję aplikacji z `package.json`.
 
 ## Struktura
 
