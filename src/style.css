@@ -234,6 +234,8 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .titles .m { font-size: 13px; color: var(--muted); }
 
 /* Ustawienia */
+.navbar { min-height: 44px; display: flex; align-items: center; justify-content: center; }
+.navbar h1 { margin: 0; font-size: 17px; line-height: 22px; font-weight: 600; letter-spacing: -0.2px; text-align: center; }
 .group { display: flex; flex-direction: column; gap: 10px; }
 .group h2 { margin: 0; font-size: 15px; font-weight: 600; color: var(--muted); }
 .themes { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }

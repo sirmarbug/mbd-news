@@ -16,7 +16,9 @@ const options = [
 
 <template>
   <main class="screen" style="min-height: 100dvh">
-    <h1 class="display" style="font-size: clamp(48px, 14vw, 64px)">Ustawienia</h1>
+    <header class="navbar">
+      <h1>Ustawienia</h1>
+    </header>
 
     <section class="group" aria-labelledby="theme-heading">
       <h2 id="theme-heading">Motyw</h2>
