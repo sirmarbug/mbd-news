@@ -437,3 +437,46 @@ span.cover { min-height: 0; font-size: 20px; background: var(--poster); color: v
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; animation: none !important; }
 }
+
+/* Przejścia między ekranami (View Transitions) */
+@keyframes vt-in-right { from { transform: translateX(100%); } }
+@keyframes vt-out-left { to { transform: translateX(-28%); opacity: 0.6; } }
+@keyframes vt-in-left { from { transform: translateX(-28%); opacity: 0.6; } }
+@keyframes vt-out-right { to { transform: translateX(100%); } }
+@keyframes vt-slide-in-right { from { transform: translateX(100%); } }
+@keyframes vt-slide-out-left { to { transform: translateX(-100%); } }
+@keyframes vt-slide-in-left { from { transform: translateX(-100%); } }
+@keyframes vt-slide-out-right { to { transform: translateX(100%); } }
+@keyframes vt-fade-in { from { opacity: 0; } }
+@keyframes vt-fade-out { to { opacity: 0; } }
+@keyframes vt-rise { from { opacity: 0; transform: translateY(14px) scale(0.985); } }
+::view-transition-old(root), ::view-transition-new(root) {
+  animation-duration: 0.36s; animation-timing-function: cubic-bezier(0.2, 0.9, 0.3, 1); animation-fill-mode: both; mix-blend-mode: normal;
+}
+::view-transition-group(root) { background: var(--bg); }
+:root[data-nav='push']::view-transition-old(root) { animation-name: vt-out-left; z-index: 0; }
+:root[data-nav='push']::view-transition-new(root) { animation-name: vt-in-right; z-index: 1; box-shadow: -10px 0 30px rgba(0, 0, 0, 0.15); }
+:root[data-nav='pop']::view-transition-old(root) { animation-name: vt-out-right; z-index: 1; box-shadow: -10px 0 30px rgba(0, 0, 0, 0.15); }
+:root[data-nav='pop']::view-transition-new(root) { animation-name: vt-in-left; z-index: 0; }
+:root[data-nav='next']::view-transition-old(root) { animation-name: vt-slide-out-left; }
+:root[data-nav='next']::view-transition-new(root) { animation-name: vt-slide-in-right; }
+:root[data-nav='prev']::view-transition-old(root) { animation-name: vt-slide-out-right; }
+:root[data-nav='prev']::view-transition-new(root) { animation-name: vt-slide-in-left; }
+:root[data-nav='tab']::view-transition-old(root) { animation: vt-fade-out 0.16s ease both; }
+:root[data-nav='tab']::view-transition-new(root) { animation: vt-rise 0.28s cubic-bezier(0.2, 0.9, 0.3, 1) both; }
+:root[data-nav='fade']::view-transition-old(root) { animation: vt-fade-out 0.18s ease both; }
+:root[data-nav='fade']::view-transition-new(root) { animation: vt-fade-in 0.22s ease both; }
+/* Przy zmianie zakładki i filtrowaniu paski zostają na miejscu i nad treścią. */
+:root[data-nav='tab'] .tabbar, :root[data-nav='fade'] .tabbar, :root[data-nav='filter'] .tabbar { view-transition-name: tabbar; }
+:root[data-nav='filter'] .navbar { view-transition-name: navbar; }
+::view-transition-group(tabbar), ::view-transition-group(navbar) { animation: none; z-index: 10; }
+::view-transition-old(tabbar), ::view-transition-new(tabbar), ::view-transition-old(navbar), ::view-transition-new(navbar) { animation: none; }
+
+/* Animacja filtrowania: elementy znikają, pojawiają się i przesuwają na nowe miejsca. */
+@keyframes vt-item-in { from { opacity: 0; transform: scale(0.96) translateY(8px); } }
+@keyframes vt-item-out { to { opacity: 0; transform: scale(0.96); } }
+:root[data-nav='filter'] .vt-item { view-transition-name: var(--vtn); view-transition-class: fi; }
+:root[data-nav='filter']::view-transition-old(root), :root[data-nav='filter']::view-transition-new(root) { animation: none; }
+:root[data-nav='filter']::view-transition-group(*) { animation-duration: 0.32s; animation-timing-function: cubic-bezier(0.2, 0.9, 0.3, 1); }
+:root[data-nav='filter']::view-transition-new(*):only-child { animation: vt-item-in 0.3s cubic-bezier(0.2, 0.9, 0.3, 1) both; }
+:root[data-nav='filter']::view-transition-old(*):only-child { animation: vt-item-out 0.2s ease both; }

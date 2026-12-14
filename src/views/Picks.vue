@@ -4,6 +4,7 @@ import { useRoute } from 'vue-router';
 import Icon from '../components/Icon.vue';
 import NavBar from '../components/NavBar.vue';
 import Rating from '../components/Rating.vue';
+import { animateFilter, vtName } from '../transitions.js';
 import { getIndex, getEdition, weekday, longDate } from '../data.js';
 
 const route = useRoute();
@@ -34,7 +35,8 @@ const types = computed(() => TYPES.filter((t) => items.value.some((x) => isType(
 const ofType = computed(() => items.value.filter(matchesType));
 const places = computed(() => ['Wszystko', ...new Set(ofType.value.map((x) => x.where))]);
 const matches = (x) => matchesType(x) && (filter.value === 'Wszystko' || x.where === filter.value);
-function pickType(id) { type.value = id; filter.value = 'Wszystko'; }
+function pickType(id) { animateFilter(() => { type.value = id; filter.value = 'Wszystko'; }); }
+function pickPlace(p) { animateFilter(() => { filter.value = p; }); }
 // Sortowanie po ocenie z Filmwebu malejąco; przy równej ocenie wyżej tytuł z większą liczbą ocen.
 // Pozycje bez oceny trafiają na koniec, w kolejności z zestawienia.
 const rating = (x) => (x.filmweb && typeof x.filmweb.rating === 'number' ? x.filmweb.rating : -1);
@@ -78,10 +80,10 @@ watch(() => route.params.date, async () => {
       </div>
 
       <div v-if="places.length > 2" class="filters" role="group" aria-label="Filtruj według platformy">
-        <button v-for="p in places" :key="p" :aria-pressed="filter === p" @click="filter = p">{{ p }}</button>
+        <button v-for="p in places" :key="p" :aria-pressed="filter === p" @click="pickPlace(p)">{{ p }}</button>
       </div>
 
-      <router-link v-if="pick && matches(pick)" class="pick" :to="linkTo(pick)">
+      <router-link v-if="pick && matches(pick)" class="pick vt-item" :style="{ '--vtn': vtName('pick') }" :to="linkTo(pick)">
         <img v-if="pick.image && !failed[pick.title]" class="poster-img" :src="pick.image" alt="" referrerpolicy="no-referrer" @error="failed[pick.title] = true" />
         <span v-else class="poster" aria-hidden="true">{{ pick.title }}</span>
         <span class="info">
@@ -93,10 +95,10 @@ watch(() => route.params.date, async () => {
         </span>
       </router-link>
 
-      <p v-if="!visible.length && !(pick && matches(pick))" class="state">Brak pozycji dla wybranych filtrów.</p>
+      <p v-if="!visible.length && !(pick && matches(pick))" class="state vt-item" :style="{ '--vtn': vtName('empty') }">Brak pozycji dla wybranych filtrów.</p>
 
       <div class="titles">
-        <router-link v-for="it in visible" :key="it.title" :to="linkTo(it)">
+        <router-link v-for="it in visible" :key="it.title" class="vt-item" :style="{ '--vtn': vtName(it.title) }" :to="linkTo(it)">
           <img v-if="it.image && !failed[it.title]" class="thumb" :src="it.image" alt="" loading="lazy" referrerpolicy="no-referrer" @error="failed[it.title] = true" />
           <span v-else class="tag" aria-hidden="true">{{ tag(it.where) }}</span>
           <span style="display: flex; flex-direction: column; gap: 3px; min-width: 0">

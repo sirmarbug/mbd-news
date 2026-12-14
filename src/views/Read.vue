@@ -4,6 +4,7 @@ import { useRoute, useRouter } from 'vue-router';
 import Icon from '../components/Icon.vue';
 import NavBar from '../components/NavBar.vue';
 import ReaderSheet from '../components/ReaderSheet.vue';
+import { setNavHint } from '../transitions.js';
 import { readerStyle, readerMargin } from '../readerSettings.js';
 import { getEdition, sectionColor } from '../data.js';
 import { arrangeSections } from '../sections.js';
@@ -43,6 +44,7 @@ function onKey(e) {
   const to = e.key === 'ArrowLeft' ? prev.value : e.key === 'ArrowRight' ? next.value : null;
   if (!to) return;
   e.preventDefault();
+  setNavHint(e.key === 'ArrowLeft' ? 'prev' : 'next');
   router.push(to);
 }
 onMounted(() => window.addEventListener('keydown', onKey));
@@ -94,9 +96,9 @@ watch(date, async () => {
     </main>
 
     <nav class="reader-actions" aria-label="Wiadomości">
-      <router-link v-if="prev" :to="prev"><Icon name="back" style="width: 18px; height: 18px" />Poprzednia</router-link>
+      <router-link v-if="prev" :to="prev" @click="setNavHint('prev')"><Icon name="back" style="width: 18px; height: 18px" />Poprzednia</router-link>
       <span v-else class="disabled" aria-disabled="true"><Icon name="back" style="width: 18px; height: 18px" />Poprzednia</span>
-      <router-link v-if="next" class="primary" :to="next">Następna<Icon name="next" style="width: 18px; height: 18px" /></router-link>
+      <router-link v-if="next" class="primary" :to="next" @click="setNavHint('next')">Następna<Icon name="next" style="width: 18px; height: 18px" /></router-link>
       <router-link v-else class="primary" :to="`/prasowka/${date}`">Koniec wydania</router-link>
     </nav>
     <ReaderSheet :open="sheetOpen" @close="sheetOpen = false" />

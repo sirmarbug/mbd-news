@@ -2,6 +2,7 @@
 import { ref, computed, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import Icon from '../components/Icon.vue';
+import { animateFilter, vtName } from '../transitions.js';
 import NavBar from '../components/NavBar.vue';
 import { getIndex, getEdition, weekday, longDate, dayNum, monthShort, addDays, categoryName, categoryColor } from '../data.js';
 
@@ -65,11 +66,11 @@ watch(() => route.params.date, async () => {
       </header>
 
       <div v-if="categories.length > 1" class="filters" role="group" aria-label="Filtruj według kategorii">
-        <button :aria-pressed="filter === 'wszystko'" @click="filter = 'wszystko'">Wszystko</button>
-        <button v-for="c in categories" :key="c" :aria-pressed="filter === c" @click="filter = c">{{ categoryName(c) }}</button>
+        <button :aria-pressed="filter === 'wszystko'" @click="animateFilter(() => { filter = 'wszystko'; })">Wszystko</button>
+        <button v-for="c in categories" :key="c" :aria-pressed="filter === c" @click="animateFilter(() => { filter = c; })">{{ categoryName(c) }}</button>
       </div>
 
-      <component :is="pick.url ? 'a' : 'div'" v-if="pick && matches(pick)" class="lead" :href="pick.url" target="_blank" rel="noopener">
+      <component :is="pick.url ? 'a' : 'div'" v-if="pick && matches(pick)" class="lead vt-item" :style="{ '--vtn': vtName('ev-pick') }" :href="pick.url" target="_blank" rel="noopener">
         <span class="label"><span class="dot" :style="{ background: categoryColor(pick.category) }"></span>Wybór tygodnia</span>
         <span class="title">{{ pick.title }}</span>
         <span class="ev-when">{{ isLong(pick) ? range(pick) : `${weekday(pick.start)}, ${longDate(pick.start)}` }}<template v-if="pick.time">, {{ pick.time }}</template> · {{ where(pick) }}</span>
@@ -77,8 +78,8 @@ watch(() => route.params.date, async () => {
       </component>
 
       <section v-if="allWeek.length" class="ev-group" aria-labelledby="ev-week">
-        <h3 id="ev-week">Przez cały tydzień</h3>
-        <component :is="x.url ? 'a' : 'div'" v-for="x in allWeek" :key="x.title" class="ev" :href="x.url" target="_blank" rel="noopener">
+        <h3 id="ev-week" class="vt-item" :style="{ '--vtn': vtName('h-week') }">Przez cały tydzień</h3>
+        <component :is="x.url ? 'a' : 'div'" v-for="x in allWeek" :key="x.title" class="ev vt-item" :style="{ '--vtn': vtName('w-' + x.title) }" :href="x.url" target="_blank" rel="noopener">
           <span class="ev-time multi">{{ range(x) }}</span>
           <span class="ev-body">
             <span class="ev-cat"><span class="dot" :style="{ background: categoryColor(x.category) }"></span>{{ categoryName(x.category) }}</span>
@@ -91,8 +92,8 @@ watch(() => route.params.date, async () => {
       </section>
 
       <section v-for="day in days" :key="day.d" class="ev-group" :aria-label="`${weekday(day.d)}, ${longDate(day.d)}`">
-        <h3>{{ weekday(day.d) }}, {{ longDate(day.d) }}</h3>
-        <component :is="x.url ? 'a' : 'div'" v-for="x in day.list" :key="x.title" class="ev" :href="x.url" target="_blank" rel="noopener">
+        <h3 class="vt-item" :style="{ '--vtn': vtName('h-' + day.d) }">{{ weekday(day.d) }}, {{ longDate(day.d) }}</h3>
+        <component :is="x.url ? 'a' : 'div'" v-for="x in day.list" :key="x.title" class="ev vt-item" :style="{ '--vtn': vtName('d-' + day.d + x.title) }" :href="x.url" target="_blank" rel="noopener">
           <span class="ev-time">{{ x.time ? x.time.split('–')[0] : '—' }}</span>
           <span class="ev-body">
             <span class="ev-cat"><span class="dot" :style="{ background: categoryColor(x.category) }"></span>{{ categoryName(x.category) }}</span>
@@ -104,11 +105,11 @@ watch(() => route.params.date, async () => {
         </component>
       </section>
 
-      <p v-if="!pick && !allWeek.length && !days.length" class="state">Brak wydarzeń w tej kategorii.</p>
+      <p v-if="!pick && !allWeek.length && !days.length" class="state vt-item" :style="{ '--vtn': vtName('ev-empty') }">Brak wydarzeń w tej kategorii.</p>
 
       <section v-if="next.length" class="ev-group" aria-labelledby="ev-next">
-        <h3 id="ev-next">Zaraz potem</h3>
-        <component :is="x.url ? 'a' : 'div'" v-for="x in next" :key="x.title" class="ev" :href="x.url" target="_blank" rel="noopener">
+        <h3 id="ev-next" class="vt-item" :style="{ '--vtn': vtName('h-next') }">Zaraz potem</h3>
+        <component :is="x.url ? 'a' : 'div'" v-for="x in next" :key="x.title" class="ev vt-item" :style="{ '--vtn': vtName('n-' + x.title) }" :href="x.url" target="_blank" rel="noopener">
           <span class="ev-time multi">{{ isLong(x) ? range(x) : `${dayNum(x.start)} ${monthShort(x.start)}` }}</span>
           <span class="ev-body">
             <span class="t">{{ x.title }}</span>
@@ -118,7 +119,7 @@ watch(() => route.params.date, async () => {
         </component>
       </section>
 
-      <details v-if="edition.sources?.length" class="ev-sources">
+      <details v-if="edition.sources?.length" class="ev-sources vt-item" :style="{ '--vtn': vtName('ev-sources') }">
         <summary>Źródła ({{ edition.sources.length }})</summary>
         <a v-for="s in edition.sources" :key="s.url" :href="s.url" target="_blank" rel="noopener">{{ s.name }}</a>
       </details>
