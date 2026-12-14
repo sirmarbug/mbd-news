@@ -3,6 +3,8 @@ import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue';
 import { useRoute, useRouter } from 'vue-router';
 import Icon from '../components/Icon.vue';
 import NavBar from '../components/NavBar.vue';
+import ReaderSheet from '../components/ReaderSheet.vue';
+import { readerStyle, readerMargin } from '../readerSettings.js';
 import { getEdition, sectionColor } from '../data.js';
 import { arrangeSections } from '../sections.js';
 
@@ -10,8 +12,7 @@ const route = useRoute();
 const router = useRouter();
 const edition = ref(null);
 const error = ref('');
-const big = ref(false);
-try { big.value = localStorage.getItem('mbd-big-text') === '1'; } catch {}
+const sheetOpen = ref(false);
 
 const date = computed(() => route.params.date);
 // Kolejność i widoczność działów jak w Ustawieniach; dział otwarty bezpośrednio pokazujemy nawet, gdy jest ukryty.
@@ -36,7 +37,7 @@ const next = computed(() => (pos.value > -1 && pos.value < order.value.length - 
 
 // Strzałki ← i → na klawiaturze przełączają poprzednią i następną wiadomość.
 function onKey(e) {
-  if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  if (sheetOpen.value || e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
   const t = e.target;
   if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
   const to = e.key === 'ArrowLeft' ? prev.value : e.key === 'ArrowRight' ? next.value : null;
@@ -49,10 +50,6 @@ onBeforeUnmount(() => window.removeEventListener('keydown', onKey));
 const progress = computed(() => (order.value.length ? ((pos.value + 1) / order.value.length) * 100 : 0));
 const paragraphs = computed(() => (item.value?.summary || '').split(/\n+/).filter(Boolean));
 
-function toggleSize() {
-  big.value = !big.value;
-  try { localStorage.setItem('mbd-big-text', big.value ? '1' : '0'); } catch {}
-}
 async function share() {
   const data = { title: item.value?.title, url: location.href };
   if (navigator.share) { try { await navigator.share(data); } catch {} }
@@ -70,12 +67,12 @@ watch(date, async () => {
   <div class="reader">
     <NavBar :title="section ? section.name : 'Wydanie'" :back="`/prasowka/${date}`" back-label="Wróć do wydania">
       <template #right>
-        <button class="nav-btn" :aria-pressed="big" aria-label="Większa czcionka" @click="toggleSize">Aa</button>
+        <button class="nav-btn" :aria-expanded="sheetOpen" aria-haspopup="dialog" aria-label="Wygląd tekstu" @click="sheetOpen = true">Aa</button>
         <button class="nav-btn" aria-label="Udostępnij" @click="share"><Icon name="share" /></button>
       </template>
       <template #bottom><div class="progress" aria-hidden="true"><div :style="{ width: progress + '%', background: color }"></div></div></template>
     </NavBar>
-    <main class="screen" style="gap: 20px; padding-bottom: calc(var(--safe-bottom) + 110px)">
+    <main class="screen" :style="{ gap: '20px', paddingBottom: 'calc(var(--safe-bottom) + 110px)', paddingLeft: readerMargin() + 'px', paddingRight: readerMargin() + 'px' }">
 
       <p v-if="error" class="state" role="alert">{{ error }}</p>
 
@@ -85,8 +82,8 @@ watch(date, async () => {
         </p>
 
         <article class="article" style="display: flex; flex-direction: column; gap: 14px">
-          <h2>{{ item.title }}</h2>
-          <div class="body" :style="{ fontSize: big ? '20px' : '17px' }">
+          <h2 :style="{ fontSize: Math.round(readerStyle().fontSize.replace('px', '') * 1.55) + 'px' }">{{ item.title }}</h2>
+          <div class="body" :style="readerStyle()">
             <p v-for="(p, k) in paragraphs" :key="k">{{ p }}</p>
           </div>
           <a v-for="src in (item.sources || []).filter((s) => s.url)" :key="src.url" class="source" :href="src.url" target="_blank" rel="noopener">
@@ -102,5 +99,6 @@ watch(date, async () => {
       <router-link v-if="next" class="primary" :to="next">Następna<Icon name="next" style="width: 18px; height: 18px" /></router-link>
       <router-link v-else class="primary" :to="`/prasowka/${date}`">Koniec wydania</router-link>
     </nav>
+    <ReaderSheet :open="sheetOpen" @close="sheetOpen = false" />
   </div>
 </template>
