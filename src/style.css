@@ -239,6 +239,16 @@ button { font: inherit; color: inherit; cursor: pointer; }
 .reader-actions a.primary { flex: 1; background: var(--strong-bg); color: var(--strong-fg); border-color: transparent; }
 
 /* Polecajki */
+.segmented {
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 2px; padding: 3px;
+  border-radius: 14px; background: var(--surface-2);
+}
+.segmented button {
+  min-height: 36px; border: 0; border-radius: 11px; background: transparent; color: var(--text);
+  font-size: 14px; font-weight: 600; transition: background-color 0.2s ease;
+}
+.segmented button[aria-pressed='true'] { background: var(--surface); box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12); }
+:root.dark .segmented button[aria-pressed='true'] { background: #4A3F7A; }
 .filters { display: flex; gap: 8px; overflow-x: auto; margin: 0 -22px; padding: 0 22px; scrollbar-width: none; }
 .filters::-webkit-scrollbar { display: none; }
 .filters button {

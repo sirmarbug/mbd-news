@@ -11,18 +11,35 @@ const index = ref(null);
 const edition = ref(null);
 const error = ref('');
 const filter = ref('Wszystko');
+const type = ref('all');
 const failed = reactive({});
 
 const date = computed(() => route.params.date || index.value?.polecajki?.[0]?.date);
 const isLatest = computed(() => !route.params.date || route.params.date === index.value?.polecajki?.[0]?.date);
 const items = computed(() => edition.value?.items || []);
 const pick = computed(() => items.value.find((x) => x.pick) || items.value[0]);
-const places = computed(() => ['Wszystko', ...new Set(items.value.map((x) => x.where))]);
+// Rodzaj: Filmy (streaming), Seriale, Kino. Platformy pokazujemy tylko te, które są w wybranym rodzaju.
+const TYPES = [
+  { id: 'all', label: 'Wszystko' },
+  { id: 'film', label: 'Filmy' },
+  { id: 'serial', label: 'Seriale' },
+  { id: 'kino', label: 'Kino' },
+];
+const isType = (x, t) => t === 'all'
+  || (t === 'kino' && x.where === 'Kino')
+  || (t === 'film' && x.kind === 'Film' && x.where !== 'Kino')
+  || (t === 'serial' && x.kind === 'Serial');
+const matchesType = (x) => isType(x, type.value);
+const types = computed(() => TYPES.filter((t) => items.value.some((x) => isType(x, t.id))));
+const ofType = computed(() => items.value.filter(matchesType));
+const places = computed(() => ['Wszystko', ...new Set(ofType.value.map((x) => x.where))]);
+const matches = (x) => matchesType(x) && (filter.value === 'Wszystko' || x.where === filter.value);
+function pickType(id) { type.value = id; filter.value = 'Wszystko'; }
 // Sortowanie po ocenie z Filmwebu malejąco; przy równej ocenie wyżej tytuł z większą liczbą ocen.
 // Pozycje bez oceny trafiają na koniec, w kolejności z zestawienia.
 const rating = (x) => (x.filmweb && typeof x.filmweb.rating === 'number' ? x.filmweb.rating : -1);
 const visible = computed(() => items.value
-  .filter((x) => x !== pick.value && (filter.value === 'Wszystko' || x.where === filter.value))
+  .filter((x) => x !== pick.value && matches(x))
   .map((x, i) => ({ x, i }))
   .sort((a, b) => rating(b.x) - rating(a.x) || (b.x.filmweb?.votes || 0) - (a.x.filmweb?.votes || 0) || a.i - b.i)
   .map(({ x }) => x));
@@ -33,6 +50,7 @@ const tag = (w) => TAGS[w] || w.slice(0, 3).toUpperCase();
 watch(() => route.params.date, async () => {
   error.value = '';
   filter.value = 'Wszystko';
+  type.value = 'all';
   try {
     index.value = await getIndex();
     edition.value = date.value ? await getEdition('polecajki', date.value) : null;
@@ -55,11 +73,15 @@ watch(() => route.params.date, async () => {
         <p class="subtitle">Wszystko dostępne najpóźniej do: {{ weekday(edition.validUntil || date).toLowerCase() }}, {{ longDate(edition.validUntil || date) }}</p>
       </header>
 
-      <div class="filters" role="group" aria-label="Filtruj według miejsca">
+      <div class="segmented" role="group" aria-label="Rodzaj">
+        <button v-for="t in types" :key="t.id" type="button" :aria-pressed="type === t.id" @click="pickType(t.id)">{{ t.label }}</button>
+      </div>
+
+      <div v-if="places.length > 2" class="filters" role="group" aria-label="Filtruj według platformy">
         <button v-for="p in places" :key="p" :aria-pressed="filter === p" @click="filter = p">{{ p }}</button>
       </div>
 
-      <router-link v-if="pick && (filter === 'Wszystko' || filter === pick.where)" class="pick" :to="linkTo(pick)">
+      <router-link v-if="pick && matches(pick)" class="pick" :to="linkTo(pick)">
         <img v-if="pick.image && !failed[pick.title]" class="poster-img" :src="pick.image" alt="" referrerpolicy="no-referrer" @error="failed[pick.title] = true" />
         <span v-else class="poster" aria-hidden="true">{{ pick.title }}</span>
         <span class="info">
@@ -70,6 +92,8 @@ watch(() => route.params.date, async () => {
           <span class="w">{{ pick.kind }}, {{ pick.where }}</span>
         </span>
       </router-link>
+
+      <p v-if="!visible.length && !(pick && matches(pick))" class="state">Brak pozycji dla wybranych filtrów.</p>
 
       <div class="titles">
         <router-link v-for="it in visible" :key="it.title" :to="linkTo(it)">
