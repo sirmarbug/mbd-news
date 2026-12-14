@@ -18,7 +18,14 @@ const isLatest = computed(() => !route.params.date || route.params.date === inde
 const items = computed(() => edition.value?.items || []);
 const pick = computed(() => items.value.find((x) => x.pick) || items.value[0]);
 const places = computed(() => ['Wszystko', ...new Set(items.value.map((x) => x.where))]);
-const visible = computed(() => items.value.filter((x) => x !== pick.value && (filter.value === 'Wszystko' || x.where === filter.value)));
+// Sortowanie po ocenie z Filmwebu malejąco; przy równej ocenie wyżej tytuł z większą liczbą ocen.
+// Pozycje bez oceny trafiają na koniec, w kolejności z zestawienia.
+const rating = (x) => (x.filmweb && typeof x.filmweb.rating === 'number' ? x.filmweb.rating : -1);
+const visible = computed(() => items.value
+  .filter((x) => x !== pick.value && (filter.value === 'Wszystko' || x.where === filter.value))
+  .map((x, i) => ({ x, i }))
+  .sort((a, b) => rating(b.x) - rating(a.x) || (b.x.filmweb?.votes || 0) - (a.x.filmweb?.votes || 0) || a.i - b.i)
+  .map(({ x }) => x));
 const TAGS = { Kino: 'KINO', Netflix: 'NFX', 'HBO Max': 'HBO', 'Prime Video': 'PRM', 'Apple TV': 'APL', 'Apple TV+': 'APL' };
 const linkTo = (it) => `/polecajki/${date.value}/${items.value.indexOf(it)}`;
 const tag = (w) => TAGS[w] || w.slice(0, 3).toUpperCase();
