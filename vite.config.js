@@ -18,8 +18,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'favicon-32.png', 'apple-touch-icon.png'],
       manifest: {
-        name: 'mbd-news',
-        short_name: 'mbd-news',
+        name: 'MBD News',
+        short_name: 'MBD News',
         description: 'Codzienna prasówka, weekendowe polecajki filmowe i wydarzenia w Kielcach.',
         lang: 'pl',
         start_url: './',

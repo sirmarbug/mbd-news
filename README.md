@@ -1,6 +1,6 @@
-<p align="center"><img src="branding/logo-mark.svg" width="120" alt="Logo mbd-news"></p>
+<p align="center"><img src="branding/logo-mark.svg" width="120" alt="Logo MBD News"></p>
 
-# mbd-news
+# MBD News
 
 Codzienna prasówka (5:00), weekendowe polecajki filmowe (piątek, 16:00) i tygodniowy przegląd wydarzeń w Kielcach (niedziela wieczorem) jako aplikacja PWA. Treści dodają zaplanowane zadania Claude, a publikacją i sprzątaniem zajmuje się GitHub Actions.
 

@@ -45,7 +45,7 @@ watch(() => route.params.date, load, { immediate: true });
 
 <template>
   <NavBar :title="isLatest ? 'Dziś' : 'Wydanie'" :back="isLatest ? '' : '/archiwum/prasowka'" back-label="Wróć do archiwum">
-    <template v-if="isLatest" #left><img class="nav-logo" :src="'favicon.svg'" alt="mbd-news" /></template>
+    <template v-if="isLatest" #left><img class="nav-logo" :src="'favicon.svg'" alt="MBD News" /></template>
     <template #right><router-link to="/archiwum/prasowka" class="nav-btn" aria-label="Archiwum prasówki"><Icon name="calendar" /></router-link></template>
   </NavBar>
   <main class="screen">

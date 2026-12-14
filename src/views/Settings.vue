@@ -88,6 +88,6 @@ const options = [
       </div>
     </section>
 
-    <p class="version">mbd-news {{ version }}<br />zbudowano {{ built }}</p>
+    <p class="version">MBD News {{ version }}<br />zbudowano {{ built }}</p>
   </main>
 </template>
