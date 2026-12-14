@@ -1,12 +1,13 @@
 <script setup>
-import { ref, computed, watch } from 'vue';
-import { useRoute } from 'vue-router';
+import { ref, computed, watch, onMounted, onBeforeUnmount } from 'vue';
+import { useRoute, useRouter } from 'vue-router';
 import Icon from '../components/Icon.vue';
 import NavBar from '../components/NavBar.vue';
 import { getEdition, sectionColor } from '../data.js';
 import { arrangeSections } from '../sections.js';
 
 const route = useRoute();
+const router = useRouter();
 const edition = ref(null);
 const error = ref('');
 const big = ref(false);
@@ -32,6 +33,19 @@ const pos = computed(() => order.value.findIndex((x) => x.id === section.value?.
 const linkFor = (x) => `/prasowka/${date.value}/${x.id}?i=${x.ii}`;
 const prev = computed(() => (pos.value > 0 ? linkFor(order.value[pos.value - 1]) : null));
 const next = computed(() => (pos.value > -1 && pos.value < order.value.length - 1 ? linkFor(order.value[pos.value + 1]) : null));
+
+// Strzałki ← i → na klawiaturze przełączają poprzednią i następną wiadomość.
+function onKey(e) {
+  if (e.defaultPrevented || e.altKey || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  const t = e.target;
+  if (t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName))) return;
+  const to = e.key === 'ArrowLeft' ? prev.value : e.key === 'ArrowRight' ? next.value : null;
+  if (!to) return;
+  e.preventDefault();
+  router.push(to);
+}
+onMounted(() => window.addEventListener('keydown', onKey));
+onBeforeUnmount(() => window.removeEventListener('keydown', onKey));
 const progress = computed(() => (order.value.length ? ((pos.value + 1) / order.value.length) * 100 : 0));
 const paragraphs = computed(() => (item.value?.summary || '').split(/\n+/).filter(Boolean));
 
