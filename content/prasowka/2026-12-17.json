@@ -1,0 +1,320 @@
+{
+  "date": "2026-12-17",
+  "title": "Codziennik AI",
+  "readingMinutes": 7,
+  "sections": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "items": [
+        {
+          "title": "Apple kupi od Microna pamięci z USA za około 8,5 mld dolarów",
+          "summary": "Apple i Micron ogłosiły w środę umowy warte około 8,5 mld dolarów. Chodzi o pamięci do własnych modemów 5G Apple, produkowane w zakładzie Microna w Manassas w stanie Wirginia. Ma to być pierwsza produkcja pamięci LPDDR5X w Stanach Zjednoczonych. Ruszy w 2028 roku i potrwa dłużej niż do 2030. Micron dołoży ponad 1 mld dolarów na rozbudowę fabryki. Umowa jest częścią obietnicy Apple, że zainwestuje w USA 600 mld dolarów.",
+          "sources": [
+            {
+              "name": "MacDailyNews",
+              "url": "https://macdailynews.com/2026/12/16/micron-and-apple-expand-partnership-with-american-made-memory/"
+            }
+          ]
+        },
+        {
+          "title": "Siri AI w iOS 27.3: 20 trudniejszych pytań dziennie za darmo",
+          "summary": "Po premierze iOS 27.3 użytkownicy trafili na dzienny limit nowej Siri AI. Według CNBC, na które powołuje się MacDailyNews, bez dopłaty można zadać 20 zaawansowanych pytań dziennie na urządzenie. W testach beta limit wynosił 320. Proste polecenia wykonywane na urządzeniu, jak minutnik czy alarm, pozostają bez ograniczeń. Więcej zapytań dają droższe plany iCloud+, od dwukrotności w planie 200 GB do dwudziestokrotności w planie 12 TB. Dokument pomocy Apple nie podaje konkretnych liczb.",
+          "sources": [
+            {
+              "name": "MacDailyNews",
+              "url": "https://macdailynews.com/2026/12/16/upgraded-siri-ai-hits-strict-20-request-daily-limit-in-ios-27-3-prompting-icloud-upgrade-prompts/"
+            }
+          ]
+        },
+        {
+          "title": "Apple Home Collection w sklepach, na razie tylko ze sprzętem LG",
+          "summary": "W środę do sklepów Apple i do sprzedaży internetowej trafiła seria Apple Home Collection. To akcesoria do inteligentnego domu, które współpracują z ekranem HomeView za 299 dolarów. Do końca roku dostępne będą tylko produkty LG: termostaty, wideodzwonek, kamery i zamek do drzwi, w cenach od 200 do 350 dolarów. Termostaty Schneider Electric, drugiego z zapowiadanych partnerów, mają dotrzeć do klientów dopiero na początku 2027 roku.",
+          "sources": [
+            {
+              "name": "MacDailyNews",
+              "url": "https://macdailynews.com/2026/12/16/apple-home-collection-launches-in-stores-today-with-lg-hardware-while-schneider-electric-devices-slip-to-2027/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nowe-technologie",
+      "name": "Nowe technologie",
+      "items": [
+        {
+          "lead": true,
+          "title": "Meta ograniczy nastolatkom w USA Instagram i Facebooka do dwóch godzin dziennie",
+          "summary": "Od lutego nastolatki w USA będą miały domyślny limit dwóch godzin dziennie, liczony łącznie na Instagramie i Facebooku. Wyłączyć go będzie mógł tylko rodzic. Między północą a szóstą rano aplikacje będą domyślnie zablokowane, a powiadomienia ucichną od 22 do 7 i w godzinach szkolnych. Już od środy pojawiają się przypomnienia o przerwie po 15 minutach ciągłego przewijania. To skutek sierpniowej ugody z prokuratorami generalnymi stanów, wartej według TechCrunch do 18 mld dolarów. Około 5 mld z tej kwoty zależy od tego, czy podobne zasady przyjmą TikTok i YouTube.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/"
+            },
+            {
+              "name": "Gizmodo",
+              "url": "https://gizmodo.com/meta-will-soon-limit-teens-to-two-hours-of-social-media-daily-2000853460"
+            }
+          ]
+        },
+        {
+          "title": "Google zapłaci miliard dolarów i pozwoli szkołom wyłączyć AI w wyszukiwarce",
+          "summary": "Google zgodził się zapłacić 1 mld dolarów w ugodzie z amerykańską Federalną Komisją Handlu (FTC). Rodzice i szkoły dostaną możliwość przełączenia wyszukiwarki w tryb bez funkcji sztucznej inteligencji. Rodzice będą też mogli wyłączyć dziecku Gemini. Warunki opisał Reutersowi przedstawiciel FTC. Google był w tym roku krytykowany, bo szkoły nie mogły wyłączyć czatbota wbudowanego w wyszukiwarkę.",
+          "sources": [
+            {
+              "name": "Reuters, Yahoo Finance",
+              "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-google-pay-1-billion-154453529.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "Google pokazuje Titanium, pierwszy duży model AI tylko do cyberbezpieczeństwa",
+          "summary": "Google udostępnił w środę Titanium, swój pierwszy duży model przeznaczony wyłącznie do cyberbezpieczeństwa. Dostęp mają tylko wybrani partnerzy. Według Google pięć zespołów badawczych znalazło z jego pomocą ponad 100 nieznanych wcześniej luk w ciągu 48 godzin. Firma twierdzi, że w trzech testach model wypada lepiej niż GPT Astra i Claude Fable. Titanium ma szukać błędów, sprawdzać, czy da się je wykorzystać, i je łatać.",
+          "sources": [
+            {
+              "name": "TechCrunch",
+              "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+            },
+            {
+              "name": "AIBriefs",
+              "url": "https://aibriefs.news/briefing/2026-12-16"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://techmeme.com/river"
+            }
+          ]
+        },
+        {
+          "title": "Gemini Live Duplex 1: głosowy model Google, który słucha i mówi jednocześnie",
+          "summary": "Google wypuścił w środę dwa modele do rozmów głosowych: Gemini Live 1 i Gemini Live Duplex 1. Drugi jest pierwszym modelem firmy działającym w trybie full-duplex, czyli takim, który może słuchać i mówić w tym samym czasie. Zadebiutował na pierwszym miejscu rankingu modeli głosowych Artificial Analysis, a Gemini Live 1 zajął trzecie. Live 1 obsługuje ponad 70 języków i ponad 2000 głosów. Oba są dostępne dla programistów.",
+          "sources": [
+            {
+              "name": "AIBriefs",
+              "url": "https://aibriefs.news/briefing/2026-12-16"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://techmeme.com/river"
+            }
+          ]
+        },
+        {
+          "title": "Physical Intelligence pokazuje model π1 dla robotów i według „Forbesa” zbiera 1,5 mld dolarów",
+          "summary": "Firma Physical Intelligence, która tworzy AI do sterowania robotami, przedstawiła w środę nowy model podstawowy π1. Tego samego dnia „Forbes” podał, powołując się na swoje źródło, że spółka zebrała 1,5 mld dolarów przy wycenie 20,6 mld. Informacje znamy z przeglądu nagłówków serwisu Techmeme.",
+          "sources": [
+            {
+              "name": "Techmeme",
+              "url": "https://techmeme.com/river"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gry-wideo",
+      "name": "Gry wideo",
+      "items": [
+        {
+          "title": "EA trafi pod skrzydła nowej saudyjskiej grupy Savvy Entertainment",
+          "summary": "Saudyjski fundusz PIF tworzy Savvy Entertainment, następcę Savvy Games Group, i chce włączyć do niego Electronic Arts jako spółkę zależną. Na czele całości stanie Andrew Wilson, który pozostanie też szefem EA. Marka EA ma zostać zachowana. W grupie są już Scopely i ESL FACEIT Group. Zmiana wymaga jeszcze zgody regulatorów. PIF z partnerami kupił EA za 55 mld dolarów, a transakcję zamknięto w sierpniu.",
+          "sources": [
+            {
+              "name": "This Week in Videogames",
+              "url": "https://thisweekinvideogames.com/news/saudi-arabia-announces-plans-to-make-ea-a-subsidiary-of-rebranded-savvy-entertainment/"
+            },
+            {
+              "name": "Game Developer",
+              "url": "https://www.gamedeveloper.com/business/saudi-arabia-s-public-investment-fund-officially-merges-savvy-games-group-with-electronic-arts"
+            }
+          ]
+        },
+        {
+          "title": "Steam w 2026 roku: nowe gry to tylko 10% czasu graczy",
+          "summary": "Valve podało w podsumowaniu Steam Replay 2026, że na gry wydane w ostatnim roku przypadło 10% czasu spędzonego na Steamie. Rok wcześniej było to 14%. Najwięcej, 46%, zabrały tytuły mające co najmniej osiem lat. Mediana to cztery gry na użytkownika, tyle samo co w 2025 roku. Nowości jest przy tym coraz więcej: według SteamDB w tym roku wyszło ich ponad 34 tysiące.",
+          "sources": [
+            {
+              "name": "This Week in Videogames",
+              "url": "https://thisweekinvideogames.com/news/only-10-of-total-playtime-on-steam-was-spent-on-new-releases-in-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Roblox: 138 milionów graczy dziennie mimo nowych zabezpieczeń",
+          "summary": "Według raportu firmy Gamefam z Robloxa korzysta w 2026 roku 138 mln osób dziennie, o 102% więcej niż w 2023. Przeciętny gracz spędza tam ponad 2,7 godziny dziennie. Osoby poniżej 13 lat stanowią 34% użytkowników, a dorośli 29%. Po wprowadzeniu w USA narzędzia Roblox Build jednego dnia, 9 grudnia, powstało 824 700 nowych gier. To 3,5 raza więcej niż średnia z poprzedniego miesiąca.",
+          "sources": [
+            {
+              "name": "This Week in Videogames",
+              "url": "https://thisweekinvideogames.com/news/roblox-hits-138-million-daily-active-users-in-2026-despite-safety-products-and-policies-that-impacted-user-numbers/"
+            }
+          ]
+        },
+        {
+          "title": "Przenośna konsola Playdate tanieje do 199 dolarów",
+          "summary": "Panic obniżył cenę przenośnej konsoli Playdate z 229 do 199 dolarów. Współzałożyciel firmy Cabel Sasser tłumaczy, że koszty spadły dzięki nowej współpracy z Teenage Engineering. Pomaga też to, że urządzenie ma tylko 16 MB pamięci, więc słabiej odczuwa jej niedobory na rynku. Niższa cena obowiązuje na razie w USA. Do Europy tańsze egzemplarze mają trafić w najbliższym czasie.",
+          "sources": [
+            {
+              "name": "Game Developer",
+              "url": "https://www.gamedeveloper.com/console/panic-lowers-price-of-playdate-to-199"
+            }
+          ]
+        },
+        {
+          "title": "Twórcy Splitgate rozliczają się z porażek i wracają z 25-osobowym zespołem",
+          "summary": "Studio 1047 Games opublikowało szczere podsumowanie swoich niepowodzeń. Zespół urósł do prawie 200 osób, a po zwolnieniach liczy około 25. Dzięki pieniądzom od pierwszych inwestorów pod koniec stycznia wróci dobieranie graczy w Splitgate, Splitgate: Arena Reloaded i Empulse. Empulse od marca będzie darmowe, a osoby, które je kupiły, dostaną następną grę studia bez opłat. Ma to być tytuł kupowany raz, bez modelu usługowego.",
+          "sources": [
+            {
+              "name": "This Week in Videogames",
+              "url": "https://thisweekinvideogames.com/news/splitgate-developer-1047-games-publishes-postmortem-on-fps-failures/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja",
+      "items": [
+        {
+          "title": "Audi zbuduje pierwszą fabrykę w USA. Volkswagen zatwierdził 4 mld dolarów",
+          "summary": "Rada nadzorcza Volkswagena jednogłośnie zgodziła się w środę na budowę pierwszej fabryki Audi w Stanach Zjednoczonych. Zakład w stanie Georgia ma kosztować około 4 mld dolarów i dać pracę około 4500 osobom. Na początku lat 30. ma zacząć wytwarzać około 200 tysięcy aut rocznie. Audi importuje dziś wszystkie samochody sprzedawane w USA i płaci z tego powodu około 1 mld euro ceł rocznie. Niepewna pozostaje przyszłość czterech niemieckich zakładów koncernu.",
+          "sources": [
+            {
+              "name": "Reuters, Investing.com",
+              "url": "https://www.investing.com/news/stock-market-news/volkswagen-board-clears-way-for-audi-units-first-plant-in-us-5089579"
+            },
+            {
+              "name": "Automotive World",
+              "url": "https://automotiveworld.com/news/volkswagen-board-approves-audi-plant-in-georgia-us"
+            }
+          ]
+        },
+        {
+          "title": "W czwartek diesel najwyżej po 6,79 zł, benzyna 95 po 5,86 zł",
+          "summary": "Ceny maksymalne paliw znów spadły. W czwartek 17 grudnia za litr oleju napędowego zapłacimy najwyżej 6,79 zł, o 5 groszy mniej niż w środę. Benzyna 95 kosztuje do 5,86 zł (2 grosze mniej), a 98 do 6,47 zł (grosz mniej). Od końca października limit dla diesla zmalał o 1,49 zł. Program z niższym VAT-em i akcyzą ma według obecnych zasad działać do 31 grudnia.",
+          "sources": [
+            {
+              "name": "Rzeczpospolita",
+              "url": "https://energia.rp.pl/paliwa/art45645101-ceny-paliwa-nadal-spadaja-jest-nowe-obwieszczenie-ministra-energii"
+            },
+            {
+              "name": "Motoguru",
+              "url": "https://motoguru.pl/na-czasie/ceny-paliw-17-grudnia-2026-diesel-po-679-zl-benzyna-po-586-zl/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauka",
+      "name": "Nauka",
+      "items": [
+        {
+          "title": "Najczystsza chemicznie galaktyka, jaką znaleziono w młodym Wszechświecie",
+          "summary": "Astronomowie znaleźli galaktykę, w której prawie nie ma pierwiastków cięższych od wodoru i helu. Obiekt UMP-DLA-1 zawiera ich 11 tysięcy razy mniej niż Słońce. Jego światło biegło do nas 12,6 mld lat. Galaktyka ma prawdopodobnie mniej niż 10 tysięcy gwiazd, a wykryto ją tylko dlatego, że leży dokładnie na tle jasnego kwazara. Odkrycie, opisane w „Nature”, wyklucza część modeli powstawania pierwszych gwiazd.",
+          "sources": [
+            {
+              "name": "EurekAlert, Max Planck Institute for Astronomy",
+              "url": "https://www.eurekalert.org/news-releases/1156023"
+            }
+          ]
+        },
+        {
+          "title": "Mapa 25 tysięcy neuronów pokazuje, jak okablowany jest mózg myszy",
+          "summary": "Konsorcjum BICCN opublikowało bardzo szczegółową mapę połączeń w mózgu myszy. Obejmuje ponad 25 tysięcy cyfrowo odtworzonych neuronów, z których 10 tysięcy sprawdzono ręcznie. Analiza z użyciem uczenia maszynowego pokazała, że połączenia układają się w powtarzalne, nieprzypadkowe wzory. Wyniki ukazały się w „Nature”, a dane są bezpłatnie dostępne w internecie.",
+          "sources": [
+            {
+              "name": "NIH",
+              "url": "https://www.nih.gov/news-events/news-releases/expansive-blueprint-neuronal-circuitry-reveals-hidden-rules-brain-architecture"
+            },
+            {
+              "name": "Nature",
+              "url": "https://www.nature.com/nature/volumes/660/issues/8145"
+            }
+          ]
+        },
+        {
+          "title": "Neandertalczycy oddzielali ciała zmarłych od kości, ale nie po to, żeby je jeść",
+          "summary": "Neandertalczycy z obozowiska Les Pradelles we Francji 57 tysięcy lat temu usuwali ciało z kości swoich zmarłych. Nowe badanie w „Science Advances” wskazuje, że raczej nie chodziło o jedzenie. Ślady cięć na kościach ludzi różnią się od tych na kościach reniferów, które rozbierano na mięso i szpik. Co dokładnie oznaczał ten zwyczaj, nie wiadomo.",
+          "sources": [
+            {
+              "name": "EurekAlert, AAAS",
+              "url": "https://www.eurekalert.org/news-releases/1155752"
+            }
+          ]
+        },
+        {
+          "title": "Martwa gwiazda i niedoszła gwiazda: para, jakiej dotąd nie znano",
+          "summary": "Astronomowie z Uniwersytetu w Warwick opisali układ V3101 Cyg, oddalony o około 353 lata świetlne. Tworzą go lekki biały karzeł i brązowy karzeł, czyli obiekt zbyt mały, by stać się gwiazdą. To jedyna znana taka para. Układ zauważył w 2019 roku japoński miłośnik astronomii Hideo Nishimura, gdy rozbłysł około 10 tysięcy razy jaśniej niż zwykle.",
+          "sources": [
+            {
+              "name": "Universe Today",
+              "url": "https://www.universetoday.com/articles/a-dead-white-dwarf-and-a-failed-brown-dwarf-make-an-unlikely-pair"
+            }
+          ]
+        },
+        {
+          "title": "Obiecujący lek na bardzo rzadką chorobę naczyń, na razie u myszy",
+          "summary": "Badacze z Uniwersytetu Pensylwanii opracowali cząsteczkę, która usuwa wadliwe białko TREX1, przyczynę rzadkiej choroby genetycznej RVCL. Cierpi na nią około 200 osób na świecie, a większość chorych żyje z nią krócej niż 10 lat. U myszy wadliwe białko prawie zniknęło, a wątroba pozostała zdrowa. Wyniki opisano w „Nature”. Zespół chce przejść do badań z udziałem ludzi, ale najpierw musi sprawdzić bezpieczeństwo leku.",
+          "sources": [
+            {
+              "name": "BrightSurf, University of Pennsylvania",
+              "url": "https://www.brightsurf.com/news/8OMXVGN1/small-molecule-drug-shows-promise-in-rare-genetic-disease.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pilka-nozna",
+      "name": "Piłka nożna",
+      "items": [
+        {
+          "title": "Jagiellonia wygrywa zaległy mecz z Pogonią i awansuje na piąte miejsce",
+          "summary": "Jagiellonia Białystok pokonała u siebie Pogoń Szczecin 1:0 w zaległym meczu 4. kolejki Ekstraklasy. Jedynego gola strzelił w 43. minucie Ousmane Sow po podaniu Szmyta. Gospodarze awansowali na piąte miejsce, a Pogoń spadła na ósme. Jagiellonia szybko straciła Jesúsa Imaza, który zszedł w 17. minucie z urazem ręki. W końcówce goście naciskali, ale Abramowicz zachował czyste konto.",
+          "sources": [
+            {
+              "name": "Stolica Sportu",
+              "url": "https://stolicasportu.pl/newsy/pilka-nozna/ekstraklasa/jagiellonia-pokonala-pogon-1-0-po-golu-sowa-imaz-zszedl-z-urazem-reki/18431"
+            },
+            {
+              "name": "TVP Sport",
+              "url": "https://sport.tvp.pl/97077417/pko-bp-ekstraklasa-jagiellonia-wygrala-z-pogonia-w-zaleglym-meczu-4-kolejki"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inne",
+      "name": "Inne, dobre wieści",
+      "items": [
+        {
+          "title": "Warta Zawiercie w półfinale klubowych mistrzostw świata",
+          "summary": "Siatkarze Aluronu CMC Warty Zawiercie pokonali w Sosnowcu Ziraat Bankkart Ankara 3:0 (25:21, 25:23, 25:18) i są już w półfinale klubowych mistrzostw świata. Wygrana praktycznie zapewnia im pierwsze miejsce w grupie A. Dzięki temu w półfinale prawdopodobnie ominą broniącą tytułu Perugię. Na koniec fazy grupowej zagrają z mistrzem Ameryki Południowej Volei Renata, który przegrał oba dotychczasowe mecze.",
+          "sources": [
+            {
+              "name": "Interia Sport",
+              "url": "https://sport.interia.pl/siatkowka/news-polscy-siatkarze-rozbili-rywali-w-hicie-ms-pierwszy-cel-zrea,nId,23589246"
+            },
+            {
+              "name": "Polsat Sport",
+              "url": "https://www.polsatsport.pl/wiadomosc/2026-12-15/klubowe-mistrzostwa-swiata-siatkarzy-2026-wyniki-meczow/"
+            },
+            {
+              "name": "Polsat Sport",
+              "url": "https://www.polsatsport.pl/wiadomosc/2026-12-15/polski-klub-jeszcze-nigdy-nie-zdobyl-tego-trofeum-dla-nas-lepiej-zeby-sie-poklocili/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
