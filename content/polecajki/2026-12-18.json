@@ -1,0 +1,502 @@
+{
+  "date": "2026-12-18",
+  "validUntil": "2026-12-20",
+  "items": [
+    {
+      "pick": true,
+      "title": "Avengers: Doomsday",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "akcja, sci-fi",
+      "why": "Od 16.12. Wielkie zgromadzenie bohaterów Marvela przeciwko Doktorowi Doomowi, którego gra Robert Downey Jr.",
+      "url": "https://rozrywka.spidersweb.pl/avengers-doomsday-zwiastun-trailer-finalowy-ostateczny-kiedy-polska-premiera-obsada-fabula",
+      "description": "Bohaterowie z trzech różnych uniwersów zostają wciągnięci w konflikt, od którego zależy ich przyszłość. Naprzeciw nich staje Victor von Doom, przeciwnik, z jakim żadne z nich dotąd się nie mierzyło. To pierwsza z dwóch części finału Sagi Multiwersum, prowadząca do filmu „Avengers: Secret Wars”.",
+      "filmweb": {
+        "rating": 5.9,
+        "votes": 7442,
+        "url": "https://www.filmweb.pl/film/Avengers%3A+Doomsday-2026-10016660"
+      },
+      "image": "https://fwcdn.pl/fpo/66/60/10016660/8260205.3.jpg",
+      "trailer": {
+        "youtubeId": "E1QB3WVpPrM"
+      }
+    },
+    {
+      "title": "Diuna: Część trzecia",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "sci-fi",
+      "why": "Od dziś. Denis Villeneuve zamyka trylogię: Paul Atryda jest imperatorem i mierzy się ze skutkami własnych decyzji.",
+      "url": "https://rozrywka.spidersweb.pl/diuna-3-czesc-recenzja-opinie-premiera-polska-bilety-kino",
+      "description": "Akcja toczy się blisko dwadzieścia lat po tym, jak Paul Atryda przejął władzę nad Imperium. Święta wojna Fremenów prowadzona w jego imieniu ogarnęła galaktykę, a wokół tronu narasta spisek. Paul musi zmierzyć się z konsekwencjami swoich wyborów i zagrożeniem dla najbliższych.",
+      "filmweb": {
+        "rating": 7.2,
+        "votes": 5200,
+        "url": "https://www.filmweb.pl/film/Diuna%3A+Cz%C4%99%C5%9B%C4%87+trzecia-2026-10068059"
+      },
+      "image": "https://fwcdn.pl/fpo/80/59/10068059/8274461.3.jpg",
+      "trailer": {
+        "youtubeId": "Ob8NI2sus-4"
+      }
+    },
+    {
+      "title": "Drakula",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "komedia",
+      "why": "Od dziś. Radu Jude po swojemu rozprawia się z legendą wampira w satyrycznej, blisko trzygodzinnej komedii.",
+      "url": "https://www.filmweb.pl/film/Drakula-2025-10069663",
+      "description": "Reżyser zatrudniony do nakręcenia filmu o Drakuli nie ma pomysłu, więc prosi o pomoc model sztucznej inteligencji, który podsuwa mu kolejne, coraz dziwniejsze historie. Równolegle aktor grający wampira w widowisku dla zamożnych turystów w Transylwanii planuje ucieczkę ze sceniczną partnerką. Całość składa się z rozdziałów i filmów w filmie.",
+      "filmweb": {
+        "rating": 5.7,
+        "votes": 291,
+        "url": "https://www.filmweb.pl/film/Drakula-2025-10069663"
+      },
+      "image": "https://fwcdn.pl/fpo/96/63/10069663/8273888.3.jpg",
+      "trailer": {
+        "youtubeId": "0bVZjAIaPBE"
+      }
+    },
+    {
+      "title": "Król wędrowców",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "familijny",
+      "why": "Od dziś. Holenderskie kino familijne o jedenastolatce, która po latach odzyskuje kontakt z ojcem.",
+      "url": "https://www.filmweb.pl/film/Kr%C3%B3l+w%C4%99drowc%C3%B3w-2025-10122776",
+      "description": "Jedenastoletnia Meissy cieszy się, gdy jej ojciec Tom wraca po latach podróży. Matka próbuje trzymać ich z dala od siebie, więc dziewczynka odwiedza go w tajemnicy. Zamiast włóczęgi żyjącego w biedzie odkrywa świat pełen niezwykłych opowieści.",
+      "image": "https://fwcdn.pl/fpo/27/76/10122776/8273889.3.jpg"
+    },
+    {
+      "title": "Wiklinowy mąż",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "komedia romantyczna, fantasy",
+      "why": "Od 11.12. Olivia Colman zamawia sobie męża z wikliny, a gra go Alexander Skarsgård.",
+      "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
+      "description": "W małej nadmorskiej wiosce samotna rybaczka jest wyśmiewana przez sąsiadów, bo nie ma męża. Zleca więc miejscowemu koszykarzowi, żeby uplótł jej go z wikliny. Wiklinowy mężczyzna ożywa, a jego obecność budzi w zamkniętej społeczności zazdrość i fascynację.",
+      "filmweb": {
+        "rating": 6.8,
+        "votes": 2100,
+        "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008"
+      },
+      "image": "https://fwcdn.pl/fpo/80/08/10108008/8279451.3.jpg",
+      "trailer": {
+        "youtubeId": "MJOEqYrr_LY"
+      }
+    },
+    {
+      "title": "Dzika noc 2",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "świąteczny, czarna komedia",
+      "why": "Od 04.12. David Harbour wraca jako Święty Mikołaj, który tym razem broni centrum handlowego przed gangsterami.",
+      "url": "https://www.ppe.pl/news/420989/david-harbour-jako-swiety-mikolaj-thor-w-zwiastunie-dzikiej-nocy-2-to-bedzie-szalona-opowiesc.html",
+      "description": "Zgorzkniały Mikołaj, który kiedyś rozprawił się z oddziałem najemników, tym razem traci swoje moce i musi radzić sobie jak zwykły człowiek. Zostaje uwięziony w centrum handlowym opanowanym przez bezwzględnego gangstera i jego ludzi. Pomagają mu pani Mikołajowa i pracownicy galerii.",
+      "filmweb": {
+        "rating": 6.2,
+        "votes": 994,
+        "url": "https://www.filmweb.pl/film/Dzika+noc+2-2026-10088876"
+      },
+      "image": "https://fwcdn.pl/fpo/88/76/10088876/8279224.3.jpg",
+      "trailer": {
+        "youtubeId": "Hs5PrFL5zgk"
+      }
+    },
+    {
+      "title": "Asteriks i Obeliks: Królestwo Nubii",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "animacja, familijny",
+      "why": "Od 04.12. Nowa animowana przygoda Galów dla całej rodziny, tym razem z wyprawą do Nubii.",
+      "url": "https://www.rankino.pl/premiery/grudzien-2026",
+      "description": "Ostatnia galijska wioska wciąż opiera się Rzymianom dzięki magicznemu napojowi druida. Przez pomyłkę do wywaru trafia eliksir młodości i większość mieszkańców zamienia się w dzieci. Asteriks, Obeliks i Idefiks ruszają daleko na południe, do królestwa Nubii, po nasiono baobabu potrzebne do antidotum.",
+      "filmweb": {
+        "rating": 6.6,
+        "votes": 599,
+        "url": "https://www.filmweb.pl/film/Asteriks+i+Obeliks%3A+Kr%C3%B3lestwo+Nubii-2026-10053410"
+      },
+      "image": "https://fwcdn.pl/fpo/34/10/10053410/8271988.3.jpg",
+      "trailer": {
+        "youtubeId": "0S5foqi9y40"
+      }
+    },
+    {
+      "title": "Behemot!",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "muzyczny, dramat",
+      "why": "Od 04.12. Pedro Pascal jako wiolonczelista wracający do Los Angeles w nowym filmie Tony'ego Gilroya.",
+      "url": "https://www.filmweb.pl/film/Behemot-2026-10091549",
+      "description": "Wiolonczelista Alex Serian wraca do rodzinnego Los Angeles po około dwudziestu latach tras koncertowych. Zaczyna pracować przy muzyce filmowej, a powrót zmusza go do konfrontacji z chorą matką, bratem i nieudanymi związkami. Opowieść jest nielinearna: kolejne utwory przywołują wspomnienia.",
+      "filmweb": {
+        "rating": 6.5,
+        "votes": 1700,
+        "url": "https://www.filmweb.pl/film/Behemot-2026-10091549"
+      },
+      "image": "https://fwcdn.pl/fpo/15/49/10091549/8274417.3.jpg",
+      "trailer": {
+        "youtubeId": "LH6Ddczl4XE"
+      }
+    },
+    {
+      "title": "Violetta Villas",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "biograficzny, dramat",
+      "why": "Od 27.11. Sandra Drzymalska jako polska diwa w biografii opowiedzianej z perspektywy jej syna.",
+      "url": "https://www.tvp.info/96130187/premiera-filmu-violetta-villas-w-rezyserii-karoliny-bielawskiej-27-listopada-w-tytulowej-roli-wystapila-sandra-drzymalska",
+      "description": "Biografia artystki, której talent zaprowadził ją na sceny Paryża i Las Vegas. Historię poznajemy oczami syna, który obserwuje jej wzlot i upadek. W centrum jest trudna relacja matki i dziecka, rywalizującego o jej uwagę z karierą i potrzebą wolności.",
+      "filmweb": {
+        "rating": 6.0,
+        "votes": 3397,
+        "url": "https://www.filmweb.pl/film/Violetta+Villas-2026-10015384"
+      },
+      "image": "https://fwcdn.pl/fpo/53/84/10015384/8264745.3.jpg",
+      "trailer": {
+        "youtubeId": "48eiNFf10as"
+      }
+    },
+    {
+      "title": "Igrzyska śmierci: Wschód słońca w dniu dożynek",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "sci-fi, akcja",
+      "why": "Od 20.11. Prequel serii o młodym Haymitchu Abernathym i pięćdziesiątych Głodowych Igrzyskach.",
+      "url": "https://www.telepolis.pl/rozrywka/igrzyska-smierci-wracaja-do-kin-20-listopada-premiera",
+      "description": "Akcja rozgrywa się 24 lata przed wydarzeniami z pierwszych filmów. Szesnastoletni Haymitch Abernathy z Dwunastego Dystryktu zostaje wylosowany do pięćdziesiątych Głodowych Igrzysk, w których bierze udział dwa razy więcej trybutów niż zwykle. Odcięty od rodziny i ukochanej musi przetrwać na wyjątkowo groźnej arenie.",
+      "filmweb": {
+        "rating": 7.0,
+        "votes": 16661,
+        "url": "https://www.filmweb.pl/film/Igrzyska+%C5%9Bmierci:+Wsch%C3%B3d+s%C5%82o%C5%84ca+w+dniu+do%C5%BCynek-2026-10077927"
+      },
+      "image": "https://fwcdn.pl/fpo/79/27/10077927/8215299.3.jpg",
+      "trailer": {
+        "youtubeId": "uAbBUpsl9CE"
+      }
+    },
+    {
+      "title": "Ray Gunn",
+      "kind": "Film",
+      "where": "Netflix",
+      "genre": "animacja, kryminał, sci-fi",
+      "why": "Od dziś. Animowany kryminał noir w retrofuturystycznym mieście od Brada Birda, twórcy „Iniemamocnych”.",
+      "url": "https://www.ppe.pl/news/437010/netflix-ma-nowa-propozycje-na-swieta-to-animacja-od-tworcy-iniemamocnych-z-gwiazdorska-obsada.html",
+      "description": "W Metropii, ogromnym retrofuturystycznym mieście, ludzie żyją obok kosmitów. Prywatny detektyw Raymond Gunn, były policjant bez szczęścia, pracuje z jednookim partnerem z innej planety. Zlecenie dotyczące gwiazdy Venus Novy, którą mąż podejrzewa o romans, szybko zamienia się w dużo poważniejszą sprawę.",
+      "filmweb": {
+        "rating": 7.4,
+        "votes": 386,
+        "url": "https://www.filmweb.pl/film/Ray+Gunn-2026-10008914"
+      },
+      "image": "https://fwcdn.pl/fpo/89/14/10008914/8275040.3.jpg",
+      "trailer": {
+        "youtubeId": "YeejFQAKKrc"
+      }
+    },
+    {
+      "title": "Zły dzień",
+      "kind": "Film",
+      "where": "Netflix",
+      "genre": "akcja, komedia",
+      "why": "Od 11.12. Cameron Diaz jako samotna matka, której jeden dzień wymyka się spod kontroli.",
+      "url": "https://naekranie.pl/aktualnosci/zly-dzien-netflix-zwiastun-1793985810",
+      "description": "Joy, samotna matka, obiecuje młodszej córce, że nie opuści jej meczu piłkarskiego. Od rana wszystko idzie źle: odholowany samochód, komplikacje z odwiezieniem ojca na dializę i kolejne wpadki. W końcu ściga ją policja, a ona wciąż próbuje dotrzymać jednej małej obietnicy.",
+      "filmweb": {
+        "rating": 5.3,
+        "votes": 2600,
+        "url": "https://www.filmweb.pl/film/Z%C5%82y+dzie%C5%84-2026-10135645"
+      },
+      "image": "https://fwcdn.pl/fpo/56/45/10135645/8286779.3.jpg",
+      "trailer": {
+        "youtubeId": "m_F0Mabj28Y"
+      }
+    },
+    {
+      "title": "Mission: Impossible – The Final Reckoning",
+      "kind": "Film",
+      "where": "Netflix",
+      "genre": "sensacyjny",
+      "why": "Od 17.12. Ostatnia jak dotąd misja Ethana Hunta z Tomem Cruise'em trafia do biblioteki Netflixa.",
+      "url": "https://rozrywka.spidersweb.pl/netflix-nowosci-grudzien-2026-filmy-seriale-co-obejrzec",
+      "description": "Ethan Hunt i zespół IMF dalej ścigają Byt, sztuczną inteligencję, która przeniknęła do sieci wywiadowczych na całym świecie. Na tym samym tropie są rządy mocarstw i tajemnicza postać z przeszłości Ethana. Do drużyny dołączają nowi sojusznicy, a czasu jest coraz mniej.",
+      "filmweb": {
+        "rating": 6.4,
+        "votes": 25000,
+        "url": "https://www.filmweb.pl/film/Mission%3A+Impossible+The+Final+Reckoning-2025-832339"
+      },
+      "image": "https://fwcdn.pl/fpo/23/39/832339/8176375.3.jpg",
+      "trailer": {
+        "youtubeId": "_Pe2pMz9UwI"
+      }
+    },
+    {
+      "title": "Facet z workiem",
+      "kind": "Film",
+      "where": "Prime Video",
+      "genre": "świąteczny, komedia, akcja",
+      "why": "Od 02.12. Arnold Schwarzenegger jako Święty Mikołaj, który do odzyskania worka wynajmuje złodzieja granego przez Alana Ritchsona.",
+      "url": "https://www.ppe.pl/news/435218/amazon-prime-video-z-najwazniejsza-premiera-tygodnia-arnold-schwarzenegger-i-alan-ritchson-w-nowosci.html",
+      "description": "Tuż przed Wigilią zbuntowany elf kradnie Mikołajowi magiczny czerwony worek. Mikołaj zwraca się o pomoc do Vance'a, byłego zawodowego złodzieja z listy niegrzecznych. Ten zbiera ekipę do skoku, w którym pomagają elfy i renifery.",
+      "filmweb": {
+        "rating": 5.3,
+        "votes": 4061,
+        "url": "https://www.filmweb.pl/film/Facet+z+workiem-2026-10101028"
+      },
+      "image": "https://fwcdn.pl/fpo/10/28/10101028/8270653.3.jpg",
+      "trailer": {
+        "youtubeId": "JfZ7rKknJBo"
+      }
+    },
+    {
+      "title": "Kaszpirowski",
+      "kind": "Film",
+      "where": "HBO Max",
+      "genre": "dokumentalny",
+      "why": "Od dziś. Polski dokument o fenomenie telewizyjnych seansów Anatolija Kaszpirowskiego.",
+      "url": "https://www.wirtualnemedia.pl/dokument-o-kaszpirowskim-w-hbo-znamy-date-premiery,7337424971196864a",
+      "description": "Portret uzdrowiciela i hipnotyzera, którego telewizyjne seanse na przełomie lat 80. i 90. oglądały miliony ludzi w krajach bloku wschodniego. Film pyta, skąd wzięła się ta masowa fascynacja w czasie rozpadu ZSRR i transformacji. Zawiera rozmowę z samym Kaszpirowskim.",
+      "filmweb": {
+        "rating": 7.1,
+        "votes": 55,
+        "url": "https://www.filmweb.pl/film/Kaszpirowski-2026-10081350"
+      },
+      "image": "https://fwcdn.pl/fpo/13/50/10081350/8273869.3.jpg",
+      "trailer": {
+        "youtubeId": "4oP08xAp1L0"
+      }
+    },
+    {
+      "title": "Beetlejuice Beetlejuice",
+      "kind": "Film",
+      "where": "HBO Max",
+      "genre": "fantasy, czarna komedia",
+      "why": "Od 19.12. Powrót Michaela Keatona i Tima Burtona do Winter River, z Winoną Ryder i Jenną Ortegą.",
+      "url": "https://rozrywka.spidersweb.pl/hbo-max-koniec-grudnia-2026-premiery-nowosci-zapowiedzi-filmy-seriale-harry-potter",
+      "description": "Po rodzinnej tragedii rodzina Deetzów wraca do Winter River. Zbuntowana córka Lydii, Astrid, znajduje na strychu makietę miasteczka i otwiera się przejście do zaświatów. Wystarczy trzy razy wypowiedzieć imię Beetlejuice'a, żeby zapanował chaos.",
+      "filmweb": {
+        "rating": 6.3,
+        "votes": 47000,
+        "url": "https://www.filmweb.pl/film/Beetlejuice+Beetlejuice-2024-655222"
+      },
+      "image": "https://fwcdn.pl/fpo/52/22/655222/8137148.3.jpg",
+      "trailer": {
+        "youtubeId": "uDRknhIouEU"
+      }
+    },
+    {
+      "title": "Top Gun: Maverick",
+      "kind": "Film",
+      "where": "HBO Max",
+      "genre": "akcja",
+      "why": "Od 19.12. Tom Cruise ponownie za sterami myśliwca; tego samego dnia dochodzi też pierwszy „Top Gun”.",
+      "url": "https://rozrywka.spidersweb.pl/hbo-max-koniec-grudnia-2026-premiery-nowosci-zapowiedzi-filmy-seriale-harry-potter",
+      "description": "Po ponad trzydziestu latach służby w marynarce Maverick zostaje instruktorem. Ma przygotować grupę najlepszych pilotów do wyjątkowo trudnej misji. Jest wśród nich Rooster, syn jego zmarłego przyjaciela Goose'a, przez co Maverick musi zmierzyć się z własną przeszłością.",
+      "filmweb": {
+        "rating": 7.8,
+        "votes": 150202,
+        "url": "https://www.filmweb.pl/film/Top+Gun%3A+Maverick-2022-602101"
+      },
+      "image": "https://fwcdn.pl/fpo/21/01/602101/8014563_2.3.jpg",
+      "trailer": {
+        "youtubeId": "93eVfkqjEU0"
+      }
+    },
+    {
+      "title": "Droga wojowniczego dzieciaka",
+      "kind": "Film",
+      "where": "Apple TV",
+      "genre": "akcja, dramat",
+      "why": "Od 25.11. Chris Pratt jako komandos Navy SEALs, który przez wakacje trenuje nękanego w szkole siostrzeńca.",
+      "url": "https://9to5mac.com/2026/11/25/apple-tv-just-added-new-movie-to-expanding-lineup-more-coming-soon/",
+      "description": "Marc jest uczniem, któremu nie idzie ani w nauce, ani w sporcie, a w szkole jest nękany. Na lato przyjeżdża do niego wujek Jake, odznaczony komandos Navy SEALs, który leczy kontuzję. Jake układa dla chłopca program treningowy i uczy go odwagi, sam mierząc się z własnymi problemami.",
+      "filmweb": {
+        "rating": 6.0,
+        "votes": 657,
+        "url": "https://www.filmweb.pl/film/Way+of+the+Warrior+Kid-2025-10096574"
+      },
+      "image": "https://fwcdn.pl/fpo/65/74/10096574/8275729.3.jpg",
+      "trailer": {
+        "youtubeId": "R1ECMLrwDYQ"
+      }
+    },
+    {
+      "title": "Duma i uprzedzenie",
+      "kind": "Serial",
+      "where": "Netflix",
+      "genre": "melodramat, kostiumowy",
+      "why": "Od 03.12. Nowa, sześcioodcinkowa adaptacja Jane Austen z Emmą Corrin i Jackiem Lowdenem; cały sezon od razu.",
+      "url": "https://www.ppe.pl/news/435326/netflix-z-legendarna-historia-ta-nowosc-na-podstawie-bestsellera-ma-zachwycic-wielu-widzow.html",
+      "description": "W sąsiedztwie domu pięciu sióstr Bennet w Hertfordshire pojawiają się zamożni kawalerowie. Jane zakochuje się w panu Bingleyu, a Elizabeth ściera się z jego dumnym przyjacielem, panem Darcym. Kolejne spotkania i rodzinne skandale każą jej przemyśleć własne uczucia.",
+      "filmweb": {
+        "rating": 5.9,
+        "votes": 1100,
+        "url": "https://www.filmweb.pl/serial/Duma+i+uprzedzenie-2026-10078749"
+      },
+      "image": "https://fwcdn.pl/fpo/87/49/10078749/8275569_1.3.jpg",
+      "trailer": {
+        "youtubeId": "XLba0x5yfs4"
+      }
+    },
+    {
+      "title": "Bunt",
+      "kind": "Serial",
+      "where": "Netflix",
+      "genre": "dramat, thriller",
+      "why": "Od 09.12. Polski dramat więzienny z Borysem Szycem i Filipem Pławiakiem, inspirowany buntami z 1989 roku; sześć odcinków od razu.",
+      "url": "https://hdtvpolska.com/nowy-polski-serial-od-dzis-na-netflix-bunt-borys-szyc/",
+      "description": "Rok 1989, czas transformacji. Więźniowie domagają się lepszych warunków i amnestii, a na ich czele staje Reagan. Jego dawny współwięzień Janek Chmielewski jest już po drugiej stronie muru jako poseł. Obaj próbują doprowadzić do amnestii i nie dopuścić do rozlewu krwi.",
+      "filmweb": {
+        "rating": 7.5,
+        "votes": 11000,
+        "url": "https://www.filmweb.pl/serial/Bunt-2026-10102249"
+      },
+      "image": "https://fwcdn.pl/fpo/22/49/10102249/8286105.3.jpg",
+      "trailer": {
+        "youtubeId": "XDijWrfR0-I"
+      }
+    },
+    {
+      "title": "Stróżowie prawa: Bass Reeves",
+      "kind": "Serial",
+      "where": "Netflix",
+      "genre": "western, dramat",
+      "why": "Od dziś. Western ze stajni Taylora Sheridana o legendarnym stróżu prawa, z Davidem Oyelowo, dochodzi do biblioteki Netflixa.",
+      "url": "https://hdtvpolska.com/netflix-nowosci-grudzien-2026-premiery-filmy-seriale/",
+      "description": "Historia Bassa Reevesa, legendarnego stróża prawa Dzikiego Zachodu z drugiej połowy XIX wieku. Bohater przechodzi drogę od niewolnictwa do odznaki jednego z pierwszych czarnoskórych zastępców szeryfa federalnego. Za sukces płaci wysoką cenę w życiu prywatnym.",
+      "filmweb": {
+        "rating": 6.5,
+        "votes": 1100,
+        "url": "https://www.filmweb.pl/serial/Str%C3%B3%C5%BCowie+prawa:+Bass+Reeves-2023-10001565"
+      },
+      "image": "https://fwcdn.pl/fpo/15/65/10001565/8096078_1.3.jpg",
+      "trailer": {
+        "youtubeId": "YEJHA8VAtCw"
+      }
+    },
+    {
+      "title": "Cormoran Strike (sezon 5)",
+      "kind": "Serial",
+      "where": "HBO Max",
+      "genre": "dramat, kryminał",
+      "why": "Od 08.12. Strike i Robin wracają z nową sprawą; sezon liczy pięć odcinków, na start był jeden.",
+      "url": "https://rozrywka.spidersweb.pl/hbo-max-grudzien-2026-harry-potter-cormoran-strike-nowosci",
+      "description": "Zamożne małżeństwo wynajmuje Strike'a i Robin, żeby odzyskać kontakt z synem, który zerwał z rodziną. Chłopak trafił do organizacji religijnej, która przejęła też jego pieniądze. Robin przenika do niej pod przykrywką, a detektywi natrafiają na sprawę śmierci sprzed lat.",
+      "filmweb": {
+        "rating": 7.2,
+        "votes": 6600,
+        "url": "https://www.filmweb.pl/serial/Cormoran+Strike-2017-783794"
+      },
+      "image": "https://fwcdn.pl/fpo/37/94/783794/7845236_1.3.jpg",
+      "trailer": {
+        "youtubeId": "3fr1pHrgL_A"
+      }
+    },
+    {
+      "title": "Diabelska godzina (sezon 3)",
+      "kind": "Serial",
+      "where": "Prime Video",
+      "genre": "thriller",
+      "why": "Od 04.12. Finałowy sezon thrillera z Jessicą Raine i Peterem Capaldim; pięć odcinków.",
+      "url": "https://rozrywka.spidersweb.pl/amazon-prime-video-grudzien-2026-nowosci-premiery-filmy-seriale-maxton-hall-3-diabelska-godzina",
+      "description": "Lucy Chambers pamięta już swoje poprzednie życia, a w obecnym nie jest ani matką, ani policjantką. Łączy siły z dawnym przeciwnikiem, Gideonem Shepherdem. Razem tropią mordercę dzieci, który wymykał się jej przez kilka żywotów, i próbują zapobiec kolejnym tragediom.",
+      "filmweb": {
+        "rating": 7.2,
+        "votes": 4800,
+        "url": "https://www.filmweb.pl/serial/Diabelska+godzina-2022-870422"
+      },
+      "image": "https://fwcdn.pl/fpo/04/22/870422/8032801_1.3.jpg",
+      "trailer": {
+        "youtubeId": "tJf0IeilLqc"
+      }
+    },
+    {
+      "title": "Maxton Hall – Dwa światy (sezon 3)",
+      "kind": "Serial",
+      "where": "Prime Video",
+      "why": "Od 09.12. Finałowy sezon niemieckiego hitu o Ruby i Jamesie; po dwa odcinki co tydzień, dostępne są już cztery z sześciu.",
+      "url": "https://rozrywka.spidersweb.pl/maxton-hall-dwa-swiaty-3-sezon-kiedy-nowe-odcinki-harmonogram-prime-video",
+      "description": "Ruby zostaje zawieszona w prawach uczennicy Maxton Hall, przez co zagrożone jest jej miejsce w Oksfordzie. Początkowo podejrzewa, że stoi za tym James, przytłoczony zobowiązaniami wobec rodziny. Razem próbują dowieść jej niewinności, co wystawia na próbę przyjaźnie i ich związek.",
+      "filmweb": {
+        "rating": 7.1,
+        "votes": 6100,
+        "url": "https://www.filmweb.pl/serial/Maxton+Hall+Dwa+%C5%9Bwiaty-2024-10048705"
+      },
+      "image": "https://fwcdn.pl/fpo/87/05/10048705/8270061.3.jpg",
+      "trailer": {
+        "youtubeId": "DT_0VPfvDko"
+      }
+    },
+    {
+      "title": "Beast Games (sezon 3)",
+      "kind": "Serial",
+      "where": "Prime Video",
+      "genre": "reality-show",
+      "why": "Od 16.12. Teleturniej MrBeasta w wersji „Mistrzowie Świata”; na start trzy odcinki, kolejne co tydzień.",
+      "url": "https://www.ppe.pl/news/436729/amazon-prime-video-z-wielka-premiera-walka-o-5-mln-dolarow.html",
+      "description": "W trzecim sezonie uczestnicy ze 196 krajów reprezentują swoje państwa. Stawką jest 5 milionów dolarów i tytuł mistrza świata Beast Games. Twórcy zrezygnowali z drużynowej formuły znanej z poprzednich sezonów.",
+      "filmweb": {
+        "rating": 6.3,
+        "votes": 1500,
+        "url": "https://www.filmweb.pl/tvshow/Beast+Games-2024-10050187"
+      },
+      "image": "https://fwcdn.pl/fpo/01/87/10050187/8219269.3.jpg",
+      "trailer": {
+        "youtubeId": "MwTXyhfxnN0"
+      }
+    },
+    {
+      "title": "Małpi biznes (sezon 2)",
+      "kind": "Serial",
+      "where": "Apple TV",
+      "genre": "dramat, kryminał",
+      "why": "Od 02.12. Vince Vaughn wraca jako Andrew Yancy; nowe odcinki w środy, dostępne są trzy.",
+      "url": "https://macdailynews.com/2026/11/05/apple-tv-debuts-new-trailer-for-bad-monkey-season-two-premiering-december-2nd/",
+      "description": "Drugi sezon opowiada nową, oryginalną historię. Andrew Yancy jest świadkiem morderstwa, a ambitna prokurator stanowa przydziela mu do pary księgowego śledczego. Bohater trafia w sam środek wojny o wpływy między rywalizującymi organizacjami przestępczymi.",
+      "filmweb": {
+        "rating": 6.8,
+        "votes": 1500,
+        "url": "https://www.filmweb.pl/serial/Ma%C5%82pi+biznes-2024-10037961"
+      },
+      "image": "https://fwcdn.pl/fpo/79/61/10037961/8137668.3.jpg",
+      "trailer": {
+        "youtubeId": "9ZiePpwIlAE"
+      }
+    },
+    {
+      "title": "Timberlake",
+      "kind": "Serial",
+      "where": "Apple TV",
+      "genre": "dokumentalny, muzyczny",
+      "why": "Od 11.12. Czteroczęściowy dokument o karierze Justina Timberlake'a; dziś trzeci odcinek, finał 23.12.",
+      "url": "https://macdailynews.com/2026/11/23/apple-tv-announces-four-part-documentary-event-timberlake/",
+      "description": "Serial dokumentalny w reżyserii Fishera Stevensa obejmuje trzy dekady kariery Justina Timberlake'a w muzyce i popkulturze. Wykorzystuje niepokazywane wcześniej archiwa oraz rozmowy z rodziną, przyjaciółmi i współpracownikami. Sam artysta opowiada o drodze na szczyt, kontrowersjach i cenie życia w ciągłym biegu.",
+      "filmweb": {
+        "rating": 5.6,
+        "votes": 16,
+        "url": "https://www.filmweb.pl/serial/Timberlake-2026-10139894"
+      },
+      "image": "https://fwcdn.pl/fpo/98/94/10139894/8281481.3.jpg",
+      "trailer": {
+        "youtubeId": "sDMNuKvCXOc"
+      }
+    },
+    {
+      "title": "12 12 12",
+      "kind": "Serial",
+      "where": "Apple TV",
+      "genre": "kryminał, akcja",
+      "why": "Od 13.11. Serial o skoku na skarbiec w Zurychu z Anthonym Mackiem i Jamiem Dornanem; dziś siódmy z ośmiu odcinków.",
+      "url": "https://apple.com/tv-pr/news/2026/10/apple-tv-unveils-trailer-for-gripping-heist-drama-12-12-12-starring-and-executive-produced-by-emmy-award-nominee-anthony-mackie-and-golden-globe-award-nominee-jamie-dornan",
+      "description": "Skompromitowany agent FBI i amerykański zawodowy przestępca prowadzą grę w kotka i myszkę w całej Europie. Celem jest skarbiec banku pod Zurychem. Każdy odcinek rozgrywa się w trzech planach czasowych: dwanaście miesięcy przygotowań, dwanaście godzin skoku i dwanaście dni po nim.",
+      "filmweb": {
+        "rating": 6.1,
+        "votes": 198,
+        "url": "https://www.filmweb.pl/serial/12+12+12-2026-10089665"
+      },
+      "image": "https://fwcdn.pl/fpo/96/65/10089665/8273046.3.jpg",
+      "trailer": {
+        "youtubeId": "pWdt8WMCqnc"
+      }
+    }
+  ]
+}
