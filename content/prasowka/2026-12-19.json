@@ -1,0 +1,340 @@
+{
+  "date": "2026-12-19",
+  "title": "Codziennik AI",
+  "readingMinutes": 7,
+  "sections": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "items": [
+        {
+          "title": "Sąd obniżył odszkodowanie od Apple ze 110 mln do 2 dolarów",
+          "summary": "Sędzia obniżył do 2 dolarów odszkodowanie, które Apple miało zapłacić firmie TOT Power Control w sporze patentowym. Pierwotny werdykt opiewał na 110 mln dolarów. Według sędziego wyliczenie pierwotnej kwoty było spekulatywne. O decyzji 18 grudnia poinformował serwis MacRumors, powołując się na agencję Reuters.",
+          "sources": [
+            {
+              "name": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/"
+            }
+          ]
+        },
+        {
+          "title": "Atrapy iPhone’ów 18 i 18e: większy ekran i płaski tył (nieoficjalnie)",
+          "summary": "Nowe atrapy pokazane przez Vadima Yuryeva z Max Tech sugerują, że iPhone 18e może dostać ekran 6,3 cala i Dynamic Island. Druga atrapa, przypisywana iPhone’owi 18, nie ma wystającej wyspy aparatów w kształcie pigułki. To nieoficjalne informacje, a MacRumors zauważa, że kłócą się z listopadowymi atrapami od Sonny’ego Dicksona. Któryś z tych zestawów może więc być błędny.",
+          "sources": [
+            {
+              "name": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island/"
+            },
+            {
+              "name": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nowe-technologie",
+      "name": "Nowe technologie",
+      "items": [
+        {
+          "title": "Luki w Govee naraziły 37 mln urządzeń smart home",
+          "summary": "Badacz bezpieczeństwa Sammy Azdoufal wykrył luki w zabezpieczeniach Govee, producenta inteligentnego oświetlenia i urządzeń domowych. Według The Verge narażonych było 37 mln urządzeń. Govee przyznało, że był to „błąd w procesie rozwoju”. Sprawę opisał 18 grudnia MacRumors.",
+          "sources": [
+            {
+              "name": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/18/govee-security-flaws/"
+            }
+          ]
+        },
+        {
+          "title": "Meta użyje rozmów z Muse do kierowania reklam",
+          "summary": "Meta zacznie wykorzystywać rozmowy z asystentem AI Muse do dopasowywania reklam na Facebooku i Instagramie. Nowy łącznik „Interests” przekazuje tym serwisom podsumowania zainteresowań użytkownika. Nowi użytkownicy Muse, którzy mają inne profile w usługach Meta, dostaną tę funkcję włączoną domyślnie. Meta zapowiada, że nie użyje danych z Muse do personalizacji reklam przed 31 marca 2027 roku. Informację podał Axios.",
+          "sources": [
+            {
+              "name": "MacRumors",
+              "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/19/meta-muse-ai-ad-targeting-privacy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "lead": true,
+          "title": "Google, OpenAI i Meta pokazały nowe modele AI tego samego dnia",
+          "summary": "W piątek 18 grudnia trzy firmy zaprezentowały nowe modele. Google wydało Gemini Helium, model średniej klasy, który według firmy wykonuje część zadań programistycznych nawet o 30% taniej od poprzednika i w testach wewnętrznych o ponad połowę rzadziej podejmuje niechciane działania. OpenAI wprowadziło GPT-Live-1.2 do trybu głosowego ChatGPT i API; model może jednocześnie oglądać wideo i mówić. Meta udostępniła na otwartej licencji Muse Glimmer 1.5 z 30 mld parametrów, który według firmy wygrał z czterema podobnymi modelami w 17 z 18 testów. Zestawienie przygotował SiliconANGLE.",
+          "sources": [
+            {
+              "name": "SiliconANGLE",
+              "url": "https://siliconangle.com/2026/12/18/foundation-friday-google-openai-and-meta-release-new-ai-models/"
+            },
+            {
+              "name": "Google",
+              "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+            },
+            {
+              "name": "OpenAI",
+              "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+            },
+            {
+              "name": "Meta",
+              "url": "https://research.meta.ai/blog/muse-glimmer-1-5"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic publikuje Claude Conjectures – katalog hipotez z biologii",
+          "summary": "Anthropic uruchomił Claude Conjectures, publiczny katalog 270 proponowanych odkryć biologicznych popartych analizami obliczeniowymi, ale jeszcze niesprawdzonych w laboratorium. Tysiące agentów Claude przez dwa miesiące analizowały publiczne dane o DNA i białkach i wygenerowały 2,3 mln wstępnych tropów. Naukowcy wybrali z nich kandydatów wartych sprawdzenia. Na badania firma przeznacza do 100 mln dolarów grantów; przyjęty projekt może zacząć od 120 tys. dolarów w gotówce i 100 tys. dolarów w kredytach na Claude.",
+          "sources": [
+            {
+              "name": "The Neuron",
+              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+            },
+            {
+              "name": "Anthropic",
+              "url": "https://www.anthropic.com/conjectures"
+            }
+          ]
+        },
+        {
+          "title": "Thinking Machines pokazuje Inkling Interaction",
+          "summary": "Firma Thinking Machines zaprezentowała Inkling Interaction, multimodalny model, który słucha i odpowiada w czasie rzeczywistym, śledząc obraz z kamery lub ekranu użytkownika. W trakcie rozmowy może przekazywać zadania innym agentom. Według serwisu aienews.org publiczne testy są otwarte dla użytkowników z USA, którzy skończyli 18 lat.",
+          "sources": [
+            {
+              "name": "The Neuron",
+              "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-18-2026/"
+            },
+            {
+              "name": "aienews.org",
+              "url": "https://aienews.org/digest/2026-12-18/"
+            },
+            {
+              "name": "Thinking Machines",
+              "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+            }
+          ]
+        },
+        {
+          "title": "Mistral 5 Nano i Flash: otwarte wagi, opracowane z Nvidią",
+          "summary": "Mistral udostępnił wersje podglądowe modeli Mistral 5 Nano i Flash z wagami do pobrania, opracowane wspólnie z Nvidią. Nano używa 7 mld aktywnych parametrów z 95 mld i może działać na jednej karcie Nvidia Hopper. Flash ma 422 mld parametrów, z czego 24 mld aktywnych, a jego wagi trafiły na Hugging Face.",
+          "sources": [
+            {
+              "name": "aienews.org",
+              "url": "https://aienews.org/digest/2026-12-18/"
+            },
+            {
+              "name": "Mistral",
+              "url": "https://mistral.ai/news/mistral-5/"
+            },
+            {
+              "name": "Hugging Face",
+              "url": "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gry-wideo",
+      "name": "Gry wideo",
+      "items": [
+        {
+          "title": "Epic odlicza do trzeciej tajemniczej darmowej gry",
+          "summary": "Epic Games Store uruchomił odliczanie do trzeciej tajemniczej darmowej gry świątecznej akcji, której tytuł miał zostać ujawniony 18 grudnia. Według leakera MeguminShiro, który trafnie przewidział drugą grę, chodzi o tytuł zakazany w Arabii Saudyjskiej i na Tajwanie. Drugą darmową grą było My Time at Sandrock, dostępne tylko przez 24 godziny, bo Epic przywrócił codzienne rozdawnictwo.",
+          "sources": [
+            {
+              "name": "Notebookcheck",
+              "url": "https://www.notebookcheck.net/Epic-Games-Store-starts-countdown-to-third-mystery-free-game-of-2026-holiday-season.1481907.0.html"
+            }
+          ]
+        },
+        {
+          "title": "Siedem nowych gier na Xboksie, Game Pass zamknął rok",
+          "summary": "W piątek 18 grudnia na Xboksie zadebiutowało siedem gier, m.in. Village Merchant, E.S.D.E. i Dimensionals. Do tego Legend of Hand, Outbreak Vengeance, Planet Harvester: Incremental Odyssey i Polly the Warrior. Według Pure Xbox 17 grudnia był ostatnim dniem, w którym do Game Pass trafiały nowe gry w 2026 roku.",
+          "sources": [
+            {
+              "name": "Pure Xbox",
+              "url": "https://www.purexbox.com/news/2026/12/seven-xbox-games-are-releasing-today-including-a-ye-olde-supermarket-simulator-december-18"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja",
+      "items": [
+        {
+          "title": "Cox: sprzedaż nowych EV w USA stabilna, używanych rośnie (prognoza)",
+          "summary": "Cox Automotive prognozuje, że w IV kwartale 2026 r. w USA sprzeda się 245 tys. nowych aut elektrycznych wobec 234 171 rok wcześniej, co da blisko 6% udziału w rynku. Sprzedaż używanych EV ma wzrosnąć do 129 tys. z 80 001 w IV kwartale 2025 r., czyli do ok. 3,4% sprzedaży detalicznej używanych aut. Na rynek trafiają auta z wygasających leasingów z lat 2024–2025. W programie GM CarBravo jest ponad 200 Chevroletów Equinox EV z małym przebiegiem poniżej 30 tys. dolarów.",
+          "sources": [
+            {
+              "name": "GM Authority",
+              "url": "https://gmauthority.com/blog/2026/12/new-ev-sales-stabilized-used-ev-sales-on-the-rise-in-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Listopad: Japonia i Indie na plusie, Turcja w dołku",
+          "summary": "Według danych zebranych 18 grudnia przez MarkLines sprzedaż aut w Indiach wzrosła w listopadzie o 5,8%, m.in. dzięki Suzuki (191 249 sztuk, +9,5%) i Tata (96 024, +7,9%). W Turcji sprzedaż spadła o 28,7%, do najniższego poziomu od czterech lat, a produkcja o 9,8%. Produkcja w Japonii wzrosła o 7,1%, a Toyota wyprodukowała 319 743 auta (+11,2%). Produkcja RAV4 wyniosła 48 937 sztuk, o 257,7% więcej niż rok wcześniej.",
+          "sources": [
+            {
+              "name": "MarkLines",
+              "url": "https://www.marklines.com/en/e-newsletter/latest-contents-20261218"
+            }
+          ]
+        },
+        {
+          "title": "Motherson przejmuje kontrolę nad Akebono Brake",
+          "summary": "Indyjski dostawca części Samvardhana Motherson uczyni japońskiego producenta hamulców Akebono Brake swoją spółką zależną, kupując akcje należące do JIS za 30 mld jenów. Przejmie też większościowe udziały w filipińskiej firmie Integrated Micro-Electronics. Informacje podał 18 grudnia serwis MarkLines.",
+          "sources": [
+            {
+              "name": "MarkLines",
+              "url": "https://www.marklines.com/en/top500/akebono-brake-industry"
+            },
+            {
+              "name": "MarkLines",
+              "url": "https://www.marklines.com/en/top500/samvardhana-motherson-group"
+            }
+          ]
+        },
+        {
+          "title": "Fabryki: przestój w Melfi, zgoda na zakład Audi w USA",
+          "summary": "Zakład Stellantisa w Melfi we Włoszech wstrzyma produkcję od 21 grudnia 2026 do 10 lutego 2027 r., jak ogłosiły związki zawodowe. Rada nadzorcza Volkswagena jednogłośnie zatwierdziła budowę fabryki Audi w stanie Georgia w USA. Volvo Cars potwierdziło rozmowy z Geely o zakładach w Gandawie i Chengdu. Informacje zebrał 18 grudnia serwis MarkLines.",
+          "sources": [
+            {
+              "name": "MarkLines",
+              "url": "https://www.marklines.com/en/news/355979"
+            },
+            {
+              "name": "MarkLines",
+              "url": "https://www.marklines.com/en/news/355991"
+            },
+            {
+              "name": "MarkLines",
+              "url": "https://www.marklines.com/en/news/355958"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauka",
+      "name": "Nauka",
+      "items": [
+        {
+          "title": "Niesporczaki mogłyby przetrwać na Marsie ponad tysiąc lat",
+          "summary": "Badacze z Penn State i partnerzy z DLR, Uniwersytetu w Parmie i Aston University wystawili ok. 6000 odwodnionych niesporczaków na 28 dni na promieniowanie UV, symulowaną atmosferę i grunt Marsa. Sama atmosfera nie wpłynęła istotnie na przeżywalność, ale promieniowanie i regolit ją obniżały, najbardziej łącznie. Zespół szacuje, że osłonięte przed UV uśpione niesporczaki mogłyby przetrwać ponad 1000 lat. Wyniki opublikowano w „Astrobiology”.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261215010450.htm"
+            }
+          ]
+        },
+        {
+          "title": "„Zegar mowy” AI śledzi starzenie się mózgu",
+          "summary": "Naukowcy z Trinity College Dublin wytrenowali model uczenia maszynowego, który na podstawie cech mowy, takich jak pauzy, wysokość głosu i słownictwo, szacuje wiek biologiczny. Przebadano 2928 hiszpańskojęzycznych osób z Argentyny, Chile, Kolumbii, Meksyku i Peru. Różnica między wiekiem z mowy a rzeczywistym wiązała się z wiekiem mózgu z obrazowania, zegarami epigenetycznymi i funkcjami poznawczymi. Metoda odróżniała zdrowe osoby od chorych na alzheimera i otępienie czołowo-skroniowe. Autorzy podkreślają, że to jeszcze nie narzędzie diagnostyczne.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261213035442.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pilka-nozna",
+      "name": "Piłka nożna",
+      "items": [
+        {
+          "title": "Lazio rozbiło Frosinone 6:2 i prowadzi w Serie A",
+          "summary": "W piątkowym meczu 16. kolejki Serie A Lazio wygrało na wyjeździe z Frosinone 6:2. Gole dla Lazio strzelili Dele-Bashiru (29.), Isaksen (44.), dwukrotnie Rovella (46., 55.), Zaccagni (63.) i Frattesi (64.). Dla gospodarzy trafili Raimondo z rzutu karnego (82.) i Schmid (86.). Lazio z 42 punktami jest liderem tabeli.",
+          "sources": [
+            {
+              "name": "Flashscore",
+              "url": "https://www.flashscore.pl/wiadomosci/futbol-flash-18-20-grudnia/lCRIY8fn/"
+            },
+            {
+              "name": "112.ua",
+              "url": "https://112.ua/en/lacio-rozgromiv-frozinone-z-rahunkom-62-u-16-mu-turi-serii-a-205758"
+            }
+          ]
+        },
+        {
+          "title": "Inter wygrał w Lecce 5:1, dwa gole Barelli",
+          "summary": "Inter pokonał na wyjeździe Lecce 5:1 w piątkowym meczu 16. kolejki Serie A. Bramki dla Interu zdobyli Francesco Pio Esposito (16.), dwukrotnie Barella (17., 42.), Thuram (65.) i w końcówce Bonny. Honorowego gola dla Lecce strzelił Geubbels (55.). Inter goni prowadzące Lazio.",
+          "sources": [
+            {
+              "name": "Flashscore",
+              "url": "https://www.flashscore.pl/wiadomosci/lecce-probowa-o-sie-podniesc-ale-inter-nie-zostawi-z-udzen-w-pogoni-za-lazio/f96zDQ2T/"
+            },
+            {
+              "name": "Flashscore",
+              "url": "https://www.flashscore.pl/wiadomosci/futbol-flash-18-20-grudnia/lCRIY8fn/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inne",
+      "name": "Inne, dobre wieści",
+      "items": [
+        {
+          "title": "Bhutan oficjalnie wolny od malarii",
+          "summary": "Światowa Organizacja Zdrowia uznała Bhutan za kraj, który pokonał malarię. W szczytowym 1994 roku kraj odnotował niemal 40 tys. przypadków choroby. Od 2010 roku Bhutan realizował narodową strategię, w ramach której badano każdy zgłoszony przypadek. Szef WHO Tedros Adhanom Ghebreyesus powiedział, że cel został „zrealizowany”.",
+          "sources": [
+            {
+              "name": "Positive News",
+              "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Rekordowa długość życia w Wielkiej Brytanii",
+          "summary": "Według danych brytyjskiego urzędu statystycznego ONS za lata 2023–2025 dziewczynka urodzona w tym okresie może żyć średnio 83,3 roku, a chłopiec 79,4 roku. To rekordowo wysokie wartości. Najdłużej żyją mężczyźni w Hart w hrabstwie Hampshire – 83,6 roku. Greg Ceely z ONS przypisuje poprawę mniejszej liczbie zgonów wśród osób po 60. roku życia.",
+          "sources": [
+            {
+              "name": "Positive News",
+              "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+            },
+            {
+              "name": "ONS",
+              "url": "https://www.ons.gov.uk/peoplepopulationandcommunity/birthsdeathsandmarriages/lifeexpectancies/bulletins/nationallifetablesunitedkingdom/2023to2025"
+            }
+          ]
+        },
+        {
+          "title": "Dawne elektrownie węglowe w Wielkiej Brytanii magazynują prąd",
+          "summary": "Wielka Brytania wycofała węgiel z miksu energetycznego w 2024 roku. Według analizy think tanku Ember ok. jednej trzeciej przyłączy sieciowych dawnych elektrowni węglowych służy dziś wielkoskalowym magazynom energii. Dzięki temu kraj jest liderem Europy pod względem mocy magazynów bateryjnych. Analityczka Josie Murdoch nazwała to „ekscytującym nowym trendem”.",
+          "sources": [
+            {
+              "name": "Positive News",
+              "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Bizony pomagają rzadkim pszczołom w Manitobie",
+          "summary": "Naukowcy z University of Manitoba odkryli dwa bardzo rzadkie gatunki pszczół na terenie Pine River Manitoba Bison Range, gdzie żyje ok. 6000 bizonów. To Hylaeus sparsus, mierząca ok. 6 mm, oraz Lasioglossum ascheri, która składa jaja w gniazdach innych pszczół. Taksonom owadów Jason Gibbs uważa, że przywracanie bizonów może odtwarzać siedliska sprzed tysięcy lat.",
+          "sources": [
+            {
+              "name": "Positive News",
+              "url": "https://www.positive.news/society/good-news-stories-from-week-51-of-2026/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
