@@ -1,0 +1,218 @@
+{
+  "date": "2026-12-20",
+  "title": "Codziennik AI",
+  "readingMinutes": 6,
+  "sections": [
+    {
+      "id": "nowe-technologie",
+      "name": "Nowe technologie",
+      "items": [
+        {
+          "title": "USA chcą „GPS-u” w chipach AI, który zablokuje je w Chinach",
+          "summary": "Sekretarz handlu USA Howard Lutnick powiedział, że przepis zmuszający producentów chipów do wbudowania oprogramowania lokalizującego może pojawić się w ciągu miesiąca. Oprogramowanie, które nazwał „odpowiednikiem GPS”, miałoby wyłączać układy, które trafią do Chin. Lutnick mówił o tym po przesłuchaniu w senackiej komisji bankowej. Pomysł skrytykowała branżowa organizacja Semiconductor Industry Association. Według Fortune, cytowanego przez serwis Rio Rundown, Nvidia i AMD zgodziły się wcześniej oddawać rządowi USA 15% przychodów z części sprzedaży do Chin w zamian za licencje eksportowe.",
+          "sources": [
+            {
+              "name": "Rio Rundown",
+              "url": "https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "Meta udostępnia otwarty model Muse Glimmer 1.5",
+          "summary": "Meta wydała Muse Glimmer 1.5, gęsty model multimodalny o 30 mld parametrów z otwartymi wagami na licencji Apache 2.0. Firma twierdzi, że oferuje najlepsze w swojej klasie wyniki w zadaniach agentowych i programistycznych na jednej konsumenckiej karcie graficznej. W teście DeepSWE 1.1 model uzyskał 74,1 pkt wobec 4,4 pkt wersji 1.0, choć oba wyniki zmierzono przy innych ustawieniach. Według Rio Rundown wyprzedza też Claude Haiku 5.5 w teście Terminal-Bench 4.1. Razem z modelem Meta opublikowała silnik muse-inference do uruchamiania go lokalnie.",
+          "sources": [
+            {
+              "name": "Rio Rundown",
+              "url": "https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and"
+            }
+          ]
+        },
+        {
+          "title": "Modele OpenAI napisały szybszy kod dla chipów Etched",
+          "summary": "OpenAI i producent chipów Etched opisali eksperyment, w którym modele AI napisały kod obliczeniowy dla sprzętu, którego wcześniej nie znały. Modele przygotowały jądro Gated MLA dla modelu Kimi-K3 działające na krzemie Etched. W ciągu 28 godzin osiągnęło ono 97% teoretycznej wydajności sprzętu (tzw. roofline). Przepustowość etapu prefill na jeden chip wzrosła o 14,2%. To przykład, jak AI może przyspieszać przenoszenie modeli na nowe układy.",
+          "sources": [
+            {
+              "name": "Rio Rundown",
+              "url": "https://riorundown.substack.com/p/ai-news-dec-19-2026-open-models-and"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gry-wideo",
+      "name": "Gry wideo",
+      "items": [
+        {
+          "lead": true,
+          "title": "Xbox i Skydance: pierwszy film Halo i serial Warcraft",
+          "summary": "Xbox i Skydance rozszerzają współpracę: powstanie pierwszy w 25-letniej historii serii pełnometrażowy film Halo oraz serial Warcraft. Oba projekty potwierdziła 18 grudnia na Xbox Wire Kayleen Walters z Xboksa. Producentami wykonawczymi serialu Warcraft będą Jonathan Nolan, Lisa Joy i Athena Wickham z Kilter Films, autorzy serialu Fallout. Nie ogłoszono obsady, fabuły, platformy ani terminu premiery. Umowa rozwija współpracę, która dała „A Minecraft Movie”, rekordowy pod względem otwarcia film na podstawie gry.",
+          "sources": [
+            {
+              "name": "Gamereactor",
+              "url": "https://www.gamereactor.eu/xbox-and-skydance-announce-first-halo-movie-and-warcraft-tv-series/"
+            },
+            {
+              "name": "Insider Gaming",
+              "url": "https://insider-gaming.com/category/news/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja",
+      "items": [
+        {
+          "title": "Changan Mazda wyeksportowała z Chin 70 tys. elektryków",
+          "summary": "Spółka Changan Mazda wyeksportowała z Chin 70 tys. samochodów na nowe źródła energii od początku wysyłek w kwietniu 2025 roku. Kamień milowy ogłoszono 18 grudnia w porcie w Szanghaju. Pod koniec listopada, na salonie w Kantonie, firma podawała 53 tys. sztuk, a jej cel eksportowy na 2026 rok wynosił 50 tys. Za granicę trafiają Mazda 6e i CX-6e, budowane w Nankinie na platformie Changana. Dane pochodzą od producenta i nie zostały niezależnie zweryfikowane.",
+          "sources": [
+            {
+              "name": "CarNewsChina",
+              "url": "https://carnewschina.com/2026/12/19/mazdas-china-built-ev-exports-hit-70000-after-december-surge/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauka",
+      "name": "Nauka",
+      "items": [
+        {
+          "title": "Skrzydła nietoperzy działają jak chłodnice",
+          "summary": "Naukowcy z Rice University zbadali, jak dzikie nietoperze pozbywają się ciepła w locie. Kate Marie Douglas i Andrea D. Rummel przebadali w Belize 34 nietoperze z 18 gatunków. Okazało się, że wzrost utraty ciepła w locie napędza głównie wymuszona konwekcja, a nie promieniowanie. Największą rolę grają dwie części błony skrzydła, a duża tętnica skrzydła znikała w locie i pojawiała się z powrotem podczas odpoczynku. Wyniki ukazały się w „Proceedings of the Royal Society B”.",
+          "sources": [
+            {
+              "name": "Scientific Frontline",
+              "url": "https://www.sflorg.com/2026/12/phgy12192601.html"
+            },
+            {
+              "name": "Scientific Frontline",
+              "url": "https://www.sflorg.com/2026/12/wis12192601.html"
+            }
+          ]
+        },
+        {
+          "title": "Japończycy odzyskują surowce z butelek PET i odpadów tekstylnych",
+          "summary": "Zespół prof. Kotohiro Nomury z Tokyo Metropolitan University opracował metodę chemicznego recyklingu poliestrów z butelek PET i odpadów tekstylnych. Wykorzystuje ona alkohole i tytanowe katalizatory, bez kwasów i zasad. Z poliestru powstają tereftalan i glikol etylenowy z praktycznie pełną selektywnością, a bawełnę z mieszanych tkanin da się odzyskać w całości. Badanie, prowadzone razem z naukowcami z Osaki, ukazało się w czasopiśmie „JACS Au”.",
+          "sources": [
+            {
+              "name": "BrightSurf",
+              "url": "https://www.brightsurf.com/news/1474K591/exclusive-chemical-recycling-upcycling-of-polyesters-pet-bottle-textile-waste-mixtures.html"
+            },
+            {
+              "name": "BrightSurf",
+              "url": "https://www.brightsurf.com/archive/2026/december/19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pilka-nozna",
+      "name": "Piłka nożna",
+      "items": [
+        {
+          "title": "Barcelona w dziesiątkę rozbiła Real Sociedad 3:0",
+          "summary": "Barcelona pokonała u siebie Real Sociedad 3:0 i kończy rok z 12 zwycięstwami z rzędu we wszystkich rozgrywkach. Raphinha strzelił dwa gole w pierwszych pięciu minutach, w tym pierwszego po około 35 sekundach, a trzeciego dołożył João Cancelo w 51. minucie. Od 38. minuty gospodarze grali w dziesiątkę po czerwonej kartce dla Gerarda Martína. Barcelona ma 51 punktów po 18 meczach i 11 punktów przewagi nad Realem Madryt, który ma jeden mecz mniej. Raphinha z 24 golami prowadzi w klasyfikacji strzelców najlepszych lig Europy.",
+          "sources": [
+            {
+              "name": "ESPN",
+              "url": "https://africa.espn.com/football/report/_/gameId/401882762"
+            },
+            {
+              "name": "beIN Sports",
+              "url": "https://www.beinsports.com/en-us/soccer/la-liga/articles/all-goals-barcelona-vs-real-sociedad-laliga-2026-12-19"
+            }
+          ]
+        },
+        {
+          "title": "Juventus wygrał w Rzymie 3:0",
+          "summary": "Juventus pokonał na Stadio Olimpico Romę 3:0 w 16. kolejce Serie A. Według przebiegu meczu w VAVEL gole strzelili Randal Kolo Muani w 20. minucie, Nick Woltemade z rzutu karnego w 40. minucie i Francisco Conceição w 80. minucie. Rzut karny podyktowano po faulu Svilara na Cambiaso. Roma miała 65% posiadania piłki, ale to Juventus oddał 10 celnych strzałów wobec 5 rywali. Przed meczem Juventus był siódmy z 24 punktami.",
+          "sources": [
+            {
+              "name": "VAVEL",
+              "url": "https://www.vavel.com/en-us/soccer/2026/12/19/1284459-roma-vs-juventus-live-score-serie-a.html"
+            }
+          ]
+        },
+        {
+          "title": "Dwa gole Gakpo, Liverpool pokonał Tottenham 2:1",
+          "summary": "Liverpool wygrał na Anfield z Tottenhamem 2:1 dzięki dwóm golom Cody’ego Gakpo. Gakpo trafił w 37. minucie po podaniu Floriana Wirtza, w 55. minucie wyrównał James Maddison, a w 83. minucie Gakpo zapewnił zwycięstwo. Według TNT Sports Dominic Solanke zmarnował dla gości dwie świetne okazje. Przed meczem Liverpool był czwarty z 26 punktami, a Tottenham dwunasty z 20. Spurs nie wygrali w lidze na Anfield od maja 2011 roku.",
+          "sources": [
+            {
+              "name": "TNT Sports",
+              "url": "https://www.tntsports.co.uk/football/premier-league/2026-2027/liverpool-tottenham-hotspur_mtc21883031/live-commentary.shtml"
+            },
+            {
+              "name": "VAVEL",
+              "url": "https://www.vavel.com/en-us/soccer/2026/12/19/1284466-liverpool-vs-tottenham-live-score-premier-league.html"
+            },
+            {
+              "name": "NBC Sports",
+              "url": "https://www.nbcsports.com/soccer/live/liverpool-vs-tottenham-hotspur-live-updates-score-goals-highlights-stats-2026-december-19"
+            }
+          ]
+        },
+        {
+          "title": "Haaland dał Manchesterowi City wygraną z Hull",
+          "summary": "Manchester City pokonał na Etihad beniaminka Hull City 2:1 po dwóch golach Haalanda. Haaland trafił tuż przed przerwą, a w 76. minucie podwyższył po podaniu Enzo Fernándeza. Dla Hull w końcówce trafił Ilyas Ansah, który wykorzystał błąd Donnarummy i zdobył swojego pierwszego gola dla klubu. Według relacji to 23. gol Haalanda w ostatnich 23 występach w Premier League przeciwko beniaminkom.",
+          "sources": [
+            {
+              "name": "Naija News",
+              "url": "https://www.naijanews.com/2026/12/19/premier-league-results-man-city-leeds-newcastle-win-coventry-rescue-point/"
+            }
+          ]
+        },
+        {
+          "title": "Leeds rozbił Fulham i wskoczył do czołowej czwórki",
+          "summary": "Leeds United pokonał na Elland Road Fulham 3:0 i przynajmniej na chwilę awansował do czołowej czwórki Premier League. Dominic Calvert-Lewin zdobył dwa gole: pierwszego z dobitki po własnym rzucie karnym obronionym przez Leno, drugiego w doliczonym czasie. W 86. minucie trafił Daniel James. Fulham od końcówki pierwszej połowy grał w dziesiątkę po drugiej żółtej kartce Antonee Robinsona. Leeds nie przegrał u siebie od 12 meczów ligowych, a Fulham nie wygrał od ośmiu.",
+          "sources": [
+            {
+              "name": "Naija News",
+              "url": "https://www.naijanews.com/2026/12/19/premier-league-results-man-city-leeds-newcastle-win-coventry-rescue-point/"
+            }
+          ]
+        },
+        {
+          "title": "Newcastle odwrócił mecz w Brentford i wygrał 4:1",
+          "summary": "Newcastle United wygrał na wyjeździe z Brentford 4:1, choć przegrywał po wczesnym golu Dango Ouattary. Gospodarze grali w dziesiątkę po czerwonej kartce dla bramkarza Caoimhína Kellehera za faul na Joelintonie. Harvey Barnes wyrównał z rzutu wolnego, a po przerwie Newcastle strzelił trzy gole w 10 minut: trafili Joelinton, Barnes i Matías Fernández-Pardo. Newcastle zrównał się punktami z Brentford i jest w strefie pucharów europejskich, a Brentford stracił serię sześciu meczów bez porażki.",
+          "sources": [
+            {
+              "name": "Naija News",
+              "url": "https://www.naijanews.com/2026/12/19/premier-league-results-man-city-leeds-newcastle-win-coventry-rescue-point/"
+            },
+            {
+              "name": "Sporting Life",
+              "url": "https://www.sportinglife.com/football/fixtures-results/2026-12-19"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inne",
+      "name": "Inne, dobre wieści",
+      "items": [
+        {
+          "title": "Rekordzista maratonu Sabastian Sawe dostał samochód od prezydenta Kenii",
+          "summary": "Prezydent Kenii William Ruto przekazał Sabastianowi Sawe nowe Isuzu D-Max w uznaniu za rekord świata w maratonie. Wręczenie odbyło się w sobotę 19 grudnia podczas pierwszego Sisibo International Marathon w Eldoret. Sawe wygrał 26 kwietnia maraton w Londynie z czasem 1:59:30 i poprawił rekord świata zmarłego Kelvina Kiptuma o ponad minutę. Ruto obiecał mu wtedy samochód według własnego wyboru oraz nagrodę 8 mln szylingów. W grudniu biegacz otrzymał też państwowe odznaczenie Order of the Burning Spear.",
+          "sources": [
+            {
+              "name": "The Star",
+              "url": "https://www.the-star.co.ke/news/2026-12-19-ruto-gifts-sabastian-sawe-new-isuzu-d-max-after-world-record-achievement"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
