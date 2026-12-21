@@ -1,0 +1,300 @@
+{
+  "date": "2026-12-21",
+  "title": "Codziennik AI",
+  "readingMinutes": 6,
+  "sections": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "items": [
+        {
+          "title": "Ogłoszenie o pracę zdradza plany Apple wobec agentów AI w Siri",
+          "summary": "Apple opublikowało 18 grudnia ofertę pracy „Siri Agent Modeling” dla inżyniera badań nad uczeniem maszynowym w zespole Siri & Information Intelligence. W ogłoszeniu firma pisze, że buduje „następną generację agentów” i chce wdrażać je na największą skalę wśród klientów na świecie. Zatrudniona osoba ma trenować i dostrajać modele językowe do rozumowania i wykonywania zadań oraz przyspieszać je tak, by działały na urządzeniu. Ofertę wypatrzył Aaron Perris, a 20 grudnia opisał ją serwis iClarified. Ogłoszenie nie podaje żadnej daty premiery, a interpretacja o agentach działających na iPhonie to odczytanie serwisu.",
+          "sources": [
+            {
+              "name": "iClarified",
+              "url": "https://www.iclarified.com/104631/apple-job-listing-points-to-on-device-ai-agents-for-siri"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nowe-technologie",
+      "name": "Nowe technologie",
+      "items": [
+        {
+          "title": "Palo Alto Networks przejmie Clutch Security",
+          "summary": "Palo Alto Networks zgodziło się przejąć start-up Clutch Security, który mapuje i zabezpiecza dane uwierzytelniające używane przez agentów AI. Według serwisu CTech transakcja ma być warta około 500 mln dolarów; to kwota nieoficjalna. Informację 20 grudnia odnotował Techmeme. Przejęcie pokazuje, że ochrona tożsamości i uprawnień agentów AI staje się osobnym segmentem rynku cyberbezpieczeństwa.",
+          "sources": [
+            {
+              "name": "CTech (Calcalist)",
+              "url": "https://www.calcalistech.com/ctechnews/article/46krmv61s"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/river"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "Japońskie konsorcjum Noetra pokazało własne modele „fizycznej AI”",
+          "summary": "Japońskie konsorcjum Noetra, budujące suwerenną sztuczną inteligencję, wydało dwa modele bazowe fizycznej AI, czyli przeznaczone do sterowania maszynami i robotami. Na czele projektu stoją SoftBank, Sony i Honda. Według konsorcjum nowe modele wypadają lepiej od chińskiego Qwen3. Informację podał 20 grudnia Nikkei Asia. To część japońskich starań o suwerenną sztuczną inteligencję.",
+          "sources": [
+            {
+              "name": "Nikkei Asia",
+              "url": "https://asia.nikkei.com/business/technology/artificial-intelligence/softbank-sony-backed-venture-develops-sovereign-physical-ai-models-for-japan"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/river"
+            }
+          ]
+        },
+        {
+          "title": "Thinking Machines sprawdza, czy agenci AI umieją sami dostrajać modele",
+          "summary": "Firma Thinking Machines opublikowała TinkerBench, zestaw 20 zadań sprawdzających, jak agenci AI radzą sobie z dostrajaniem modeli od początku do końca. Według firmy najlepsi agenci poprawiają wyniki modeli w zadaniach średnio o około 30%. Dostrojony w ten sposób model ma działać przy około 1% kosztu wnioskowania modelu czołowego. Informację podał 20 grudnia serwis AI Weekly. Test ma pokazać, na ile agenci mogą przejąć żmudną pracę inżynierów uczenia maszynowego.",
+          "sources": [
+            {
+              "name": "AI Weekly",
+              "url": "https://aiweekly.co/ai-news-today/edition/2026-12-20"
+            },
+            {
+              "name": "Thinking Machines",
+              "url": "https://thinkingmachines.ai/news/tinkerbench"
+            }
+          ]
+        },
+        {
+          "title": "Terray Therapeutics zebrało 157 mln dolarów na odkrywanie leków z AI",
+          "summary": "Firma biotechnologiczna Terray Therapeutics pozyskała 157 mln dolarów w rundzie finansowania serii C. Rundzie przewodził fundusz Apandion, a udział wzięła Nvidia. Pieniądze mają wesprzeć prace firmy nad odkrywaniem leków z pomocą sztucznej inteligencji. Informację podał 20 grudnia serwis Fierce Biotech.",
+          "sources": [
+            {
+              "name": "Fierce Biotech",
+              "url": "https://www.fiercebiotech.com/biotech/nvidia-backed-terray-pulls-157m-fuel-ai-drug-discovery-efforts"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/river"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gry-wideo",
+      "name": "Gry wideo",
+      "items": [
+        {
+          "title": "Reżyser Wiedźmina 4 o ukrytych wskazówkach w zwiastunie",
+          "summary": "Sebastian Kalemba, reżyser Wiedźmina 4 z CD Projekt RED, w rozmowie z PC Gamerem w siedzibie studia w Warszawie mówił o szczegółach ukrytych w najnowszym zwiastunie. Chodzi m.in. o medalion nowej Szkoły Rysia. Na pytania o detale odpowiadał, że „dowiecie się w grze”. Dodał, że niektóre wskazówki trzeba by obejrzeć „ze 20 razy”, by je w ogóle zauważyć. Ujęcie, o które pytali dziennikarze, pojawia się w 16. sekundzie zwiastuna.",
+          "sources": [
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/games/the-witcher/the-witcher-4s-director-says-there-are-clues-about-the-new-lynx-school-in-its-latest-trailer-youd-have-to-watch-20-times-to-even-notice/"
+            },
+            {
+              "name": "Gaming Route",
+              "url": "https://gamingroute.com/gaming-news-today-december-20-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Helldivers 2: Arrowhead zmieni dwa najbardziej irytujące systemy",
+          "summary": "Studio Arrowhead zapowiedziało na Steamie zmiany w dwóch mechanikach Helldivers 2: odbijaniu się stratagemów i sterowaniu kapsułą desantową. Według twórców nie były to błędy, lecz zabezpieczenia, które z czasem zaczęły się sypać. Zmiany mają trafić do gry w lutym, ale dokładnej daty nie podano. Informację opisał 20 grudnia PC Gamer.",
+          "sources": [
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/"
+            },
+            {
+              "name": "Gaming Route",
+              "url": "https://gamingroute.com/gaming-news-today-december-20-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Twórcą Megabonka okazał się youtuber DaniDev",
+          "summary": "Autorem głośnej gry roguelike Megabonk, wydanej przez samotnego twórcę o pseudonimie „vedinad”, jest youtuber DaniDev. Ujawnił to sam we wpisie „I secretly made a viral game”. Podczas promocji gry używał modulatora głosu, by nikt go nie rozpoznał. Według PC Gamera chciał w ten sposób udowodnić, że jego gry nie są popularne tylko dzięki jego nazwisku.",
+          "sources": [
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/games/roguelike/megabonks-secretive-creator-revealed-to-be-youtuber-danidev-who-made-the-action-roguelike-to-prove-that-his-games-arent-popular-because-he-is/"
+            },
+            {
+              "name": "Gaming Route",
+              "url": "https://gamingroute.com/gaming-news-today-december-20-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Ken Levine nie bierze udziału w remake'u BioShocka",
+          "summary": "Ken Levine, twórca oryginalnego BioShocka, powiedział w wywiadzie dla IGN, że nie jest w realnym stopniu zaangażowany w remake gry. Wydawca 2K odbył z nim „półgodzinną rozmowę”. Levine dodał, że jest ciekaw efektu i chętnie go sprawdzi. Remake przygotowują studia Certain Affinity i Lightkeeper, a premiera jest planowana na 2028 rok. Wypowiedź opisał 20 grudnia PC Gamer.",
+          "sources": [
+            {
+              "name": "PC Gamer",
+              "url": "https://www.pcgamer.com/games/fps/ken-levine-says-hes-not-meaningfully-involved-with-the-bioshock-remake-but-im-psyched-to-check-it-out/"
+            },
+            {
+              "name": "Gaming Route",
+              "url": "https://gamingroute.com/gaming-news-today-december-20-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja",
+      "items": [
+        {
+          "title": "Nowe BMW i3 z zasięgiem do 912 km wyceniono w Hiszpanii",
+          "summary": "BMW i3 50 xDrive trafiło do cennika w Hiszpanii z ceną 63 900 euro. Według serwisu Latest EV News elektryczne BMW ma do 912 km zasięgu w cyklu WLTP. Moc ładowania sięga 400 kW, a uzupełnienie baterii od 10 do 80% ma trwać 21 minut według producenta. Informację opisano 20 grudnia.",
+          "sources": [
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/articles/bmw-i3-912-km-of-range-for-euro63900-in-spain"
+            },
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/briefing/2026-12-20"
+            }
+          ]
+        },
+        {
+          "title": "Sąd wstrzymał wejście BYD Ti7 na rynek UE",
+          "summary": "Tymczasowy nakaz sądowy wstrzymał produkcję, import i sprzedaż modelu BYD Ti7 w Unii Europejskiej. Sprawa dotyczy zarzutów Jaguar Land Rover, który twierdzi, że chińskie auto narusza jego prawa do wzoru. BYD odrzuca te zarzuty. Na razie europejska premiera modelu stoi pod znakiem zapytania. Informację podał 20 grudnia Latest EV News.",
+          "sources": [
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/articles/byd-ti7-court-puts-eu-launch-on-hold-for-now"
+            },
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/briefing/2026-12-20"
+            }
+          ]
+        },
+        {
+          "title": "Green NCAP: wstępne grzanie dodaje elektrykom zimą średnio 64 km",
+          "summary": "Green NCAP przetestował zimą 21 samochodów elektrycznych w temperaturze -7°C. Okazało się, że ogrzanie auta jeszcze podczas ładowania, przed wyjazdem, dodaje średnio 64 km zasięgu (wartość wyliczona). To praktyczna wskazówka dla kierowców elektryków na mroźne poranki. Wyniki opisał 20 grudnia Latest EV News.",
+          "sources": [
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/articles/evs-in-winter-testing-preheating-adds-around-64-km-of-range"
+            },
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/briefing/2026-12-20"
+            }
+          ]
+        },
+        {
+          "title": "Honda: posiadanie elektryka wciąż hamuje ich sprzedaż w Indiach",
+          "summary": "Szef Honda Cars India Toshiyuki Yanagisawa powiedział agencji PTI, że wartość odsprzedaży, wymiana baterii i ładowanie nadal zniechęcają do aut elektrycznych. Honda daje 10 lat gwarancji na wymianę baterii i odkup auta za 70% wartości po trzech latach. Model Alpha EV kosztuje na start 18,99 lakha rupii, a dostawy ruszą w styczniu. Elektryki stanowią ok. 8% sprzedaży aut osobowych w Indiach.",
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://business-standard.com/companies/news/ownership-concerns-remains-major-hurdle-for-faster-ev-adoption-honda-126122000330_1.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauka",
+      "name": "Nauka",
+      "items": [
+        {
+          "title": "Naukowcy podejrzeli, jak rozpadają się „wieczne chemikalia”",
+          "summary": "Badacze z NJIT i Uniwersytetu Missouri po raz pierwszy uchwycili krótko żyjące produkty pośrednie rozkładu związków PFAS w wysokiej temperaturze. Użyli spektrometrii mas wysokiej rozdzielczości umieszczonej tuż przy płomieniu. Wyniki potwierdzają kilka zakładanych dróg rozpadu, w tym rozrywanie wiązań C-C, C-F i C-S. Wstępnie dodatek nadtlenku wodoru poprawił część procesu rozkładu. Badanie opublikowano w Nature Communications.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261218015830.htm"
+            }
+          ]
+        },
+        {
+          "title": "Międzygwiezdna kometa 3I/ATLAS przypomina obiekty z Układu Słonecznego",
+          "summary": "Hiszpańscy badacze z ICE-CSIC i IAA-CSIC porównali widmo międzygwiezdnej komety 3I/ATLAS z meteorytami z Antarktydy. Stwierdzili, że w gazach uwalnianych przez kometę dwutlenku węgla jest ok. siedem razy więcej niż wody. Znaleźli też ślady ziaren stopu żelaza i niklu oraz oznaki, że obiekt powstał w zimnym środowisku. „Natura 3I/ATLAS jest wyraźnie kometarna” – mówi kierownik badań Josep M. Trigo-Rodríguez. Pracę opublikowało Frontiers in Astronomy and Space Sciences.",
+          "sources": [
+            {
+              "name": "Universe Today",
+              "url": "https://www.universetoday.com/articles/new-study-shows-that-3iatlas-is-similar-to-objects-in-the-solar-system"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pilka-nozna",
+      "name": "Piłka nożna",
+      "items": [
+        {
+          "lead": true,
+          "title": "Arsenal pokonał Manchester United 3:2, United na dnie tabeli",
+          "summary": "Arsenal wygrał w niedzielę na Emirates Stadium z Manchesterem United 3:2 w Premier League. Według Sky Sports decydującego gola strzelił Kai Havertz. Po tej porażce Manchester United spędzi święta na ostatnim miejscu w tabeli. W innych niedzielnych meczach Brighton rozbił Ipswich 4:0, Nottingham Forest pokonał Everton 2:1, a Sunderland zremisował z Crystal Palace 2:2. W poniedziałek wieczorem Chelsea zagra z Aston Villą.",
+          "sources": [
+            {
+              "name": "ESPN",
+              "url": "https://www.espn.com/soccer/schedule/_/league/eng.1"
+            },
+            {
+              "name": "ESPN",
+              "url": "https://global.espn.com/football/match/_/gameId/401879204/manchester-united-arsenal"
+            },
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/football/arsenal-vs-manchester-united/report/559594"
+            },
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/football-scores-fixtures/2026-12-20"
+            }
+          ]
+        },
+        {
+          "title": "Atalanta zremisowała z Napoli 2:2",
+          "summary": "W 16. kolejce Serie A Atalanta zremisowała w Bergamo z Napoli 2:2. Goście dwukrotnie prowadzili po golach Rasmusa Højlunda (15. min) i Scotta McTominaya (45+1. min). Dla Atalanty trafiali Kessié z rzutu karnego (40. min) i Krstović (65. min). Przed meczem Atalanta trenera Maurizio Sarriego miała 22 punkty, a Napoli Massimiliano Allegriego 20, najmniej na tym etapie od sezonu 2000/01.",
+          "sources": [
+            {
+              "name": "ANSA",
+              "url": "https://www.ansa.it/sito/notizie/sport/calcio/2026/12/20/serie-a-atalanta-napoli-termina-2-2-cronaca-e-foto_1160cd80-ce72-40e5-bcdd-6fa9430b726a.html"
+            },
+            {
+              "name": "Fanpage",
+              "url": "https://www.fanpage.it/sport/live/atalanta-napoli-diretta-live-serie-a-orari-tv-formazioni-e-risultati/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inne",
+      "name": "Inne, dobre wieści",
+      "items": [
+        {
+          "title": "Lindvik wygrał w Engelbergu, Tomasiak dwunasty",
+          "summary": "Norweg Marius Lindvik wygrał niedzielny konkurs Pucharu Świata w skokach narciarskich w Engelbergu na skoczni HS-140. Skoczył 136 i 138 m i zdobył 335,6 pkt; według Sport1 to jego drugie zwycięstwo z rzędu. Drugi był Austriak Stephan Embacher, trzeci Japończyk Ren Nikaido. Najlepszy z Polaków, Kacper Tomasiak, zajął 12. miejsce po skokach na 129 i 136,5 m. Liderem klasyfikacji generalnej pozostaje Embacher z 666 pkt.",
+          "sources": [
+            {
+              "name": "skijumping.pl",
+              "url": "https://www.skijumping.pl/wyniki/zawody/5763"
+            },
+            {
+              "name": "Sport1",
+              "url": "https://sport1.pl/skoki-ps-engelberg-wyniki-niedzielnego-konkursu-20-12-2026"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
