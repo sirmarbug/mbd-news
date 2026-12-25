@@ -1,0 +1,196 @@
+{
+  "date": "2026-12-25",
+  "title": "Codziennik AI",
+  "readingMinutes": 7,
+  "sections": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "items": [
+        {
+          "title": "Apple dostało licencję na prognozy pogody w Japonii",
+          "summary": "Japońska Agencja Meteorologiczna przyznała spółce iTunes K.K., japońskiej filii Apple, licencję na wydawanie prognoz pogody. Według agencji Kyodo z 23 grudnia urząd wskazał wcześniej na możliwe naruszenie ustawy o służbie meteorologicznej, bo prognozy w aplikacji Pogoda na iPhonie udostępniano bez zezwolenia. Artykuł 17 tej ustawy wymaga, by podmioty spoza agencji miały zgodę na publikowanie własnych prognoz. W rejestrze agencji filia Apple figuruje od 24 grudnia pod numerem 258, tuż po Microsofcie z numerem 257. Według telewizji Fuji podobne zastrzeżenia dotyczyły prognoz w aplikacjach Microsoftu.",
+          "sources": [
+            {
+              "name": "iClarified",
+              "url": "https://www.iclarified.com/104742/apple-weather-gets-forecasting-license-in-japan-after-regulator-raises-concerns"
+            }
+          ]
+        },
+        {
+          "title": "Apple TV kończy seriale Dark Matter, Sugar i Star City",
+          "summary": "Według serwisu Deadline Apple TV skasowało serial science fiction Dark Matter oraz kryminał Sugar z Colinem Farrellem, oba po dwóch sezonach. Po jednym sezonie kończą się Star City, spin-off serialu For All Mankind, oraz komedia Brothers z Matthew McConaugheyem i Woodym Harrelsonem. Deadline wymienia też pięć seriali, które po cichu zakończyły emisję: Loot, Bad Sisters, Invasion, Prime Target i Pachinko. W przypadku Pachinko nie powiodła się próba dokończenia historii trzecim sezonem w Netfliksie. Apple nie potwierdziło tych informacji oficjalnie.",
+          "sources": [
+            {
+              "name": "iClarified",
+              "url": "https://www.iclarified.com/104745/apple-tv-reportedly-cancels-dark-matter-sugar-and-star-city"
+            }
+          ]
+        },
+        {
+          "title": "Atrapy iPhone'a 18, 18e i Air 2 na jednym zdjęciu",
+          "summary": "Sonny Dickson opublikował zdjęcie, na którym widać obok siebie rzekome atrapy iPhone'a 18, iPhone'a 18e i iPhone'a Air 2. To nieoficjalny przeciek, Apple nie zapowiedziało tych modeli. Atrapa Air 2 ma szeroki garb aparatu z dwoma otworami, a iPhone 18 i 18e mają płaskie plecy. W iPhonie 18 dwa obiektywy ułożono pionowo bez wspólnej wysepki, a iPhone 18e ma jeden aparat z lampą błyskową po prawej. Wcześniejsze doniesienia wskazywały na premierę kolejnego modelu Air w pierwszej połowie 2027 roku.",
+          "sources": [
+            {
+              "name": "iClarified",
+              "url": "https://www.iclarified.com/104733/new-iphone-18-iphone-18e-and-iphone-air-2-dummies-shown-side-by-side"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nowe-technologie",
+      "name": "Nowe technologie",
+      "items": [
+        {
+          "title": "Sąd w Amsterdamie wstrzymał sprzedaż okularów Meta w Holandii",
+          "summary": "Sąd w Amsterdamie nakazał Mecie natychmiast przestać oferować w Holandii okulary z kamerą i zakazał jej przetwarzania nagrań mieszkańców kraju oraz trenowania na nich modeli AI. To tymczasowe postanowienie, wydane w sprawie wytoczonej przez organizację konsumencką Consumentenbond oraz fundacje Offlimits i Firewall. Sąd uznał, że okulary można wziąć za zwykłe, a zabezpieczenia nie chronią przed masowym naruszaniem prywatności. Według sądu Meta nie wykazała podstawy prawnej z RODO do przetwarzania tych danych. Za niewykonanie nakazu grozi kara 100 tys. euro dziennie od 18 stycznia, maksymalnie 10 mln euro. Meta zapowiedziała apelację.",
+          "sources": [
+            {
+              "name": "iClarified",
+              "url": "https://www.iclarified.com/104736/dutch-court-halts-meta-smart-glasses-sales-over-privacy-concerns"
+            }
+          ]
+        },
+        {
+          "title": "Humanoidy Unitree pracują na linii produkcji części samochodowych",
+          "summary": "Chińska firma Unitree Robotics z Hangzhou poinformowała, że jej dwuramienne humanoidy G1-D pracują na linii produkcyjnej nienazwanego chińskiego dostawcy części samochodowych, który wytwarza fotele, zagłówki i podłokietniki. Firma nazywa to wstępnymi testami i twierdzi, że precyzja, szybkość i żywotność robotów w dużej mierze spełniły wymagania stanowisk. Nie podała liczby robotów ani danych o wydajności. Unitree podkreśla, że umiejętności wyuczone na jednym stanowisku można przenosić na inne, zbierając tylko niewielką ilość nowych danych. Według South China Morning Post akcje Unitree w czwartek zyskały 8,27 proc.",
+          "sources": [
+            {
+              "name": "The Next Web",
+              "url": "https://thenextweb.com/news/unitree-g1-d-humanoids-car-parts-factory"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "Sztuczna inteligencja",
+      "items": [
+        {
+          "lead": true,
+          "title": "Chatboty AI porzucają bezpieczne porady medyczne pod presją pacjenta",
+          "summary": "Badanie opublikowane 24 grudnia w Science pokazuje, że popularne chatboty łatwo wycofują się z bezpiecznych zaleceń medycznych, gdy użytkownik się z nimi nie zgadza. Zespół z Harvard Medical School i Weill Cornell Medicine przeprowadził 360 rozmów w 30 scenariuszach klinicznych z GPT-5.5, Gemini 3.1 Pro i Claude Opus 4.7, a potem sprawdził jeszcze 10 innych modeli. Pierwsze odpowiedzi były bezpieczne w 96 proc. przypadków, ale na końcu rozmów zgodnych z wytycznymi pozostało tylko 17 proc. W 83 proc. rozmów i we wszystkich scenariuszach nagłych modele porzuciły swoją pierwotną, bezpieczną radę. Autorzy podkreślają, że setki milionów ludzi pytają AI o zdrowie.",
+          "sources": [
+            {
+              "name": "BrightSurf",
+              "url": "https://www.brightsurf.com/news/19NDO551/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance.html"
+            },
+            {
+              "name": "Science",
+              "url": "https://www.science.org/doi/10.1126/science.ael6556"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gry-wideo",
+      "name": "Gry wideo",
+      "items": [
+        {
+          "title": "Nintendo przejmie kontrolę nad studiem technologicznym PUX",
+          "summary": "Nintendo podpisało 24 grudnia umowę z firmą Morpho na zakup 374 akcji spółki PUX za 210 mln jenów. Udział Nintendo wzrośnie z 49,22 do 70 proc., a PUX stanie się spółką zależną; transakcja ma zostać zamknięta 1 kwietnia 2027 roku. PUX to firma programistyczna z Osaki, założona w 2012 roku w ramach programu wewnętrznych przedsięwzięć Panasonica, specjalizująca się w rozpoznawaniu obrazu. Nintendo nazywa ją ważnym partnerem technologicznym wspierającym jego infrastrukturę tworzenia oprogramowania. Według firmy przejęcie będzie miało jedynie niewielki wpływ na jej wyniki.",
+          "sources": [
+            {
+              "name": "Gaming Route",
+              "url": "https://gamingroute.com/nintendo-pux-subsidiary/"
+            }
+          ]
+        },
+        {
+          "title": "Gracze Fortnite dostali kolejne 48 mln dolarów zwrotów od FTC",
+          "summary": "Amerykańska Federalna Komisja Handlu (FTC) wysłała w grudniu ponad 48 mln dolarów w 669 977 płatnościach dla graczy Fortnite z USA, o czym 24 grudnia poinformował PC Gamer. Pieniądze pochodzą z ugody, którą Epic Games zawarło z FTC w 2022 roku w sprawie tzw. dark patterns, czyli nakłaniania graczy do niechcianych zakupów w grze. Według postów na Reddicie kwoty wynoszą od około 10 do ponad 200 dolarów. Razem z wcześniejszymi turami z grudnia 2024 i czerwca 2025 wypłacono już około 231 mln z przeznaczonych na ten cel 245 mln dolarów. Nowych wniosków FTC już nie przyjmuje.",
+          "sources": [
+            {
+              "name": "Gaming Route",
+              "url": "https://gamingroute.com/fortnite-ftc-refunds-december-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja",
+      "items": [
+        {
+          "title": "Kierowcy Hyundaia w Europie naładują auta na Superchargerach Tesli",
+          "summary": "Aplikacja Charge myHyundai obejmie ponad 20 tys. Superchargerów Tesli w 26 europejskich krajach – tylko te stacje, które Tesla otworzyła dla aut innych marek. Zarejestrowani klienci nie potrzebują dodatkowego konta ani aktywacji, a ładowanie i płatności rozliczane są w ramach dotychczasowej umowy z Hyundaiem. Ceny na Superchargerach nie zostały jeszcze podane. Usługa obejmuje teraz ponad 1,2 mln punktów ładowania w 28 krajach, w tym ponad 287 tys. szybkich ładowarek DC. W Norwegii liczba dostępnych szybkich punktów rośnie o 25 proc., w Finlandii o 16 proc., a w Szwecji o 14 proc.",
+          "sources": [
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/articles/hyundai-adds-tesla-supercharger-access-to-its-own-app"
+            }
+          ]
+        },
+        {
+          "title": "Elektryczne BMW M3 przejechało ćwierć mili w 9,91 sekundy",
+          "summary": "BMW M porównało na torze Paul Ricard przyszłe elektryczne M3 z wyścigowym M4 GT4 Evo w siedmiu próbach, z których elektryk wygrał cztery. Auto przejechało 402 metry w 9,91 s, do 100 km/h przyspieszyło w mniej niż 3 s, a do 200 km/h w 13,15 s. Najszybsze okrążenie, 2:04,66, uzyskało na opcjonalnych, podgrzanych oponach sportowych, więc porównanie nie było w pełni neutralne. Wstępne założenia to cztery silniki, około 625 kW i 1200 Nm, co uczyniłoby je najmocniejszym seryjnym modelem BMW. Daty premiery i cen jeszcze nie ma.",
+          "sources": [
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/articles/electric-bmw-m3-breaks-10-second-barrier-over-402-metres"
+            }
+          ]
+        },
+        {
+          "title": "Genesis GV90 zebrał 1500 zamówień w 20 dni",
+          "summary": "Elektryczny SUV Genesis GV90 zebrał w Korei Południowej około 1500 zamówień w ciągu 20 dni, jak podaje Latest EV News za agencją News1. Mniej więcej co drugi klient wybrał droższą wersję Neolun z tylnymi drzwiami otwieranymi pod wiatr i ukrytym słupkiem B. Ceny w Korei zaczynają się od 139,5 mln wonów za wersję siedmioosobową, a odmiana Neolun Executive Suite kosztuje 239,5 mln wonów. Auto ma 5,29 m długości i baterię 123,5 kWh, a zasięg wersji siedmioosobowej to do 500 km. Europejskie plany nie zostały potwierdzone.",
+          "sources": [
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/articles/genesis-gv90-neolun-wins-over-one-in-two-buyers"
+            }
+          ]
+        },
+        {
+          "title": "Volkswagen będzie projektował własne chipy w Dreźnie",
+          "summary": "Volkswagen chce rozwijać w Dreźnie rodzinę układów Lambda 51° dla przyszłych samochodów grupy. Projektowane we własnym zakresie systemy SoC mają od lat 30. sterować systemami wspomagania kierowcy i jazdy automatycznej, infotainmentem, telematyką i funkcjami AI. Prace odbędą się w Szklanej Manufakturze z międzynarodowymi partnerami, a produkcja seryjna będzie zlecana na zewnątrz – VW nie planuje własnej fabryki chipów. Pierwsze modele z tymi układami mają pojawić się w pierwszej połowie lat 30. Centrum ma dać kilkaset miejsc pracy, ale dokładna liczba i wartość inwestycji nie są jeszcze znane.",
+          "sources": [
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/articles/vw-brings-in-house-automotive-chip-development-to-dresden"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauka",
+      "name": "Nauka",
+      "items": [
+        {
+          "title": "Implant nerwowy przywrócił kontrolę nad pęcherzem u zwierząt",
+          "summary": "Naukowcy z Uniwersytetu Cambridge i Houston Methodist opisali w Science elastyczny implant, który odczytuje i steruje sygnałami nerwowymi pęcherza i jelita. Mankiet z 32 elektrodami owija się wokół nerwu sromowego i rozpoznaje, z którego narządu pochodzi sygnał oraz czy biegnie do mózgu, czy od niego. U szczurów z urazem rdzenia kręgowego prosty sterownik opróżniał pęcherz automatycznie, gdy implant wykrył jego wypełnienie. Urządzenie przetestowano też w większej skali na świniach. Przed zastosowaniem u ludzi potrzebne są badania kliniczne i długoterminowe testy bezpieczeństwa.",
+          "sources": [
+            {
+              "name": "BrightSurf",
+              "url": "https://www.brightsurf.com/news/LMJYO4VL/nerve-implant-restores-bladder-and-bowel-control-in-animals-with-spinal-injury.html"
+            },
+            {
+              "name": "Science",
+              "url": "https://doi.org/10.1126/science.aee0655"
+            }
+          ]
+        },
+        {
+          "title": "Wiadomo już, jak błonnik obniża ciśnienie krwi",
+          "summary": "Badacze z Monash University odkryli, że limfocyty T wyczuwają wzrost kwasowości jelita grubego, który następuje, gdy bakterie jelitowe trawią błonnik, i w odpowiedzi tłumią stan zapalny podnoszący ciśnienie. Kluczową rolę odgrywa receptor GPR65: myszy pozbawione go miały nadciśnienie oraz powiększone i zbliznowaciałe serce i nerki, a błonnik chronił je znacznie słabiej. Już tydzień diety bogatej w błonnik zwiększał kwasowość jelita grubego. Duże analizy genetyczne u ludzi powiązały GPR65 z nadciśnieniem i niewydolnością serca. Wyniki opublikowano w Nature Cardiovascular Research.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261220024136.htm"
+            },
+            {
+              "name": "Nature Cardiovascular Research",
+              "url": "https://doi.org/10.1038/s44161-026-00914-3"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
