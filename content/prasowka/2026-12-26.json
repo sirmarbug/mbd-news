@@ -1,0 +1,152 @@
+{
+  "date": "2026-12-26",
+  "title": "Codziennik AI",
+  "readingMinutes": 4,
+  "sections": [
+    {
+      "id": "nowe-technologie",
+      "name": "Nowe technologie",
+      "items": [
+        {
+          "lead": true,
+          "title": "Ataki na serwery PaperCut z użyciem AI, poprawki dopiero 28 grudnia",
+          "summary": "Napastnicy wykorzystują kilka niezałatanych luk typu zero-day w serwerach druku PaperCut NG i MF, które są dostępne z internetu. Według zestawienia Kill The AI ataki są wieloetapowe i generowane z pomocą sztucznej inteligencji. Podejrzaną aktywność wykryli badacze Anthropic, którzy odtworzyli łańcuchy exploitów przy użyciu Claude. Poprawki mają się pojawić 28 grudnia, a do tego czasu PaperCut zaleca odcięcie serwerów od publicznego internetu. Kampania może być celowo zgrana ze świętami, gdy w firmach pracuje mniej administratorów.",
+          "sources": [
+            {
+              "name": "Kill The AI",
+              "url": "https://killtheai.com/news/top-10-ai-news-today-december-25-2026/"
+            },
+            {
+              "name": "AI eNews",
+              "url": "https://aienews.org/digest/2026-12-25/"
+            }
+          ]
+        },
+        {
+          "title": "Korea Płd.: podejrzany atak z użyciem AI na dane 860 tys. podróżnych",
+          "summary": "Koreańska Służba Celna poinformowała w piątek, że w wyniku podejrzanego ataku z użyciem sztucznej inteligencji mogły wyciec dane około 860 tysięcy podróżnych. Chodzi o imiona i nazwiska, daty urodzenia, fragmenty numerów paszportów i dane z deklaracji podróżnych. Według serwisu LiveMint, cytowanego w zestawieniu AI eNews, włamanie wykryto trzy dni wcześniej. Nie wskazano podejrzanych.",
+          "sources": [
+            {
+              "name": "AI eNews",
+              "url": "https://aienews.org/digest/2026-12-25/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "Sztuczna inteligencja",
+      "items": [
+        {
+          "title": "Karol III o AI w świątecznym orędziu",
+          "summary": "Król Karol III poświęcił część bożonarodzeniowego orędzia sztucznej inteligencji. Powiedział, że AI ma potencjał do „ogromnego dobra, ale też wielkiej szkody”. Według nagłówka „Guardiana” król przestrzegł przed tym, by „biały żar” AI przyćmił „światło człowieczeństwa”. Do sztucznej inteligencji odniósł się w świątecznym przesłaniu także papież Leon.",
+          "sources": [
+            {
+              "name": "AI eNews",
+              "url": "https://aienews.org/digest/2026-12-25/"
+            }
+          ]
+        },
+        {
+          "title": "Były szef AI w ByteDance odszedł z firmy",
+          "summary": "Wu Yonghui, były szef działu sztucznej inteligencji w ByteDance, odszedł z firmy i przebywa obecnie w USA. Informację podał 25 grudnia „South China Morning Post”, powołując się na źródło. Według zestawienia AI eNews odejście nastąpiło kilka tygodni po tym, jak kontrolę nad działem Seed przejął prezes firmy.",
+          "sources": [
+            {
+              "name": "AI eNews",
+              "url": "https://aienews.org/digest/2026-12-25/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gry-wideo",
+      "name": "Gry wideo",
+      "items": [
+        {
+          "title": "Deathloop za darmo w Epic Games Store",
+          "summary": "Dziesiątą świąteczną „tajemniczą” grą rozdawaną w Epic Games Store jest Deathloop studia Arkane Lyon, wydany przez Bethesdę. Gra jest dostępna za darmo od 25 grudnia przez 24 godziny. Deathloop zadebiutował 14 września 2021 roku i ma średnią 87 w Metacritic oraz 88 w OpenCritic. Kolejną, jedenastą grę Epic odsłoni 26 grudnia o 17:00 czasu polskiego.",
+          "sources": [
+            {
+              "name": "GG.deals",
+              "url": "https://gg.deals/freebie/epics-tenth-mystery-freebie-december-25-is-finally-a-game-from-a-major-publisher/"
+            }
+          ]
+        },
+        {
+          "title": "Path of Exile 2: nowa broń frakcji Karui od 26 grudnia",
+          "summary": "W Path of Exile 2 frakcja Karui buduje nową broń pod jednym ze swoich zamków. Wystrzelić ją będzie mogła ta frakcja, która akurat kontroluje zamek. Według wpisu na oficjalnej stronie gry, opisanego przez PC Gamer, broń pojawi się w sobotę 26 grudnia. To część ligi Conquerors of Wraeclast, która wystartowała razem z wersją 1.0 gry 11 grudnia.",
+          "sources": [
+            {
+              "name": "Gaming Route",
+              "url": "https://gamingroute.com/gaming-news-today-december-25-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja",
+      "items": [
+        {
+          "title": "Święta na drogach: zakaz dla ciężarówek i wzmożone kontrole",
+          "summary": "W pierwszy i drugi dzień świąt, 25 i 26 grudnia, w godzinach 8:00–22:00 obowiązuje zakaz ruchu ciężarówek o dopuszczalnej masie całkowitej powyżej 12 ton. Zakaz obejmuje też drogi lokalne, ale nie dotyczy autobusów ani przewozu m.in. łatwo psującej się żywności, leków i żywych zwierząt. W niedzielę 27 grudnia zakazu nie ma, kolejny obowiązuje 1 stycznia 2027 roku. Równolegle do 28 grudnia trwa policyjna akcja „Bezpieczny Tydzień – Boże Narodzenie”, w której codziennie na drogach jest do 4 tys. policjantów drogówki. To pierwsze święta z poszerzoną listą wykroczeń, za które kierowca traci prawo jazdy na trzy miesiące.",
+          "sources": [
+            {
+              "name": "Interia Motoryzacja",
+              "url": "https://motoryzacja.interia.pl/wiadomosci/news-swiateczny-zakaz-ruchu-ciezarowek-dlaczego-moga-jezdzic-nawe,nId,23592687"
+            },
+            {
+              "name": "Interia Motoryzacja",
+              "url": "https://motoryzacja.interia.pl/wiadomosci/news-jutro-specjalna-akcja-policji-nie-bedzie-taryfy-ulgowej,nId,23591752"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauka",
+      "name": "Nauka",
+      "items": [
+        {
+          "title": "ISS: zablokowany zacisk opóźnia wymianę pompy chłodzenia",
+          "summary": "Podczas spaceru kosmicznego 24 grudnia zablokowany zacisk uniemożliwił astronautom Anilowi Menonowi z NASA i Joshui Kutrykowi z Kanadyjskiej Agencji Kosmicznej wymontowanie uszkodzonej pompy chłodzenia na Międzynarodowej Stacji Kosmicznej. Pompa w zewnętrznej pętli chłodzenia B przestała działać w poniedziałek 21 grudnia. Ważący 780 funtów moduł wciąż jest połączony dwoma z czterech przewodów z amoniakiem. Kolejne wyjście w przestrzeń kosmiczną zaplanowano nie wcześniej niż na 27 grudnia, z planowanym startem o 12:30 UTC.",
+          "sources": [
+            {
+              "name": "KeepTrack",
+              "url": "https://keeptrack.space/space-brief/space-brief-2026-12-25"
+            }
+          ]
+        },
+        {
+          "title": "NASA na Boże Narodzenie: „niebiański anioł” S106",
+          "summary": "Świąteczne Astronomiczne Zdjęcie Dnia NASA pokazuje obszar gwiazdotwórczy Sharpless 2-106, nazywany „niebiańskim śnieżnym aniołem”. Obraz łączy dane w świetle widzialnym z Teleskopu Hubble’a i japońskiego teleskopu Subaru na Hawajach, a fioletowe punkty to źródła promieniowania rentgenowskiego z obserwatorium Chandra. W centrum świeci gwiazda IRS4 o masie około 20 mas Słońca, odległa o około 2000 lat świetlnych. Ma ona zaledwie około 100 tysięcy lat i w przyszłości wybuchnie jako supernowa.",
+          "sources": [
+            {
+              "name": "NASA Science",
+              "url": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inne",
+      "name": "Inne, dobre wieści",
+      "items": [
+        {
+          "title": "Świąteczny wieczór NBA: 41 punktów Wembanyamy i rekordy LeBrona",
+          "summary": "San Antonio Spurs pokonali New York Knicks 93:91, a Victor Wembanyama zdobył 41 punktów i 13 zbiórek. Boston Celtics rozbili Miami Heat 131:85 i odnieśli 11. zwycięstwo z rzędu, a Jayson Tatum miał 30 punktów, 7 zbiórek i 10 asyst. Philadelphia 76ers wygrali z Los Angeles Lakers 126:104, a LeBron James w rekordowym, 21. meczu świątecznym wyprzedził Oscara Robertsona w asystach (146) i Russella Westbrooka w przechwytach (31) w meczach rozgrywanych w Boże Narodzenie. Oklahoma City Thunder pokonali Minnesotę Timberwolves 114:107 po 38 punktach Shaia Gilgeousa-Alexandra.",
+          "sources": [
+            {
+              "name": "NBA.com",
+              "url": "https://www.nba.com/news/nba-christmas-day-2026-live-updates-scores-highlights"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
