@@ -1,0 +1,272 @@
+{
+  "date": "2026-12-27",
+  "title": "Codziennik AI",
+  "readingMinutes": 6,
+  "sections": [
+    {
+      "id": "nowe-technologie",
+      "name": "Nowe technologie",
+      "items": [
+        {
+          "lead": true,
+          "title": "Pekin zapowiada odwet za amerykańską ustawę o eksporcie chipów",
+          "summary": "Chiny grożą „zdecydowanymi środkami zaradczymi”, jeśli wejdzie w życie amerykańska ustawa Export Controls Modernization Act, która zaostrza dostęp Chin do zaawansowanych chipów AI. Prezydent Donald Trump powiedział w czwartek 24 grudnia w wywiadzie dla NBC, że ją podpisze, choć dwa dni wcześniej mówił, że zaszkodzi branży półprzewodników. Ustawa przeszła przez Senat 20 grudnia jednomyślnie, a przez Izbę Reprezentantów 21 grudnia stosunkiem głosów 331 do 0. Według The CODEW wprowadza zakaz eksportu do Chin układów z najwyższej kategorii, m.in. Nvidia Blackwell, obowiązek śledzenia lokalizacji chipów i wyższe kary. Reuters donosił 23 grudnia, że Pekin rozważa szerokie ograniczenia eksportu metali ziem rzadkich, łącznie z możliwym całkowitym zakazem.",
+          "sources": [
+            {
+              "name": "Taipei Times",
+              "url": "https://taipeitimes.com/News/biz/archives/2026/12/26/2003870095"
+            },
+            {
+              "name": "VLSI Korea",
+              "url": "https://vlsi.kr/en/daily-silicon-2026-12-26-en"
+            },
+            {
+              "name": "The CODEW",
+              "url": "https://www.thecodew.com/2026/12/weekly-tech-roundup-20-26-2026.html"
+            }
+          ]
+        },
+        {
+          "title": "TSMC pracuje na 97 proc. mocy i podnosi ceny wafli",
+          "summary": "Linie produkcyjne TSMC w procesach 2, 3 i 5 nm były 24 grudnia wykorzystane w około 97 procentach, wynika z szacunków East Asia Brief i Counterpoint, na które powołuje się VLSI Korea. To szacunki branży, a nie dane ujawnione przez firmę. Od 1 stycznia 2027 roku kontraktowe ceny wafli mają wzrosnąć o 5 do 10 procent. Procesy 7 nm i mniejsze dały w trzecim kwartale 2026 roku 79 procent przychodów z wafli. Kolejny punkt kontrolny to wyniki TSMC za czwarty kwartał, zaplanowane na 14 stycznia 2027 roku.",
+          "sources": [
+            {
+              "name": "VLSI Korea",
+              "url": "https://vlsi.kr/en/daily-silicon-2026-12-26-en"
+            }
+          ]
+        },
+        {
+          "title": "Samsung i SK hynix zamykają kontrakty na pamięci na siedem lat",
+          "summary": "Samsung Electronics i SK hynix wydłużyły maksymalny okres długoterminowych umów na dostawy pamięci z pięciu do siedmiu lat, podobnie jak wcześniej Micron. Samsung podpisał takie umowy z 10 dużymi klientami i negocjuje z kolejnymi 10, a zamówienia zablokowane do 2030 roku odpowiadają około 70 procentom jego mocy. SK hynix ma umowy z 14 klientami i sprzedał już ponad połowę dostaw na lata 2027 i 2028. Zarząd SK hynix zatwierdził 24 grudnia wpłatę 13,4 bln wonów do funduszu AI i półprzewodników. Omdia prognozuje, że w 2027 roku przychody z pamięci DRAM po raz pierwszy przekroczą bilion dolarów.",
+          "sources": [
+            {
+              "name": "VLSI Korea",
+              "url": "https://vlsi.kr/en/daily-silicon-2026-12-26-en"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "Nowy Jork: centra danych muszą przejść na energię odnawialną",
+          "summary": "Gubernator stanu Nowy Jork Kathy Hochul podpisała ustawę, która nakłada nowe obowiązki na duże centra danych. Obiekty o mocy 20 MW i większej mają do 2040 roku czerpać co najmniej 70 procent energii ze źródeł odnawialnych. Tracą też stanowe ulgi w podatku od sprzedaży i muszą finansować lokalne inwestycje. Ustawa przedłuża ponadto wstrzymanie pozwoleń dla największych obiektów typu hyperscale do czasu przeglądu środowiskowego.",
+          "sources": [
+            {
+              "name": "ai.info",
+              "url": "https://ai.info/daily/2026-12-26"
+            },
+            {
+              "name": "ai.info",
+              "url": "https://ai.info/news/new-york-data-center-rules-moratorium-community-funds"
+            }
+          ]
+        },
+        {
+          "title": "ChatGPT i Codex generują dźwięki i muzykę",
+          "summary": "OpenAI pozwala płacącym użytkownikom ChatGPT generować dźwięki do projektów w ChatGPT i Codex. Narzędzie tworzy efekty dźwiękowe, tło akustyczne, muzykę instrumentalną i mowę. Nie obsługuje klonowania głosu, samodzielnych piosenek ani nagrań wejściowych. Funkcja nie jest dostępna przez API.",
+          "sources": [
+            {
+              "name": "ai.info",
+              "url": "https://ai.info/daily/2026-12-26"
+            },
+            {
+              "name": "ai.info",
+              "url": "https://ai.info/news/openai-chatgpt-codex-sound-generation"
+            }
+          ]
+        },
+        {
+          "title": "Chiny: projekt ustawy o AI trafia do parlamentu",
+          "summary": "Stały Komitet Ogólnochińskiego Zgromadzenia Przedstawicieli Ludowych zajmie się na sesji 28–31 grudnia wnioskiem Rady Państwa o osobną krajową ustawę o sztucznej inteligencji. Porządek obrad ustalono 21 grudnia na posiedzeniu, któremu przewodniczył Zhao Leji. Dziś przepisy o generatywnej AI w Chinach opierają się na istniejących ustawach, takich jak ustawa o cyberbezpieczeństwie. Treść projektu nie została ujawniona. Według Bloomberga, który powołuje się na CCTV, Krajowa Administracja Danych przygotowuje zasady dotyczące danych do trenowania AI, a projekty mają się pojawić w pierwszym kwartale 2027 roku.",
+          "sources": [
+            {
+              "name": "Rio Rundown",
+              "url": "https://riorundown.substack.com/p/ai-news-dec-26-2026-ai-products-security"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gry-wideo",
+      "name": "Gry wideo",
+      "items": [
+        {
+          "title": "Kingdom Hearts IV ma być gotowe w 2027 roku",
+          "summary": "Współreżyser Kingdom Hearts IV Tai Yasue zapowiedział, że 2027 będzie rokiem, w którym zespół wreszcie skończy prace nad grą i ją wyda. Deklaracja padła w noworocznych wywiadach magazynu Famitsu ze 182 japońskimi twórcami, przetłumaczonych przez Gematsu. Katsura Hashino, twórca serii Persona i Metaphor: ReFantazio, reżyseruje nowe RPG, ale do jego zapowiedzi jeszcze daleko. Hideaki Itsuno, weteran Devil May Cry, liczy na rychłą zapowiedź nowej gry akcji, a studio ACQUIRE może w 2027 roku ogłosić powrót jednego ze starszych tytułów.",
+          "sources": [
+            {
+              "name": "Gaming Route",
+              "url": "https://gamingroute.com/gaming-news-today-december-26-2026/"
+            },
+            {
+              "name": "Gematsu",
+              "url": "https://www.gematsu.com/2026/12/japanese-game-creators-discuss-2027-ambitions"
+            }
+          ]
+        },
+        {
+          "title": "Trzy gry na PlayStation tracą usługi online na początku 2027 roku",
+          "summary": "New World: Aeternum zostanie na dobre wyłączone 31 stycznia 2027 roku. Gra PGA Tour 2K23 straci serwery online na PS5 i PS4 28 lutego 2027 roku, ale tryby offline, takie jak Local Match i Training Centre, pozostaną dostępne. Conan Exiles Legacy na PS4 straci 26 stycznia 2027 roku zakupy w grze, ale nadal będzie można w nią grać.",
+          "sources": [
+            {
+              "name": "Gaming Route",
+              "url": "https://gamingroute.com/gaming-news-today-december-26-2026/"
+            },
+            {
+              "name": "Push Square",
+              "url": "https://www.pushsquare.com/news/2026/12/these-3plus-ps5-games-will-be-delisted-or-disabled-in-january-and-february-2027"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja",
+      "items": [
+        {
+          "title": "Chiny: elektryki z 41 proc. udziałem w rynku",
+          "summary": "Samochody w pełni elektryczne osiągnęły w Chinach 41 procent udziału w rynku. Według Latest EV News oznacza to, że wyprzedziły łącznie auta spalinowe i klasyczne hybrydy. To kolejny sygnał, jak szybko największy rynek motoryzacyjny świata przechodzi na napęd elektryczny.",
+          "sources": [
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/briefing/2026-12-26"
+            },
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/articles/china-battery-electric-cars-overtake-combustion-cars-and-full-hybrids"
+            }
+          ]
+        },
+        {
+          "title": "Senat USA za zakazem aut powiązanych z Chinami do 2042 roku",
+          "summary": "Amerykański Senat jednomyślnie przyjął zakaz pojazdów, oprogramowania i systemów łączności samochodowej powiązanych z Chinami, obowiązujący do 2042 roku. Zmieniona ustawa wymaga jeszcze zgody Izby Reprezentantów i podpisu prezydenta.",
+          "sources": [
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/briefing/2026-12-26"
+            },
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/articles/us-senate-votes-to-ban-china-linked-cars-until-2042"
+            }
+          ]
+        },
+        {
+          "title": "Slate Truck wchodzi do produkcji za 26 400 dolarów",
+          "summary": "W stanie Indiana ruszyła produkcja elektrycznego pikapa Slate Truck. Auto kosztuje 26 400 dolarów razem z dostawą. Pierwsze egzemplarze mają trafić do klientów do końca 2026 roku.",
+          "sources": [
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/briefing/2026-12-26"
+            },
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/articles/slate-truck-enters-production-at-dollar26400"
+            }
+          ]
+        },
+        {
+          "title": "Renault i Geely zacieśniają współpracę",
+          "summary": "Renault i Geely pogłębiają partnerstwo, które obejmie sprzedaż, produkcję, platformy i układy napędowe. Firmy planują m.in. wspólne struktury handlowe w Argentynie, Brazylii i Korei Południowej.",
+          "sources": [
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/briefing/2026-12-26"
+            },
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/articles/renault-and-geely-integrate-sales-and-production"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pilka-nozna",
+      "name": "Piłka nożna",
+      "items": [
+        {
+          "title": "Doku daje City zwycięstwo w Newcastle i drugie miejsce",
+          "summary": "Manchester City wygrał w Boxing Day z Newcastle United 2:1 na wyjeździe. Wynik otworzył Erling Haaland, a zwycięskiego gola strzelił Jérémy Doku. Dzięki wygranej City odebrało Brighton drugie miejsce w tabeli. Liderem z 37 punktami pozostaje Arsenal, który w niedzielę wieczorem gra z Crystal Palace.",
+          "sources": [
+            {
+              "name": "Fish 4 News",
+              "url": "https://fish4news.co.uk/boxing-day-football-results-2026-premier-league-efl-uk/"
+            },
+            {
+              "name": "Dongqiudi",
+              "url": "https://m.dongqiudi.com/en/boxing-day-2026"
+            },
+            {
+              "name": "Dongqiudi",
+              "url": "https://m.dongqiudi.com/en/live/4558720"
+            }
+          ]
+        },
+        {
+          "title": "Brighton rozbija Fulham 4:0, dwa gole Hinshelwooda",
+          "summary": "Brighton & Hove Albion wygrało na wyjeździe z Fulham aż 4:0. Jack Hinshelwood strzelił gola w 6. minucie i dołożył drugiego tuż po przerwie. Pozostałe bramki zdobyli Charalampos Kostoulas i Yasin Ayari. Fulham po tej porażce ma tyle samo punktów co Ipswich Town i utrzymuje się nad strefą spadkową tylko dzięki lepszemu bilansowi bramek.",
+          "sources": [
+            {
+              "name": "Fish 4 News",
+              "url": "https://fish4news.co.uk/boxing-day-football-results-2026-premier-league-efl-uk/"
+            },
+            {
+              "name": "Dongqiudi",
+              "url": "https://m.dongqiudi.com/en/live/4558826"
+            }
+          ]
+        },
+        {
+          "title": "Boxing Day w Premier League: Liverpool traci punkty w Hull",
+          "summary": "Liverpool tylko zremisował 1:1 z Hull City, choć prowadził po golu głową Alexisa Mac Allistera tuż przed przerwą; wyrównał John Egan. Aston Villa pokonała Leeds 2:0 po golu Nicolasa Jacksona i samobójczym trafieniu Ilii Grueva, przerywając serię czterech porażek w Boxing Day i wydłużając ligową serię bez porażki do 13 meczów. Sunderland wygrał na Goodison z Evertonem 2:0 po golach Nilsona Angulo i Noaha Sadikiego, w 600. meczu Davida Moyesa jako trenera Evertonu. Tottenham pokonał Bournemouth 1:0 po golu Jamesa Maddisona w 12. minucie, a Ipswich i Brentford zremisowały 0:0.",
+          "sources": [
+            {
+              "name": "Fish 4 News",
+              "url": "https://fish4news.co.uk/boxing-day-football-results-2026-premier-league-efl-uk/"
+            },
+            {
+              "name": "Dongqiudi",
+              "url": "https://m.dongqiudi.com/en/boxing-day-2026"
+            },
+            {
+              "name": "Dongqiudi",
+              "url": "https://m.dongqiudi.com/en/live/4558710"
+            },
+            {
+              "name": "Dongqiudi",
+              "url": "https://m.dongqiudi.com/en/article/100105339"
+            },
+            {
+              "name": "Dongqiudi",
+              "url": "https://m.dongqiudi.com/en/live/4558694"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inne",
+      "name": "Inne, dobre wieści",
+      "items": [
+        {
+          "title": "Dobre wieści klimatyczne 2026 roku według Bloomberga",
+          "summary": "Bloomberg zebrał dobre wiadomości klimatyczne mijającego roku. Według Global Carbon Budget emisje CO2 z paliw kopalnych mają w 2026 roku spaść o 0,4 procent, do 38,2 mld ton, po wzroście o ponad 1 procent w 2025 roku. W USA instalacje czystej energii zmierzają do rekordowych 89 GW, a BloombergNEF przewiduje wzrost nowych magazynów energii o 45 procent wobec 2025 roku. W UE samochody elektryczne po raz pierwszy w okresie 12 miesięcy sprzedały się lepiej niż auta wyłącznie benzynowe. Brazylia odnotowała najniższe wylesianie od początku pomiarów cztery dekady temu.",
+          "sources": [
+            {
+              "name": "Hawaii Tribune-Herald (Bloomberg)",
+              "url": "https://www.hawaiitribune-herald.com/2026/12/26/nation-world-news/the-good-climate-news-that-happened-in-2026/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
