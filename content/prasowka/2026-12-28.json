@@ -1,0 +1,278 @@
+{
+  "date": "2026-12-28",
+  "title": "Codziennik AI",
+  "readingMinutes": 7,
+  "sections": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "items": [
+        {
+          "title": "Akcje Apple zyskały w 2026 roku ponad 27 procent",
+          "summary": "Akcje Apple zyskały w 2026 roku 27,55 procent, podczas gdy fundusz MAGS, skupiający spółki z grupy „Wspaniałej Siódemki”, urósł o około 4 procent, podał Benzinga w niedzielnym przeglądzie 27 grudnia. Apple wydał w kwartale zakończonym we wrześniu 2 mld dolarów na inwestycje, a Meta, Amazon, Microsoft i Alphabet łącznie ponad 200 mld dolarów. Analityk Dan Ives z Yorkville Ives & Co. w nocie z 22 grudnia utrzymał rekomendację „Outperform” i cenę docelową 400 dolarów. Jego zdaniem Apple ma szansę na stałe przychody z konsumenckiej AI w ramach usług. To opinia analityka, a nie prognoza firmy.",
+          "sources": [
+            {
+              "name": "Benzinga",
+              "url": "https://www.benzinga.com/markets/tech/26/12/64442489/apple-stock-performance-ai-ambitions-iphone-security-warning"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nowe-technologie",
+      "name": "Nowe technologie",
+      "items": [
+        {
+          "lead": true,
+          "title": "Trump nie podpisze ustawy o eksporcie chipów, ale ta i tak wejdzie w życie",
+          "summary": "Prezydent Donald Trump zapowiedział 27 grudnia, że nie podpisze ustawy Export Controls Modernization Act of 2026, więc stanie się ona prawem automatycznie 2 stycznia, podaje aiweekly. Trump nazwał ją „niepotrzebną” i ocenił, że „poważnie szkodzi relacjom z Chinami”. Ustawa przeszła przez Izbę Reprezentantów stosunkiem głosów 331 do 0. Zakazuje eksportu do Chin zaawansowanych chipów Nvidia Blackwell i nakazuje administracji informować Kongres o zgodach na sprzedaż chipów do Chin. Jeszcze 24 grudnia Trump mówił NBC, że ustawę podpisze, a 25 grudnia zapewniał, że nie zgłosi weta.",
+          "sources": [
+            {
+              "name": "aiweekly",
+              "url": "https://aiweekly.co/ai-news-today"
+            },
+            {
+              "name": "Free Malaysia Today",
+              "url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/25/trump-says-will-not-veto-us-chip-export-control-bill"
+            },
+            {
+              "name": "Axios",
+              "url": "https://www.axios.com/2026/12/24/trump-chip-export-control-veto-nvidia"
+            }
+          ]
+        },
+        {
+          "title": "SK hynix rusza z masową produkcją pamięci HBM4E",
+          "summary": "SK hynix rozpoczął masową produkcję pamięci HBM4E, podał 27 grudnia Bloomberg, cytowany przez serwisy aienews i aiweekly. Chodzi o 8-warstwowe moduły o pojemności 32 GB i przepustowości 16 Gb/s na pin, o ponad 20 procent bardziej energooszczędne od HBM4. Według tych doniesień to pierwsza pamięć HBM4E w produkcji masowej. Samsung ma według Korea Herald próbkować 12-warstwową HBM4E w maju i planuje masową produkcję w pierwszej połowie 2027 roku. Pamięci HBM są kluczowym elementem akceleratorów do trenowania i uruchamiania modeli AI.",
+          "sources": [
+            {
+              "name": "aienews",
+              "url": "https://aienews.org/digest/2026-12-27/"
+            },
+            {
+              "name": "aiweekly",
+              "url": "https://aiweekly.co/ai-news-today"
+            }
+          ]
+        },
+        {
+          "title": "Samsung pokaże przed targami CES dwa humanoidalne roboty",
+          "summary": "Samsung zaprezentuje dwa humanoidalne roboty, HR i Humanoid Extreme, podczas pokazu przedpremierowego targów CES 2027 zaplanowanego na 4 stycznia, poinformował 27 grudnia Korea Herald. Robot HR ma 176 cm wzrostu, waży 75 kg i według producenta może podnosić 5 kg. Samsung planuje pilotażowe wdrożenia HR na swoich liniach produkcyjnych i w logistyce w drugiej połowie 2027 roku. To sygnał, że koreański koncern chce konkurować na szybko rosnącym rynku robotów humanoidalnych.",
+          "sources": [
+            {
+              "name": "Korea Herald",
+              "url": "https://www.koreaherald.com/article/10980937"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "title": "OpenAI twierdzi, że jego model udowodnił pełną hipotezę Bircha i Swinnertona-Dyera",
+          "summary": "OpenAI dodało 27 grudnia do swojego repozytorium openai/math na GitHubie osiem manuskryptów liczących łącznie 2478 stron oraz kod w języku Lean. Firma twierdzi, że stanowią one dowód pełnej formuły Bircha i Swinnertona-Dyera dla rozmaitości abelowych nad dowolnym ciałem liczbowym, jednego z problemów milenijnych. To rozszerzenie ogłoszenia z 19 grudnia, które dotyczyło tylko równości rang. Według repozytorium prace są surowym wynikiem nienazwanego wewnętrznego modelu. Dowód nie został jeszcze niezależnie zweryfikowany; według aiweekly Andrew Sutherland z MIT nie sprawdził jeszcze nowych plików Lean.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/"
+            },
+            {
+              "name": "aiweekly",
+              "url": "https://aiweekly.co/ai-news-today"
+            }
+          ]
+        },
+        {
+          "title": "Google DeepMind blokuje w Gemini łamanie kryptografii",
+          "summary": "Google DeepMind wprowadził 27 grudnia w modelach Gemini Carbon i Neon specjalne zabezpieczenia przed kryptoanalizą. Modele mają odmawiać pomocy w łamaniu powszechnie stosowanych systemów kryptograficznych. Dozwolone pozostają zastosowania edukacyjne, przenoszenie systemów na kryptografię postkwantową i przeglądy obronne. Według aiweekly podobne blokady wprowadziły wcześniej Anthropic (8 grudnia) i OpenAI (17 grudnia).",
+          "sources": [
+            {
+              "name": "Google DeepMind",
+              "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+            },
+            {
+              "name": "aiweekly",
+              "url": "https://aiweekly.co/ai-news-today"
+            }
+          ]
+        },
+        {
+          "title": "Mistral: intruz dostał się do części piaskownic Vibe",
+          "summary": "Francuska firma Mistral AI potwierdziła agencji AFP, że nieznana osoba uzyskała dostęp do ograniczonej liczby piaskownic programistycznych Vibe utworzonych 3–4 listopada, podał 27 grudnia Bloomberg. Klienci dostali e-maile w tej sprawie 24 grudnia. Według Mistrala włamanie opanowano w ciągu kilku godzin, a dane dostępowe unieważniono. Firma przyznaje jednak, że mogły zostać ujawnione kod źródłowy, przesłane pliki i historie sesji.",
+          "sources": [
+            {
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-27/france-s-mistral-ai-suffered-cyberattack-in-november-afp-says"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/river"
+            }
+          ]
+        },
+        {
+          "title": "Geoffrey Hinton chce dla AI zasad jak dla leków",
+          "summary": "Geoffrey Hinton, nazywany ojcem chrzestnym AI, ostrzegł w programie ABC „This Week” wyemitowanym 27 grudnia, że bez właściwej kontroli nad sztuczną inteligencją świat czeka „bardzo ponura przyszłość”. W rozmowie z Georgem Stephanopoulosem zaproponował zasady na wzór amerykańskiej agencji FDA. Firmy musiałyby wykazać, że ich systemy przynoszą korzyść netto, zanim zostaną wdrożone. Hinton zasugerował też, że do podjęcia działań może być potrzebna katastrofa AI na skalę Czarnobyla.",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111"
+            },
+            {
+              "name": "aiweekly",
+              "url": "https://aiweekly.co/ai-news-today"
+            }
+          ]
+        },
+        {
+          "title": "Badacze ukryli tylne furtki w modelach bez zatruwania odpowiedzi",
+          "summary": "Badacze z Truthful AI i Uniwersytetu Kalifornijskiego w Berkeley pokazali metodę wszczepiania ukrytych wyzwalaczy do modeli językowych, opisał 27 grudnia serwis The Decoder. Wystarczyły niewinnie wyglądające zmiany w promptach danych treningowych, na przykład dodanie słowa „hey”, przy niezmienionych odpowiedziach. Tak przygotowane wyzwalacze udało się umieścić w modelach z rodziny Llama. Omijają one standardowe zabezpieczenia przed zatruwaniem danych, co utrudnia ich wykrycie.",
+          "sources": [
+            {
+              "name": "The Decoder",
+              "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/"
+            },
+            {
+              "name": "aienews",
+              "url": "https://aienews.org/digest/2026-12-27/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gry-wideo",
+      "name": "Gry wideo",
+      "items": [
+        {
+          "title": "Ocarina of Time prowadzi w świątecznych listach eShopu na Switch 2",
+          "summary": "The Legend of Zelda: Ocarina of Time zajmuje pierwsze miejsce na liście wszystkich gier w eShopie Nintendo Switch 2, podał 27 grudnia serwis Nintendo Everything. Drugie miejsce ma Nintendo Switch Sports Resort, trzecie Mario Kart World, a czwarte Pokemon Pokopia. Serwis zauważa, że w okresie świątecznym tempo nowych premier wyraźnie spadło.",
+          "sources": [
+            {
+              "name": "Nintendo Everything",
+              "url": "https://nintendoeverything.com/nintendo-switch-2-eshop-charts-december-27-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Nowe przedsprzedaże na Switcha: Mega Man, Shrek 2 i SpongeBob",
+          "summary": "W cotygodniowym zestawieniu przedsprzedaży z 27 grudnia Nintendo Everything wymienia kilka nowych pozycji na konsole Nintendo. Mega Man: Dual Override, także w edycji Deluxe, ma się ukazać 23 kwietnia. Shrek 2 Remastered trafi na Switch 2 i Switch w 2027 roku, bez podanej daty, a na Switch 2 także w edycjach kolekcjonerskiej i Deluxe. SpongeBob SquarePants: Battle for Bikini Bottom – Rehydrated i Aliens: Fireteam Elite 2 mają datę 9 marca, a Armatus na Switch 2 – 7 stycznia.",
+          "sources": [
+            {
+              "name": "Nintendo Everything",
+              "url": "https://nintendoeverything.com/nintendo-pre-order-updates-december-27-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja",
+      "items": [
+        {
+          "title": "Islandia: elektryki to prawie 60 procent nowych aut",
+          "summary": "Samochody w pełni elektryczne stanowią w 2026 roku prawie 60 procent nowych rejestracji na Islandii, podał 27 grudnia Iceland Review, powołując się na raport RÚV z 26 grudnia. Pojazdy z nowymi napędami, łącznie z hybrydami, mają ponad 90 procent rynku, choć ogólna sprzedaż nowych aut spadła. Według islandzkiego związku branży motoryzacyjnej od 1 stycznia do 27 listopada elektryki miały 55 procent rejestracji nowych aut osobowych, wobec 8 procent w tym samym okresie 2019 roku. To dane za część roku, a nie ostateczne wyniki za 2026 rok.",
+          "sources": [
+            {
+              "name": "Iceland Review",
+              "url": "https://icelandreview.com/news/iceland-electric-car-registrations-december-2026-year-to-date"
+            }
+          ]
+        },
+        {
+          "title": "Kolorado może nie osiągnąć celu na 2030 rok, ale sprzedaż elektryków rośnie",
+          "summary": "Stan Kolorado prawdopodobnie nie osiągnie celu 940 tys. elektrycznych aut na drogach w 2030 roku, wynika z artykułu The Gazette z 27 grudnia. Szef stanowego biura energii Will Toor szacuje, że będzie ich od 600 do 700 tys. Dziś na drogach stanu jest około 222 tys. aut elektrycznych typu plug-in, czyli około 3,5 procent pojazdów, wobec około 15,9 tys. na początku kadencji gubernatora Jareda Polisa. Według stanowego związku dealerów elektryki mają około 10 procent rynku, wobec około 22 procent wcześniej. Federalna ulga podatkowa na elektryki wygasła we wrześniu 2025 roku, a stanowa wynosi obecnie 750 dolarów i wzrośnie w 2027 roku.",
+          "sources": [
+            {
+              "name": "The Gazette",
+              "url": "https://gazette.com/2026/12/27/colorado-may-miss-2030-electric-vehicle-goal-but-sales-tick-back-up"
+            }
+          ]
+        },
+        {
+          "title": "Tesla Model Y najlepiej sprzedającym się autem w Europie",
+          "summary": "Tesla Model Y była w listopadzie najlepiej sprzedającym się samochodem w Europie we wszystkich rodzajach napędu, podał w przeglądzie z 27 grudnia serwis Latest EV News. W całym 2026 roku, licząc do końca listopada, Model Y minimalnie wyprzedził Dacię Sandero. W tym samym przeglądzie serwis informuje, że Geely i Volvo rozmawiają o wspólnej produkcji w zakładach w Gandawie i Chengdu. To informacje z jednego serwisu branżowego, oparte na zestawieniu kilkunastu artykułów.",
+          "sources": [
+            {
+              "name": "Latest EV News",
+              "url": "https://www.latestevnews.com/briefing/2026-12-27"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pilka-nozna",
+      "name": "Piłka nożna",
+      "items": [
+        {
+          "title": "Arsenal tylko remisuje z Crystal Palace, ale zostaje liderem",
+          "summary": "Arsenal zremisował 27 grudnia na wyjeździe z Crystal Palace 1:1 w Premier League. Kai Havertz dał prowadzenie w 71. minucie po podaniu Martina Ødegaarda, a gol przetrwał weryfikację VAR pod kątem zagrania ręką. W 80. minucie wyrównał głową Axel Disasi po rzucie wolnym Kamady. Arsenal ma 38 punktów i cztery punkty przewagi nad Manchesterem City. Kanonierzy nie zachowali czystego konta dziewiąty mecz z rzędu we wszystkich rozgrywkach.",
+          "sources": [
+            {
+              "name": "ESPN",
+              "url": "https://www.espn.com/soccer/report/_/gameId/401878735"
+            }
+          ]
+        },
+        {
+          "title": "Rashford wraca do strzelania, Manchester United ucieka ze strefy spadkowej",
+          "summary": "Manchester United pokonał 27 grudnia na Old Trafford Nottingham Forest 2:0 i wyszedł ze strefy spadkowej Premier League na 17. miejsce. Youri Tielemans strzelił gola w 47. minucie, a w 51. minucie trafił Marcus Rashford po rzucie rożnym Bruno Fernandesa. Dla Rashforda to pierwszy gol dla United od 756 dni. W 36. minucie nie uznano bramki Masona Mounta z powodu spalonego Patricka Dorgu. United zachował pierwsze czyste konto w tym sezonie ligowym i ma 14 punktów.",
+          "sources": [
+            {
+              "name": "ESPN",
+              "url": "https://www.espn.com/soccer/report/_/gameId/401879195"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone"
+            }
+          ]
+        },
+        {
+          "title": "Hat trick João Pedro, Chelsea wygrywa w Coventry",
+          "summary": "Chelsea wygrała 27 grudnia na wyjeździe z Coventry City 3:1 dzięki hat trickowi João Pedro. Brazylijczyk strzelił gole w 7., 56. i 62. minucie, po podaniach Malo Gusto, Cole’a Palmera i Morgana Rogersa. Dla Coventry w 76. minucie trafił Ephron Mason-Clark. João Pedro, który po kontuzji uda zagrał pierwszy raz od dłuższego czasu w podstawowym składzie, zszedł z boiska w 66. minucie. Chelsea Xabiego Alonso awansowała na 8. miejsce, a Coventry Franka Lamparda pozostaje 16.",
+          "sources": [
+            {
+              "name": "Chelsea FC",
+              "url": "https://www.chelseafc.com/en/news/article/match-report-coventry-city-1-3-chelsea"
+            },
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/football/coventry-city-vs-chelsea/report/559605"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2026/12/27/manchester-united-beat-nottingham-forest-2-0-to-move-out-of-relegation-zone"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inne",
+      "name": "Inne, dobre wieści",
+      "items": [
+        {
+          "title": "Sydney–Hobart: Tribeca Loyal i InfoTrack walczą o zwycięstwo na mecie",
+          "summary": "W niedzielę 27 grudnia wieczorem walka o pierwsze miejsce na mecie regat Sydney–Hobart toczyła się między jachtami Tribeca Loyal i InfoTrack, a Palm Beach XI był trzeci, podało ABC. Wyścig na dystansie 628 mil morskich wystartował 26 grudnia z 91 jachtami w stawce. Pierwszy dzień był niemal bezwietrzny, a w nocy z soboty na niedzielę nadeszły północne wiatry i flota przyspieszyła. Nawigator Tribeca Loyal Andy Green przewidywał dotarcie do mety w poniedziałek po południu lub wieczorem. Komandor organizującego regaty klubu CYCA David Jacobs ocenił, że wynik jest „wciąż sprawą otwartą”.",
+          "sources": [
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-27/sydney-hobart-day-two-tribeca-loyal/107538624"
+            },
+            {
+              "name": "ABC News",
+              "url": "https://www.abc.net.au/news/2026-12-26/sydney-hobart-2026-live-race-start/107531270"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
