@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-29",
+  "title": "Codziennik AI",
+  "readingMinutes": 5,
+  "sections": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "items": [
+        {
+          "title": "ChatGPT pozwala tworzyć prototypy aplikacji na iPhone’a bez Maca",
+          "summary": "OpenAI dodało do Codex Cloud podgląd aplikacji na iPhone’a i iPada na żywo, poinformował 28 grudnia serwis 9to5Mac. Użytkownik opisuje aplikację w ChatGPT na iPhonie, widzi jej działający podgląd obok rozmowy i może prosić o zmiany. Podgląd działa w przeglądarce i obsługuje tylko część SwiftUI, a otwarcie linku nie instaluje aplikacji. Do zbudowania, podpisania i zainstalowania natywnej wersji nadal potrzebny jest Mac z Xcode. Funkcja jest dostępna dla użytkowników ChatGPT Plus, Pro i Business z dostępem do Codex Cloud.",
+          "sources": [
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews"
+            }
+          ]
+        },
+        {
+          "title": "Apple Watch w kampanii „Quitting Is Comfortable” przed noworocznymi postanowieniami",
+          "summary": "Apple pokazało przed styczniem nową reklamę Apple Watch zatytułowaną „Quitting Is Comfortable”, opisał 28 grudnia serwis MacDailyNews. Zamiast zachęcać, spot przypomina, że większość noworocznych postanowień upada przed lutym. Pokazuje, jak łatwo wcisnąć drzemkę, odpuścić trening w zimny dzień albo porzucić cel. Apple przedstawia zegarek jako partnera, który pilnuje regularności. W reklamie pojawiają się Apple Watch Series 12 i Apple Watch Ultra 4.",
+          "sources": [
+            {
+              "name": "MacDailyNews",
+              "url": "https://macdailynews.com/2026/12/28/apple-watchs-quitting-is-comfortable-campaign-takes-a-provocative-swing-at-new-years-resolutions/"
+            }
+          ]
+        },
+        {
+          "title": "Akcje Apple lekko w dół w poniedziałek",
+          "summary": "Akcje Apple spadały w poniedziałek 28 grudnia o 0,55 procent, do 343,75 dolara, podał Benzinga. Według serwisu na nastroje w branży technologicznej wpływały amerykańskie ataki wojskowe na Kubę i zbliżające się ograniczenia eksportu chipów. Od początku 2026 roku kurs urósł o około 27 procent, najwięcej w grupie „Wspaniałej Siódemki”. Apple wydało w roku obrotowym 2026 na skup akcji 86 mld dolarów, a wolne przepływy pieniężne wyniosły rekordowe 136 mld dolarów. Analityk Tom Forte z Maxim Group ostrzega, że wojna handlowa mogłaby zagrozić około 15 procentom sprzedaży firmy.",
+          "sources": [
+            {
+              "name": "Benzinga",
+              "url": "https://www.benzinga.com/markets/tech/26/12/64455573/whats-going-on-with-apple-stock-monday-3"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "lead": true,
+          "title": "Chiński projekt ustawy o AI po pierwszym czytaniu",
+          "summary": "Projekt chińskiej ustawy o sztucznej inteligencji przeszedł 28 grudnia pierwsze czytanie na 26. posiedzeniu Stałego Komitetu Ogólnochińskiego Zgromadzenia Przedstawicieli Ludowych, które potrwa do 31 grudnia. Dokument przygotowany przez Radę Państwa ma sześć rozdziałów i 81 artykułów, podała agencja Xinhua. Przewiduje stopniowany, zależny od kategorii nadzór nad AI, osobne przepisy dla „kluczowej AI” i odpowiedzialność prawną za niedopełnienie obowiązków bezpieczeństwa. Projekt zakłada też krajowy mechanizm koordynacji i ocenę społecznych skutków AI. Pełny tekst nie został opublikowany, a ustawy w Chinach przechodzą zwykle trzy czytania przed głosowaniem.",
+          "sources": [
+            {
+              "name": "N Globe",
+              "url": "https://nglobenews.com/en/article/china-draft-ai-law-first-reading-npc-81-articles-2026-12-28"
+            },
+            {
+              "name": "Resultsense",
+              "url": "https://www.resultsense.com/news/2026-12-28-china-draft-ai-law-first-reading/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gry-wideo",
+      "name": "Gry wideo",
+      "items": [
+        {
+          "title": "Sześć nowych gier na Xboksie na koniec roku",
+          "summary": "Na Xbox Series X|S w dniach 28–31 grudnia trafia sześć nowych gier, podały Pure Xbox i GameGPU. 28 grudnia zadebiutowały Captain Nemo: Hidden Objects i horror wędkarski Mourning Tide, 29 grudnia Before You Melt i Ghost Keeper, a 31 grudnia Flavouride i Trouble Thief. Żadna z nich nie trafia do Game Pass, więc wszystkie trzeba kupić w Microsoft Store. Według GameGPU łącznie oferują 7000 punktów Gamerscore. Pierwsze nowości w Game Pass zapowiedziano na styczeń 2027.",
+          "sources": [
+            {
+              "name": "Pure Xbox",
+              "url": "https://www.purexbox.com/news/2026/12/these-six-games-are-coming-to-xbox-next-week-december-28-31"
+            },
+            {
+              "name": "GameGPU",
+              "url": "https://en.gamegpu.com/news/igry/xbox-poluchit-shest-novykh-igr-v-poslednyuyu-nedelyu-dekabrya-2026-goda"
+            }
+          ]
+        },
+        {
+          "title": "Sześć nowych darmowych gier na Steamie",
+          "summary": "ScreenRant zebrał 28 grudnia sześć nowych darmowych gier na Steamie. Są wśród nich city builder The Lords Next Door, społecznościowa gra VR Drop In z mini-grami i zombie oraz kooperacyjny dungeon crawler Ascenfell dla 1–3 graczy. Listę uzupełniają gra kulinarna OneShot: The Pancake Episode, kooperacyjna zagadka detektywistyczna Whispers from Below i kosmiczne MMORPG Warpscape. Drop In ma na Steamie ocenę „Bardzo pozytywne”.",
+          "sources": [
+            {
+              "name": "ScreenRant",
+              "url": "https://screenrant.com/steam-6-free-games-december-28-2026"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja",
+      "items": [
+        {
+          "title": "Ceny paliw: we wtorek decyzja o przyszłości programu CPN",
+          "summary": "Od 28 grudnia maksymalne ceny paliw w Polsce wynoszą 5,93 zł za litr benzyny 95, 6,57 zł za benzynę 98 i 6,97 zł za olej napędowy, podały Interia i MotoGuru. Ceny ustalił minister energii w obwieszczeniu z 23 grudnia. Rządowy program „Ceny Paliwa Niżej” z obniżonym VAT i akcyzą działa do 31 grudnia 2026 roku. Minister energii Miłosz Motyka zapowiedział decyzję w sprawie jego przedłużenia na 29 grudnia. Według Interii bez programu ceny na stacjach mogłyby wzrosnąć o 1,20–1,30 zł na litrze.",
+          "sources": [
+            {
+              "name": "Interia Motoryzacja",
+              "url": "https://motoryzacja.interia.pl/wiadomosci/news-ceny-paliw-od-28-grudnia-kto-ma-diesla-ten-zaluje,nId,23593238"
+            },
+            {
+              "name": "MotoGuru",
+              "url": "https://motoguru.pl/na-czasie/ceny-paliw-28-grudnia-2026-co-dalej-z-programem-cpn/"
+            }
+          ]
+        },
+        {
+          "title": "Tanie elektryki w USA drożeją, Ford stawia na pickupa Fathom",
+          "summary": "Rynek tanich samochodów elektrycznych w USA się kurczy, co może pomóc Fordowi, ocenia w analizie z 28 grudnia Motley Fool. Nissan podniósł w zeszłym tygodniu cenę bazowej wersji Leafa 2027 o 5200 dolarów, do 35 190 dolarów, rezygnując z najtańszej wersji. GM według doniesień może zakończyć produkcję Chevroleta Bolt już w styczniu. Ford planuje pod koniec 2027 roku wprowadzić elektrycznego pickupa Fathom z ceną od 28 350 dolarów. Firma inwestuje 2 mld dolarów w przebudowę fabryki w Louisville pod nową platformę.",
+          "sources": [
+            {
+              "name": "Motley Fool",
+              "url": "https://www.fool.com/investing/2026/12/28/ford-s-big-electric-vehicle-gamble-just-got-a-little-more-interesting/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauka",
+      "name": "Nauka",
+      "items": [
+        {
+          "title": "Pierwsza znana kość przedramienia denisowianina",
+          "summary": "Chińscy naukowcy zidentyfikowali pięć skamieniałości denisowian z jaskini Bianfu w prowincji Junnan, w tym pierwszą potwierdzoną kość promieniową tego gatunku, podał 28 grudnia ScienceDaily. Badania pod kierunkiem prof. Qiaomei Fu z Instytutu Paleontologii Kręgowców i Paleoantropologii Chińskiej Akademii Nauk opublikowano w „Nature”. Zespół przebadał ponad 60 tys. fragmentów kości i rozpoznał szczątki dzięki analizie starożytnych białek. Wszystkie pięć okazów ma wariant białka COL1A2 typowy dla denisowian. Warstwy z jaskini datowano na około 134–167 tys. lat.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261220235624.htm"
+            }
+          ]
+        },
+        {
+          "title": "Symulacje fal ciemnej materii lepiej wyjaśniają obraz kwazara",
+          "summary": "Naukowcy z Uniwersytetu Hongkońskiego i Pekińskiego Uniwersytetu Normalnego po raz pierwszy przewidzieli soczewkowanie grawitacyjne na podstawie trójwymiarowych symulacji fal tzw. rozmytej ciemnej materii, podał 28 grudnia ScienceDaily. Wyniki opublikowano w „The Astrophysical Journal Letters”. Symulowane położenia wielokrotnych obrazów dobrze zbadanego kwazara lepiej zgadzały się z obserwacjami niż badane modele alternatywne. Autorzy podkreślają, że nie dowodzi to jeszcze, że ciemna materia jest ultralekka. Ciemna materia stanowi około 85 procent materii we Wszechświecie.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261222065127.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inne",
+      "name": "Inne, dobre wieści",
+      "items": [
+        {
+          "title": "Muzeum Akropolu pokazuje starożytną Armenię",
+          "summary": "Muzeum Akropolu w Atenach prezentuje wystawę „Ancient Armenia”, poinformował 28 grudnia Euronews. Około 200 zabytków przedstawia kulturę Armenii od paleolitu do IV wieku naszej ery. Wystawa pokazuje też związki przedchrześcijańskiej Armenii ze starożytną Grecją.",
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/28/acropolis-museum-spotlights-pre-christian-armenia-and-its-links-with-ancient-greece"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/28"
+            }
+          ]
+        },
+        {
+          "title": "Marcepanowe świnki na szczęście z Lubeki",
+          "summary": "Cukiernicy z niemieckiej Lubeki przygotowują marcepanowe świnki, tradycyjny symbol szczęścia na Nowy Rok, pokazał 28 grudnia Euronews.",
+          "sources": [
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/28/germanys-confectioners-prepare-lucky-marzipan-pigs-for-new-year"
+            },
+            {
+              "name": "Euronews",
+              "url": "https://www.euronews.com/2026/12/28"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
