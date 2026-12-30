@@ -1,0 +1,206 @@
+{
+  "date": "2026-12-30",
+  "title": "Codziennik AI",
+  "readingMinutes": 5,
+  "sections": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "items": [
+        {
+          "title": "Apple musi do środy przekazać sądowi 50 dokumentów w sporze z Epic",
+          "summary": "Apple ma czas do środy, 30 grudnia, na przekazanie federalnemu sądowi 50 wewnętrznych dokumentów wskazanych przez Epic Games w sporze o App Store. To efekt postanowienia z 23 grudnia, zgodnie z którym sędzia pomocniczy obejrzy je bez udziału stron. Epic twierdzi, że co najmniej 390 z 3808 przejrzanych dokumentów, czyli nieco ponad 10 proc., powinno było trafić do akt, w tym rachunki zysków i strat App Store oraz projekty opłat. Apple w piśmie z 22 grudnia wyliczył ten odsetek na 2,74 proc. i przekonuje, że żaden z 390 dokumentów nie spełnia kryteriów. Sąd nie rozstrzygnął jeszcze, czy firma zatajała dowody. Proponowana przez Apple opłata to 15 proc. od zakupów w sieci przez linki z aplikacji i 5 proc. w programie dla małych firm.",
+          "sources": [
+            {
+              "name": "Benzinga",
+              "url": "https://www.benzinga.com/trading-ideas/movers/26/12/64490181/whats-going-on-with-apple-stock"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nowe-technologie",
+      "name": "Nowe technologie",
+      "items": [
+        {
+          "title": "Ustawa o kontroli eksportu chipów AI wejdzie w życie bez podpisu Trumpa",
+          "summary": "Donald Trump zapowiedział, że nie podpisze ustawy Export Controls Modernization Act, ale pozwoli jej wejść w życie. Informację podał serwis The Verge 29 grudnia. Ustawa dotyczy kontroli eksportu chipów do sztucznej inteligencji. Według objaśnienia serwisu AI eNews przepisy przewidują publiczną listę chińskich firm, które kopiowały amerykańskie modele AI. To może uderzyć także w chińskie modele z otwartymi wagami, dostępne do pobrania.",
+          "sources": [
+            {
+              "name": "The Verge",
+              "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act"
+            },
+            {
+              "name": "AI eNews",
+              "url": "https://aienews.org/articles/trump-wont-sign-ai-chip-bill-what-the-new-law-would-do/"
+            },
+            {
+              "name": "AI eNews",
+              "url": "https://aienews.org/digest/2026-12-29/"
+            }
+          ]
+        },
+        {
+          "title": "Robbyant, firma od robotów humanoidalnych z grupy Ant, zebrała około 840 mln dolarów",
+          "summary": "Robbyant, firma robotyczna założona przez chińską grupę Ant, zamknęła rundę finansowania serii A. Według Reutersa zebrała 6 mld juanów, czyli około 840 mln dolarów. Wycena spółki wynosi około 3 mld dolarów. Robbyant zajmuje się robotami humanoidalnymi.",
+          "sources": [
+            {
+              "name": "Reuters",
+              "url": "https://www.reuters.com/world/asia-pacific/ant-group-founded-ai-firm-robbyant-raises-840-million-funding-round-2026-12-29/"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/river"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "lead": true,
+          "title": "Google: włamywacz ukradł kod dwóch modeli Gemini",
+          "summary": "Google ujawnił we wtorek, 29 grudnia, że napastnik użył danych logowania pracownika, by w dniach 24–25 grudnia włamać się do wydzielonego środowiska testowego w chmurze. Skopiował kod dwóch modeli: Gemini 4 Hydrogen i Gemini 4 Carbon. Firma zapewnia, że nie znalazła śladów dostępu do danych użytkowników. Według The Information to pierwszy przypadek, gdy twórca AI przyznał, że skradziono mu kod własnych modeli. O sprawie piszą m.in. Bloomberg, Engadget i The New York Times.",
+          "sources": [
+            {
+              "name": "AI eNews",
+              "url": "https://aienews.org/digest/2026-12-29/"
+            },
+            {
+              "name": "Engadget",
+              "url": "https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/"
+            },
+            {
+              "name": "Bloomberg",
+              "url": "https://www.bloomberg.com/news/articles/2026-12-29/google-system-breached-by-hacker-who-stole-gemini-ai-model-code"
+            }
+          ]
+        },
+        {
+          "title": "Anthropic usuwa ukryty moduł profilowania urządzeń z Claude Desktop",
+          "summary": "Anthropic wycofuje z aplikacji Claude Desktop moduł o nazwie „Umber Finch”, który zbierał informacje o urządzeniach w ramach testu zapobiegania nadużyciom. Według firmy test objął mniej niż 10 proc. użytkowników planów osobistych. Anthropic zapowiada usunięcie zebranych danych. Według The Hacker News podobny kod zniknie też z aplikacji na Androida i iOS. Sprawa była opisywana 28 i 29 grudnia.",
+          "sources": [
+            {
+              "name": "AI eNews",
+              "url": "https://aienews.org/digest/2026-12-29/"
+            },
+            {
+              "name": "Claude Help Center",
+              "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+            },
+            {
+              "name": "Techmeme",
+              "url": "https://www.techmeme.com/river"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gry-wideo",
+      "name": "Gry wideo",
+      "items": [
+        {
+          "title": "Paradox ma wymagać od zespołów korzystania z generatywnej AI",
+          "summary": "Paradox Interactive, twórca Crusader Kings, miał podczas wewnętrznego spotkania ogłosić, że używanie generatywnej AI w pracy nad grami jest obowiązkowe. Doniesienia pochodzą z niezależnego serwisu Vertical Slice, a opisał je Game Developer 29 grudnia. Prezentacja miała nazywać AI „kierunkiem firmy” i wykluczać wycofanie się albo przeczekanie zmian. Pracownicy obawiają się, że korzystanie z AI wpłynie na oceny, awanse i podwyżki. Rzecznik Paradoxu przyznał, że część sformułowań była „niepotrzebnie agresywna”, ale firma chce, by zespoły używały AI. W styczniu 2027 r. odchodzi na emeryturę prezes Fredrik Wester.",
+          "sources": [
+            {
+              "name": "Game Developer",
+              "url": "https://www.gamedeveloper.com/business/paradox-interactive-reportedly-mandates-generative-ai-usage-in-game-development"
+            }
+          ]
+        },
+        {
+          "title": "The Survivalists za darmo w Epic Games Store do środy",
+          "summary": "Darmową grą dnia w Epic Games Store jest The Survivalists studia Team17 z 2020 roku. To survival z widokiem z góry i trybem kooperacji, spin-off serii The Escapists. Gra jest dostępna bez opłat do środy, 30 grudnia, do godz. 11 czasu wschodnioamerykańskiego (17 w Polsce). Epic rozdaje codziennie jedną grę do 31 grudnia, a ostatni tytuł zostanie darmowy do 7 stycznia.",
+          "sources": [
+            {
+              "name": "ComicBook.com",
+              "url": "https://comicbook.com/gaming/news/epic-games-store-launcher-pc-game-free-december-29-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja",
+      "items": [
+        {
+          "title": "Hyundai Motor Group z 18 nagrodami bezpieczeństwa IIHS za 2026 rok",
+          "summary": "Hyundai Motor Group zdobył 18 nagród bezpieczeństwa amerykańskiego Instytutu Ubezpieczeniowego Bezpieczeństwa Drogowego (IIHS) za 2026 rok. Informację podał 29 grudnia branżowy serwis CBT News w porannym serwisie. Szczegółowa lista modeli nie znalazła się w materiale, do którego dotarliśmy.",
+          "sources": [
+            {
+              "name": "CBT News",
+              "url": "https://www.cbtnews.com/cbt-automotive-newscast-december-29-2026/"
+            }
+          ]
+        },
+        {
+          "title": "Sąd zamknął fundusz 40 mln dolarów dla inwestorów Tesli",
+          "summary": "Sędzia zamknął fundusz o wartości 40 mln dolarów utworzony dla inwestorów Tesli. Fundusz powstał w związku z ugodą Elona Muska z amerykańską Komisją Papierów Wartościowych i Giełd (SEC) z 2018 roku. Informację podał 29 grudnia serwis CBT News.",
+          "sources": [
+            {
+              "name": "CBT News",
+              "url": "https://www.cbtnews.com/cbt-automotive-newscast-december-29-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauka",
+      "name": "Nauka",
+      "items": [
+        {
+          "title": "Lek przeciwnowotworowy ogranicza krwawienia w dziedzicznej chorobie naczyń",
+          "summary": "Bewacyzumab, lek stosowany w onkologii, w badaniu II fazy zmniejszył krwawienia i niedokrwistość u chorych na dziedziczną naczyniakowatość krwotoczną (HHT). Badanie z udziałem 33 dorosłych prowadzili m.in. naukowcy z Houston Methodist i Mass General Hospital, a wyniki opublikowało The Lancet Haematology. Średni poziom hemoglobiny wzrósł o 3,1 g/dl, a zapotrzebowanie na dożylne żelazo spadło o około 69 proc. U 58 proc. pacjentów pojawiło się lub nasiliło nadciśnienie. Na HHT choruje według szacunków 1,6 mln ludzi na świecie i nie ma dla niej zatwierdzonego leku.",
+          "sources": [
+            {
+              "name": "BrightSurf (Houston Methodist)",
+              "url": "https://www.brightsurf.com/news/1WRD0WML/repurposed-cancer-drug-reduces-bleeding-and-anemia-in-patients-with-inherited-blood-vessel-disorder.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pilka-nozna",
+      "name": "Piłka nożna",
+      "items": [
+        {
+          "title": "Leeds rozbiło Hull 5:0 i awansowało na czwarte miejsce",
+          "summary": "Leeds United wygrało we wtorek w Hull 5:0 i przesunęło się na czwarte miejsce w Premier League. Gole strzelili Dominic Calvert-Lewin z karnego w 5. minucie, James Justin w 37., Nico Elvedi w 40. i dwukrotnie rezerwowy Anton Stach w końcówce. Hull, osłabione brakiem wielu zawodników, straciło serię dziewięciu ligowych meczów u siebie bez porażki. Leeds odpowiedziało w ten sposób na porażkę z Aston Villą w drugi dzień świąt. Drużyna Daniela Farkego może jednak spaść z czwórki, bo Liverpool i Aston Villa mają jeszcze mecze do rozegrania.",
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/football/hull-city-vs-leeds-united/report/559619"
+            },
+            {
+              "name": "beIN Sports",
+              "url": "https://www.beinsports.com/en-us/soccer/premier-league/articles/hull-city-0-5-leeds-united-farkes-men-surge-into-top-four-2026-12-29"
+            }
+          ]
+        },
+        {
+          "title": "Everton zatrzymał Manchester City, bezbramkowy remis",
+          "summary": "Everton zremisował we wtorek z Manchesterem City 0:0 na Hill Dickinson Stadium. W bramce City zadebiutował w Premier League Gerónimo Rulli, który zastąpił Gianluigiego Donnarummę i zachował czyste konto po podwójnej interwencji. Tuż po przerwie James Tarkowski wybił głową z linii strzał Erlinga Haalanda. City pozostaje na drugim miejscu, trzy punkty za Arsenalem, który ma rozegrany mecz mniej. Everton przerwał serię trzech porażek z rzędu i awansował na 13. miejsce.",
+          "sources": [
+            {
+              "name": "Manchester City",
+              "url": "https://www.mancity.com/news/mens/everton-v-city-29-december-2026-63934169"
+            },
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/football/everton-vs-manchester-city/report/559617"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
