@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-31",
+  "title": "Codziennik AI",
+  "readingMinutes": 5,
+  "sections": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "items": [
+        {
+          "title": "Pierwsze świąteczne wyniki Apple pod wodzą Ternusa w cieniu drożejącej pamięci",
+          "summary": "Serwis MacDailyNews opisał, czego Wall Street będzie szukać w pierwszym świątecznym raporcie kwartalnym Apple pod kierownictwem prezesa Johna Ternusa, spodziewanym pod koniec stycznia. Apple prognozuje w pierwszym kwartale roku obrotowego 2027 marżę brutto na poziomie 45–46 proc., a na marże naciskają droższa pamięć i koszty chmury dla Siri z AI. Według serwisu firma łagodziła te koszty wcześniej kupionymi zapasami podzespołów, podwyżkami cen Maców, iPadów i iPhone'ów oraz tańszymi częściami innymi niż pamięć, ale te bufory się kurczą. Umowa z Micronem na pamięć produkowaną w USA, warta 8,5 mld dolarów, zacznie działać dopiero w 2028 roku. Wyniki pokażą też popyt na iPhone'a Duo, pierwszy składany telefon Apple, który zadebiutował we wrześniu. To analiza serwisu, a nie dane firmy.",
+          "sources": [
+            {
+              "name": "MacDailyNews",
+              "url": "https://macdailynews.com/2026/12/30/apple-ceo-john-ternus-first-holiday-earnings-test-hardware-vision-meets-wall-streets-memory-cost-squeeze/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "lead": true,
+          "title": "Oracle pożyczy do 16 mld dolarów na chipy Jalapeño dla OpenAI",
+          "summary": "Oracle pożycza do 16 mld dolarów na zakup chipów Jalapeño do centrów danych, opracowanych przez OpenAI i Broadcom, podał 30 grudnia The Information. Broadcom miał zgodzić się wesprzeć większą część finansowania wdrożenia tych układów. Analitycy Morgan Stanley ocenili, że opisane przez Oracle finansowanie od dostawcy to „prawie na pewno” Jalapeño, a produkcja może wzrosnąć w 2028 roku. Według Financial Times kredytodawcy chcą krótszych, nawet trzyletnich pożyczek na sprzęt dla OpenAI zamiast pięcioletnich. OpenAI planuje wydać do 2030 roku 600 mld dolarów na chipy, moc obliczeniową i infrastrukturę.",
+          "sources": [
+            {
+              "name": "AI Affairs",
+              "url": "https://www.aiaffairs.com/markets/oracle-openai-jalapeno-chips-16-billion-loan/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gry-wideo",
+      "name": "Gry wideo",
+      "items": [
+        {
+          "title": "Epic Games Store kończy świąteczne rozdawnictwo grą Another Crab's Treasure",
+          "summary": "Ostatnią codzienną darmową grą świątecznej akcji Epic Games Store jest Another Crab's Treasure studia Aggro Crab, podał 30 grudnia ComicBook.com. To wydany w 2024 roku soulslike, w którym gracz kieruje pustelnikiem. Grę można odebrać na stałe do 31 grudnia do godziny 11:00 czasu wschodnioamerykańskiego, czyli do 17:00 w Polsce. Ostatnia niespodzianka akcji będzie według serwisu darmowa przez tydzień, do 7 stycznia 2027 roku. Potem sklep wraca do cotygodniowych rozdawnictw.",
+          "sources": [
+            {
+              "name": "ComicBook.com",
+              "url": "https://comicbook.com/gaming/news/epic-games-store-launcher-egs-free-game-december-30-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja",
+      "items": [
+        {
+          "title": "Kongres USA przyjął zakaz chińskich samochodów na 15 lat",
+          "summary": "Kongres USA przyjął w grudniu ustawę Connected Vehicle Security Act of 2026, która zakazuje importu, produkcji i sprzedaży samochodów oraz powiązanego oprogramowania i sprzętu z Chin i innych wskazanych państw uznanych za wrogie, opisał 30 grudnia Fortune. W Izbie Reprezentantów za ustawą głosowało 405 posłów, a 7 było przeciw; teraz czeka ona na podpis Donalda Trumpa. Ograniczenia mają obowiązywać 15 lat, więc chińskie auta nie trafią do USA co najmniej do 2042 roku. Senatorka Elissa Slotkin nazwała dotowane chińskie samochody „koniem trojańskim”, a ich wejście na rynek wydarzeniem na skalę wymierania dla Detroit. Ekspert z Tufts ostrzega, że izolacja na dłuższą metę zrobi z USA rynek drogich aut.",
+          "sources": [
+            {
+              "name": "Fortune",
+              "url": "https://fortune.com/2026/12/30/chinese-ev-ban-congress-detroit-automakers-byd"
+            }
+          ]
+        },
+        {
+          "title": "W Indiach co dziesiąty rejestrowany pojazd w 2026 roku był elektryczny",
+          "summary": "Sprzedaż detaliczna pojazdów w Indiach przekroczyła w 2026 roku 33,5 mln sztuk według rządowego systemu Vahan, około 15 proc. więcej niż 29,2 mln w 2025 roku, podał 30 grudnia Business Standard. Rok może zamknąć się wynikiem bliskim 33,7 mln. Według analizy EnviroCatalysts pojazdy elektryczne stanowiły 10,4 proc. rejestracji wobec 7,9 proc. rok wcześniej, a ich liczba wzrosła o 51,4 proc., do 3,25 mln. Wśród nowych samochodów osobowych udział elektryków wzrósł z 4,4 do 6,9 proc. Rejestracje aut benzynowych wzrosły o 10,8 proc., a z silnikiem Diesla o 14,1 proc.",
+          "sources": [
+            {
+              "name": "Business Standard",
+              "url": "https://business-standard.com/industry/news/auto-sales-take-the-fast-lane-past-30-mn-one-in-10-vehicles-electric-126123000815_1.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauka",
+      "name": "Nauka",
+      "items": [
+        {
+          "title": "Życie na Marsie mogłoby przetrwać milimetry pod solną skorupą",
+          "summary": "Dirk Schulze-Makuch i Kai Waldemar Finster opisali w czasopiśmie PNAS Nexus, jakie organizmy mogłyby dziś żyć tuż pod powierzchnią Marsa. Ich hipotetyczny mikroorganizm żyłby 1–2 milimetry pod solną skorupą i byłby aktywny krócej niż 100 godzin w marsjańskim roku, pobierając wodę z powietrza. Szacunek oparto na dostępności wody w miejscu lądowania sondy Phoenix, gdzie temperatura waha się od −150 do +25 °C. Żaden znany mikroorganizm z Ziemi nie ma wszystkich potrzebnych cech naraz. Jako najlepsze miejsca poszukiwań autorzy wskazują złoża soli chłonące wilgoć, tunele lawowe i głębokie warstwy pod powierzchnią.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261230080907.htm"
+            }
+          ]
+        },
+        {
+          "title": "Test krwi wychwytuje trzy na cztery błędne diagnozy choroby Alzheimera",
+          "summary": "Badanie zespołu WashU Medicine z udziałem ponad 3300 osób, opublikowane 28 grudnia w JAMA Neurology, pokazało, że test krwi PrecivityAD2 pomaga poprawić diagnozę choroby Alzheimera. W grupie 1194 pacjentów ze Szwecji lekarze opierający się tylko na badaniu klinicznym mylili się w około 26 proc. przypadków, a test wskazywał właściwą diagnozę w około 75 proc. z nich. Gdy lekarze podejrzewali alzheimera, mieli rację w 65 proc. przypadków, a przy pozytywnym wyniku testu – w 93 proc. Test firmy C2N Diagnostics otrzymał w sierpniu dopuszczenie FDA. Jest przeznaczony dla osób, które już zgłaszają problemy z pamięcią, a nie do badań przesiewowych.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261229020635.htm"
+            }
+          ]
+        },
+        {
+          "title": "Postanowienia noworoczne działają lepiej, niż się wydaje",
+          "summary": "Szwedzcy badacze ze Stockholm University śledzili przez rok, jak 453 osoby realizują swoje postanowienia noworoczne, a wyniki opublikowali w PLOS One. Pod koniec stycznia postanowień w całości lub części trzymało się 81 proc. badanych, w kwietniu 67 proc., a w grudniu 59,4 proc. Popularne rady, jak wsparcie znajomego czy cele pośrednie, nie dawały lepszych wyników niż brak rad, choć cele typu SMART osiągnęły około 70 proc. wobec 57,8 proc. bez porad. Najczęstsze postanowienia dotyczyły ćwiczeń, utraty wagi i zdrowszego jedzenia. Rozpoczęcie nowego nawyku udawało się częściej niż porzucenie starego.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261230080910.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pilka-nozna",
+      "name": "Piłka nożna",
+      "items": [
+        {
+          "title": "Liverpool odrobił dwa gole i rozbił Aston Villę 5:2",
+          "summary": "Liverpool wygrał 30 grudnia na Villa Park z Aston Villą 5:2, choć przegrywał 0:2 po golach Pau Torresa (21. minuta) i Johna McGinna z rzutu karnego (26.). W 40. minucie czerwoną kartkę po analizie VAR dostał Tyrone Mings za faul na Alexisie Mac Allisterze. Dla gości trafili Trey Nyoni (45.+8), Mac Allister (62.), Federico Chiesa (71.), Lewis Koumas (87.) i Florian Wirtz (89.). Liverpool awansował na czwarte miejsce, a Villa spadła na ósme i przegrała pierwszy raz od 14 meczów ligowych. Według ESPN Liverpool jako pierwszy w historii Premier League wygrał na wyjeździe co najmniej trzema golami po stracie dwóch bramek.",
+          "sources": [
+            {
+              "name": "ESPN",
+              "url": "https://www.espn.com/soccer/report/_/gameId/401879194"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller"
+            }
+          ]
+        },
+        {
+          "title": "Arsenal wygrał z Fulham i ma sześć punktów przewagi",
+          "summary": "Arsenal pokonał 30 grudnia na Craven Cottage Fulham 2:1, choć przegrywał po golu Calvina Basseya w 12. minucie. Wyrównał Piero Hincapié (20.), a zwycięską bramkę zdobył Christos Tzolis (41.). Lider Premier League ma 41 punktów, sześć więcej niż Manchester City. Fulham nie wygrał w lidze od 10 meczów i jest na 18. miejscu z 13 punktami, trzy za strefą bezpieczną. Tego samego dnia Chelsea wygrała z Ipswich 4:0, Manchester United pokonał Sunderland 2:0, a Newcastle zremisował z Nottingham Forest 2:2.",
+          "sources": [
+            {
+              "name": "Sky Sports",
+              "url": "https://www.skysports.com/football/fulham-vs-arsenal/report/559618"
+            },
+            {
+              "name": "ESPN",
+              "url": "https://www.espn.com/soccer/report/_/gameId/401879194"
+            },
+            {
+              "name": "Al Jazeera",
+              "url": "https://www.aljazeera.com/sports/2026/12/30/liverpool-come-back-to-rout-10-man-aston-villa-5-2-in-thriller"
+            },
+            {
+              "name": "Bleacher Report",
+              "url": "https://bleacherreport.com/liveblogs/25550396-live-updates-scores-highlights-and-standings-premier-league-1230"
+            },
+            {
+              "name": "ESPN",
+              "url": "https://www.espn.co.uk/football/scoreboard/_/league/eng.1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
