@@ -1,0 +1,482 @@
+{
+  "date": "2027-01-01",
+  "validUntil": "2027-01-03",
+  "items": [
+    {
+      "pick": true,
+      "title": "Spider-Man: Całkiem nowy dzień",
+      "kind": "Film",
+      "where": "Netflix",
+      "genre": "akcja, sci-fi",
+      "why": "Od dziś. Czwarty solowy Spider-Man z Tomem Hollandem, jeden z największych kinowych hitów 2026 roku, trafia na Netflix.",
+      "url": "https://naekranie.pl/aktualnosci/netflix-styczen-2027-filmy-i-seriale-1797514732",
+      "description": "Peter Parker jest już dorosły, mieszka sam i próbuje skupić się na studiach, odsuwając na bok rolę Spider-Mana. Kiedy jego bliscy znajdują się w niebezpieczeństwie, wbrew własnemu postanowieniu znów zakłada kostium. Tym razem łączy siły z sojusznikiem, którego się nie spodziewał.",
+      "filmweb": {
+        "rating": 7.6,
+        "votes": 53000,
+        "url": "https://www.filmweb.pl/film/Spider+Man%3A+Ca%C5%82kiem+nowy+dzie%C5%84-2026-10068064"
+      },
+      "image": "https://fwcdn.pl/fpo/80/64/10068064/8251872.3.jpg",
+      "trailer": {
+        "youtubeId": "YOFkDFGFF0g"
+      }
+    },
+    {
+      "title": "Władca Pierścieni (trylogia)",
+      "kind": "Film",
+      "where": "Netflix",
+      "genre": "fantasy, przygodowy",
+      "why": "Od dziś. Komplet trzech filmów Petera Jacksona według Tolkiena, od „Drużyny Pierścienia” po „Powrót króla”.",
+      "url": "https://naekranie.pl/aktualnosci/netflix-styczen-2027-filmy-i-seriale-1797514732",
+      "description": "Hobbit Frodo dostaje w spadku pierścień, który okazuje się Jedynym Pierścieniem, przedmiotem o ogromnej, niszczycielskiej mocy. Razem z drużyną złożoną z przedstawicieli różnych ras Śródziemia wyrusza w daleką wyprawę, żeby go zniszczyć. W tle narasta wojna, a śladem pierścienia podąża Gollum.",
+      "image": "https://fwcdn.pl/fpo/10/65/1065/7912491_1.3.jpg"
+    },
+    {
+      "title": "Dalsze perypetie Cliffa Bootha",
+      "kind": "Film",
+      "where": "Netflix",
+      "genre": "dramat, komedia kryminalna",
+      "why": "Od 23.12. Brad Pitt wraca jako kaskader z „Pewnego razu... w Hollywood” w filmie Davida Finchera według scenariusza Quentina Tarantino.",
+      "url": "https://www.gry-online.pl/newsroom/dzis-najwazniejsza-premiera-netflixa-w-tym-tygodniu-polecany-prze-1/z5327f3",
+      "description": "Jest rok 1977, osiem lat po wydarzeniach z „Pewnego razu... w Hollywood”. Były kaskader Cliff Booth pracuje jako człowiek od zadań specjalnych, który po cichu rozwiązuje kłopoty hollywoodzkich gwiazd. Zlecenie od agentki Karen Crosby prowadzi go na trop, który kończy się u braci gangsterów.",
+      "filmweb": {
+        "rating": 7,
+        "votes": 1900,
+        "url": "https://www.filmweb.pl/film/The+Adventures+of+Cliff+Booth-2026-10081911"
+      },
+      "image": "https://fwcdn.pl/fpo/19/11/10081911/8289688.3.jpg"
+    },
+    {
+      "title": "Zemsta",
+      "kind": "Film",
+      "where": "Netflix",
+      "genre": "komedia kryminalna",
+      "why": "Od 23.12. Polska komedia, w której zdradzone żona i kochanka (Izabela Kuna i Vanessa Aleksander) łączą siły przeciwko temu samemu mężczyźnie.",
+      "url": "https://www.eska.pl/rozrywka/gwiazdy/kuna-i-aleksander-w-nowej-komedii-zemsta-zdradzone-kobiety-lacza-sily-aa-HnVe-Mqs6-AgAP.html",
+      "description": "Agata, dwudziestoośmiolatka z warszawskiej Pragi, jednego dnia traci pracę i partnera, Jerzego. Jego żona Helena proponuje jej nieoczekiwany sojusz: chcą, żeby poczuł się równie zdradzony i upokorzony jak one. Plan szybko wymyka się spod kontroli, a między kobietami rodzi się przyjaźń.",
+      "filmweb": {
+        "rating": 4.6,
+        "votes": 1200,
+        "url": "https://www.filmweb.pl/film/Zemsta-2026-10113280"
+      },
+      "image": "https://fwcdn.pl/fpo/32/80/10113280/8285730_1.3.jpg",
+      "trailer": {
+        "youtubeId": "YE2uj75-3bs"
+      }
+    },
+    {
+      "title": "Karate Kid: Legendy",
+      "kind": "Film",
+      "where": "Netflix",
+      "genre": "familijny, sztuki walki",
+      "why": "Od 02.01. Nowa odsłona serii, w której spotykają się Jackie Chan i Ralph Macchio, a głównego bohatera gra Ben Wang.",
+      "url": "https://www.serialowa.pl/662552/netflix-premiery-styczen-2027/",
+      "description": "Nastoletni Li Fong, żeby pomóc nowej znajomej, zgłasza się do turnieju karate. Jego dotychczasowe umiejętności nie wystarczają, więc jego nauczyciel, pan Han, prosi o wsparcie Daniela LaRusso. Chłopak trenuje pod okiem obu mistrzów, łącząc dwa różne style walki.",
+      "filmweb": {
+        "rating": 6,
+        "votes": 5300,
+        "url": "https://www.filmweb.pl/film/Karate+Kid:+Legendy-2025-595471"
+      },
+      "image": "https://fwcdn.pl/fpo/54/71/595471/8176601.3.jpg",
+      "trailer": {
+        "youtubeId": "ziQW5SNUPI4"
+      }
+    },
+    {
+      "title": "Samotnik",
+      "kind": "Film",
+      "where": "Prime Video",
+      "genre": "thriller, akcja",
+      "why": "Od dziś. Jason Statham jako były agent sił specjalnych w thrillerze Rica Romana Waugha, niecały rok po premierze kinowej.",
+      "url": "https://www.gry-online.pl/newsroom/rok-po-kasowym-niepowodzeniu-jeden-z-najlepszych-filmow-akcji-ost/z932839",
+      "description": "Były agent sił specjalnych żyje w odosobnieniu na szkockiej wyspie, z dala od dawnego życia. Gdy podczas sztormu ratuje tonącą dziewczynkę, zwraca na siebie uwagę dawnych wrogów i oboje stają się celem zabójców. Żeby ją ochronić, musi wrócić do świata, od którego uciekł.",
+      "filmweb": {
+        "rating": 6,
+        "votes": 8349,
+        "url": "https://www.filmweb.pl/film/Samotnik-2026-10098733"
+      },
+      "image": "https://fwcdn.pl/fpo/87/33/10098733/8217402.3.jpg",
+      "trailer": {
+        "youtubeId": "6K-84JqucHs"
+      }
+    },
+    {
+      "title": "Prawdziwy ból",
+      "kind": "Film",
+      "where": "Prime Video",
+      "genre": "dramat, komedia",
+      "why": "Od dziś. Nakręcony w Polsce komediodramat Jessego Eisenberga, w którym gra u boku Kierana Culkina.",
+      "url": "https://www.serialowa.pl/664204/prime-video-styczen-2027-premiery-wikingowie/",
+      "description": "Dwaj bardzo różni kuzyni, David i Benji, po śmierci babci jadą do Polski, skąd pochodzi ich rodzina. W trakcie wycieczki odwiedzają miejsca związane z jej historią. Wspólna podróż wyciąga na wierzch dawne napięcia między nimi.",
+      "filmweb": {
+        "rating": 6.5,
+        "votes": 82101,
+        "url": "https://www.filmweb.pl/film/Prawdziwy+b%C3%B3l-2024-10044898"
+      },
+      "image": "https://fwcdn.pl/fpo/48/98/10044898/8148158.3.jpg",
+      "trailer": {
+        "youtubeId": "Vq16pDWPCS8"
+      }
+    },
+    {
+      "title": "Noc truchleje. Zbrodnia połaniecka",
+      "kind": "Film",
+      "where": "HBO Max",
+      "genre": "dokumentalny",
+      "why": "Od dziś. Polski dokument o prawdziwej sprawie z 1976 roku, znanej z serialu „Wśród nocnej ciszy”.",
+      "url": "https://prasa.wbdpoland.pl/post/nowosci-w-serwisie-hbo-max-1-15-stycznia-1",
+      "description": "Dokument wraca do zbrodni z bożonarodzeniowej nocy 1976 roku pod Połańcem, w której zginęli ciężarna kobieta, jej mąż i dwunastoletni brat. Mimo kilkudziesięciu świadków sprawę długo osłaniała zmowa milczenia. Film odtwarza śledztwo na podstawie relacji jego uczestników, archiwaliów i akt sądowych.",
+      "image": "https://fwcdn.pl/fpo/00/94/10140094/8284644.3.jpg",
+      "trailer": {
+        "youtubeId": "N2zf9rYWnbw"
+      }
+    },
+    {
+      "title": "Indiana Jones (cztery filmy)",
+      "kind": "Film",
+      "where": "HBO Max",
+      "why": "Od dziś. Cztery pierwsze części przygodowej serii z Harrisonem Fordem, od „Poszukiwaczy zaginionej Arki” po „Królestwo Kryształowej Czaszki”.",
+      "url": "https://prasa.wbdpoland.pl/post/nowosci-w-serwisie-hbo-max-1-15-stycznia-1",
+      "description": "Cztery pierwsze filmy o archeologu, który między wykładami na uczelni rusza w świat po legendarne artefakty. W kolejnych częściach szuka między innymi Arki Przymierza, Graala i kryształowej czaszki, ścigając się z przeciwnikami, którzy chcą je zdobyć dla własnych celów.",
+      "image": "https://fwcdn.pl/fpo/12/16/1216/7211116_1.3.jpg"
+    },
+    {
+      "title": "Anora",
+      "kind": "Film",
+      "where": "HBO Max",
+      "genre": "dramat, komedia",
+      "why": "Od 25.12. Nagrodzony Złotą Palmą i pięcioma Oscarami film Seana Bakera z Mikey Madison w bibliotece HBO Max.",
+      "url": "https://rozrywka.spidersweb.pl/hbo-max-koniec-grudnia-2026-premiery-nowosci-zapowiedzi-filmy-seriale-harry-potter",
+      "description": "Młoda tancerka z nowojorskiego klubu ze striptizem pod wpływem chwili wychodzi za mąż za syna rosyjskiego oligarchy. Kiedy wiadomość dociera do Rosji, rodzice pana młodego ruszają do Nowego Jorku, żeby unieważnić małżeństwo.",
+      "filmweb": {
+        "rating": 6.8,
+        "votes": 54000,
+        "url": "https://www.filmweb.pl/film/Anora-2024-10051624"
+      },
+      "image": "https://fwcdn.pl/fpo/16/24/10051624/8144038.3.jpg"
+    },
+    {
+      "title": "Harry Potter i Kamień Filozoficzny",
+      "kind": "Serial",
+      "where": "HBO Max",
+      "genre": "fantasy, przygodowy",
+      "why": "Od 25.12. Nowa serialowa adaptacja książek J.K. Rowling: osiem odcinków, po dwóch na start kolejne co tydzień.",
+      "url": "https://www.ppe.pl/news/435186/serial-harry-potter-ze-swiateczna-niespodzianka-od-hbo-max-znamy-szczegolowy-harmonogram-1-sezonu.html",
+      "description": "Pierwszy sezon nowej adaptacji, w której każda książka ma dostać osobny sezon. Jedenastoletni Harry dostaje list z Hogwartu i dowiaduje się, że jest czarodziejem. W szkole zaprzyjaźnia się z Ronem i Hermioną, a rok upływa im pod znakiem zagadki Kamienia Filozoficznego, który ktoś próbuje wykraść.",
+      "filmweb": {
+        "rating": 7.4,
+        "votes": 1445,
+        "url": "https://www.filmweb.pl/serial/Harry+Potter-2026-10033772"
+      },
+      "image": "https://fwcdn.pl/fpo/37/72/10033772/8280333.3.jpg",
+      "trailer": {
+        "youtubeId": "A3GBxeVFvQ8"
+      }
+    },
+    {
+      "title": "Bliźniak męża",
+      "kind": "Serial",
+      "where": "Netflix",
+      "genre": "thriller, kryminał",
+      "why": "Od dziś. Sześcioodcinkowy miniserial z Jamiem Dornanem w podwójnej roli braci bliźniaków i Mackenzie Davis.",
+      "url": "https://www.gry-online.pl/newsroom/ma-6-odcinkow-i-za-10-dni-wjedzie-na-netflix-ten-thriller-to-jedn/zf327b1",
+      "description": "Nicola tkwi w wypalonym małżeństwie z Adamem, gdy po latach wraca Lee, jego brat bliźniak, z którym łączy ją skomplikowana przeszłość. Jedna pochopna decyzja i tragiczny wypadek sprawiają, że musi chronić dzieci. Razem z Lee coraz głębiej wchodzi w sieć tajemnic i kłamstw.",
+      "image": "https://fwcdn.pl/fpo/97/34/10049734/8291845.3.jpg",
+      "trailer": {
+        "youtubeId": "OCdw-QVXUbU"
+      }
+    },
+    {
+      "title": "Zwierz (sezon 2)",
+      "kind": "Serial",
+      "where": "Netflix",
+      "genre": "komedia",
+      "why": "Od dziś. Drugi sezon hiszpańskiej komedii z Luisem Zaherą jako zrzędliwym wiejskim weterynarzem.",
+      "url": "https://www.serialowa.pl/662552/netflix-premiery-styczen-2027/",
+      "description": "Antón, wiejski weterynarz z Galicji, zadomowił się już w klinice dużej sieci, ale teraz musi dzielić gabinet z siostrzenicą Uxíą, świeżo upieczoną etolożką. On szuka przyczyn fizycznych, ona emocjonalnych, więc spierają się o każdą diagnozę. Razem z szefem uruchamiają usługi pogrzebowe dla zwierząt, które ożywiają miasteczko.",
+      "filmweb": {
+        "rating": 6.6,
+        "votes": 2146,
+        "url": "https://www.filmweb.pl/serial/Zwierz-2025-10050909"
+      },
+      "image": "https://fwcdn.pl/fpo/09/09/10050909/8202574.3.jpg",
+      "trailer": {
+        "youtubeId": "_L9Fr1ALeAA"
+      }
+    },
+    {
+      "title": "Emily w Paryżu (sezon 6)",
+      "kind": "Serial",
+      "where": "Netflix",
+      "genre": "komedia, romans",
+      "why": "Od 24.12. Finałowy sezon z Lily Collins, częściowo w Grecji i Monako; wszystkie dziesięć odcinków od razu.",
+      "url": "https://hdtvpolska.com/emily-w-paryzu-6-sezon-zwiastun-kiedy-premiera-netflix/",
+      "description": "W szóstym i ostatnim sezonie Emily staje przed wyborami, które wystawiają na próbę jej lojalność. Musi zdecydować między karierą, uczuciami i życiem, które zbudowała w Paryżu. Część akcji przenosi się do Grecji i Monako.",
+      "filmweb": {
+        "rating": 6.2,
+        "votes": 61000,
+        "url": "https://www.filmweb.pl/serial/Emily+w+Pary%C5%BCu-2020-832425"
+      },
+      "image": "https://fwcdn.pl/fpo/24/25/832425/7990601_2.3.jpg",
+      "trailer": {
+        "youtubeId": "dCWSe0Id0UI"
+      }
+    },
+    {
+      "title": "Morderstwa w Åre (sezon 2)",
+      "kind": "Serial",
+      "where": "Netflix",
+      "genre": "kryminał, thriller",
+      "why": "Od 27.12. Szwedzki kryminał według powieści Viveki Sten wraca z sześcioma nowymi odcinkami i dwiema sprawami.",
+      "url": "https://about.netflix.com/en/news/netflix-reveals-premiere-date-for-season-2-of-swedish-crime-hit-the-are-murders",
+      "description": "Akcja toczy się rok po pierwszym sezonie, tuż przed świętami. W górskim hotelu zostaje znaleziona martwa deweloperka, a niedługo później ginie młoda pracownica sezonowa. Hanna i Daniel prowadzą oba śledztwa, a ona coraz trudniej oddziela pracę od uczuć do partnera.",
+      "filmweb": {
+        "rating": 6,
+        "votes": 8100,
+        "url": "https://www.filmweb.pl/serial/Morderstwa+w+%C3%85re-2025-405107"
+      },
+      "image": "https://fwcdn.pl/fpo/51/07/405107/8164852.3.jpg"
+    },
+    {
+      "title": "Święty klejnot",
+      "kind": "Serial",
+      "where": "Prime Video",
+      "genre": "historyczny, dramat",
+      "why": "Od 05.12. Koreański serial historyczny z Ahn Bo-hyunem; w ten weekend dochodzą odcinki 9 i 10 z czternastu.",
+      "url": "https://www.primevideo.com/-/pl/detail/0JA6PFE0H7QRNM0XTD781M4577",
+      "description": "Rok 1258: królestwo Goryeo po trzech dekadach wojny z Mongołami stoi na skraju klęski. Władca wysyła elitarnych wojowników z wyspy Gangdo na kontynent po święty klejnot, w którym pokłada ostatnią nadzieję. Oddział przedziera się przez zrujnowany kraj, a jego tropem rusza groźna mongolska jednostka.",
+      "image": "https://fwcdn.pl/fpo/96/74/10089674/8267103.3.jpg",
+      "trailer": {
+        "youtubeId": "sYvkDqCOwJo"
+      }
+    },
+    {
+      "title": "Maxton Hall – Dwa światy (sezon 3)",
+      "kind": "Serial",
+      "where": "Prime Video",
+      "why": "Od 09.12. Finałowy sezon niemieckiego hitu o Ruby i Jamesie; wszystkie sześć odcinków jest już dostępnych.",
+      "url": "https://rozrywka.spidersweb.pl/maxton-hall-dwa-swiaty-3-sezon-kiedy-nowe-odcinki-harmonogram-prime-video",
+      "description": "Ruby zostaje zawieszona w prawach uczennicy Maxton Hall, przez co zagrożone jest jej miejsce w Oksfordzie. Początkowo podejrzewa, że stoi za tym James, przytłoczony zobowiązaniami wobec rodziny. Razem próbują dowieść jej niewinności, co wystawia na próbę przyjaźnie i ich związek.",
+      "filmweb": {
+        "rating": 7.1,
+        "votes": 6100,
+        "url": "https://www.filmweb.pl/serial/Maxton+Hall+Dwa+%C5%9Bwiaty-2024-10048705"
+      },
+      "image": "https://fwcdn.pl/fpo/87/05/10048705/8270061.3.jpg",
+      "trailer": {
+        "youtubeId": "DT_0VPfvDko"
+      }
+    },
+    {
+      "title": "12 12 12",
+      "kind": "Serial",
+      "where": "Apple TV",
+      "genre": "kryminał, akcja",
+      "why": "Od 13.11. Serial o skoku na skarbiec w Zurychu z Anthonym Mackiem i Jamiem Dornanem; cały sezon jest już dostępny.",
+      "url": "https://www.tvline.com/2323565/apple-tv-december-2026-movies-tv-shows-list/",
+      "description": "Skompromitowany agent FBI i amerykański zawodowy przestępca prowadzą grę w kotka i myszkę w całej Europie. Celem jest skarbiec banku pod Zurychem. Każdy odcinek rozgrywa się w trzech planach czasowych: dwanaście miesięcy przygotowań, dwanaście godzin skoku i dwanaście dni po nim.",
+      "filmweb": {
+        "rating": 6.1,
+        "votes": 198,
+        "url": "https://www.filmweb.pl/serial/12+12+12-2026-10089665"
+      },
+      "image": "https://fwcdn.pl/fpo/96/65/10089665/8273046.3.jpg",
+      "trailer": {
+        "youtubeId": "pWdt8WMCqnc"
+      }
+    },
+    {
+      "title": "Timberlake",
+      "kind": "Serial",
+      "where": "Apple TV",
+      "genre": "dokumentalny, muzyczny",
+      "why": "Od 11.12. Czteroczęściowy dokument o karierze Justina Timberlake'a, dostępny w całości.",
+      "url": "https://macdailynews.com/2026/11/23/apple-tv-announces-four-part-documentary-event-timberlake/",
+      "description": "Serial dokumentalny w reżyserii Fishera Stevensa obejmuje trzy dekady kariery Justina Timberlake'a w muzyce i popkulturze. Wykorzystuje niepokazywane wcześniej archiwa oraz rozmowy z rodziną, przyjaciółmi i współpracownikami. Sam artysta opowiada o drodze na szczyt, kontrowersjach i cenie życia w ciągłym biegu.",
+      "filmweb": {
+        "rating": 5.6,
+        "votes": 16,
+        "url": "https://www.filmweb.pl/serial/Timberlake-2026-10139894"
+      },
+      "image": "https://fwcdn.pl/fpo/98/94/10139894/8281481.3.jpg",
+      "trailer": {
+        "youtubeId": "sDMNuKvCXOc"
+      }
+    },
+    {
+      "title": "Avengers: Doomsday",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "akcja, sci-fi",
+      "why": "Od 16.12. Wielkie zgromadzenie bohaterów Marvela przeciwko Doktorowi Doomowi, którego gra Robert Downey Jr.",
+      "url": "https://rozrywka.spidersweb.pl/avengers-doomsday-zwiastun-trailer-finalowy-ostateczny-kiedy-polska-premiera-obsada-fabula",
+      "description": "Bohaterowie z trzech różnych uniwersów zostają wciągnięci w konflikt, od którego zależy ich przyszłość. Naprzeciw nich staje Victor von Doom, przeciwnik, z jakim żadne z nich dotąd się nie mierzyło. To pierwsza z dwóch części finału Sagi Multiwersum, prowadząca do filmu „Avengers: Secret Wars”.",
+      "filmweb": {
+        "rating": 5.9,
+        "votes": 7442,
+        "url": "https://www.filmweb.pl/film/Avengers%3A+Doomsday-2026-10016660"
+      },
+      "image": "https://fwcdn.pl/fpo/66/60/10016660/8260205.3.jpg",
+      "trailer": {
+        "youtubeId": "E1QB3WVpPrM"
+      }
+    },
+    {
+      "title": "Diuna: Część trzecia",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "sci-fi",
+      "why": "Od 16.12. Denis Villeneuve zamyka trylogię: Paul Atryda jest imperatorem i mierzy się ze skutkami własnych decyzji.",
+      "url": "https://www.warnerbros.pl/filmy/diuna-cz-trzecia",
+      "description": "Akcja toczy się blisko dwadzieścia lat po tym, jak Paul Atryda przejął władzę nad Imperium. Święta wojna Fremenów prowadzona w jego imieniu ogarnęła galaktykę, a wokół tronu narasta spisek. Paul musi zmierzyć się z konsekwencjami swoich wyborów i zagrożeniem dla najbliższych.",
+      "filmweb": {
+        "rating": 7.2,
+        "votes": 5200,
+        "url": "https://www.filmweb.pl/film/Diuna%3A+Cz%C4%99%C5%9B%C4%87+trzecia-2026-10068059"
+      },
+      "image": "https://fwcdn.pl/fpo/80/59/10068059/8274461.3.jpg",
+      "trailer": {
+        "youtubeId": "Ob8NI2sus-4"
+      }
+    },
+    {
+      "title": "Jumanji: Wielka ucieczka",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "fantasy, przygodowy",
+      "why": "Od 25.12. Finał serii z Dwayne'em Johnsonem, Kevinem Hartem i Jackiem Blackiem: tym razem to gra wdziera się do prawdziwego świata.",
+      "url": "https://www.rankino.pl/premiery/jumanji-wielka-ucieczka",
+      "description": "Bohaterowie wydostali się już z gry, ale Jumanji nie daje o sobie zapomnieć. Tym razem to sama gra przenika do rzeczywistości i zamienia codzienne życie w serię nieprzewidywalnych wyzwań. To ostatnia część serii z tą obsadą, ponownie w reżyserii Jake'a Kasdana.",
+      "filmweb": {
+        "rating": 5.8,
+        "votes": 40,
+        "url": "https://www.filmweb.pl/film/Jumanji:+Wielka+ucieczka-2026-10092842"
+      },
+      "image": "https://fwcdn.pl/fpo/28/42/10092842/8274023.3.jpg",
+      "trailer": {
+        "youtubeId": "LdU4UFjc_j4"
+      }
+    },
+    {
+      "title": "Kroniki lasu. Wildwood",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "animacja, fantasy",
+      "why": "Od dziś. Poklatkowa animacja fantasy studia Laika w reżyserii Travisa Knighta, także dla młodszych widzów.",
+      "url": "https://www.filmweb.pl/film/Kroniki+lasu.+Wildwood-2026-10062007",
+      "description": "Nastoletnia Prue rusza do lasu za wronami, które porwały jej młodszego brata. Po drugiej stronie trafia do ukrytego, magicznego świata, w którym żyją gadające zwierzęta i ludzie posługujący się czarami.",
+      "filmweb": {
+        "rating": 7.9,
+        "votes": 1300,
+        "url": "https://www.filmweb.pl/film/Kroniki+lasu.+Wildwood-2026-10062007"
+      },
+      "image": "https://fwcdn.pl/fpo/20/07/10062007/8284869.3.jpg",
+      "trailer": {
+        "youtubeId": "SToga7b105Y"
+      }
+    },
+    {
+      "title": "Przez ścianę",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "melodramat",
+      "why": "Od dziś. Oparty na faktach melodramat Macieja Sobieszczańskiego z Marią Dębską i Jakubem Gierszałem, laureat Złotych Lwów w Gdyni.",
+      "url": "https://www.filmweb.pl/film/Przez+%C5%9Bcian%C4%99-2026-10058563",
+      "description": "Jesienią 1947 roku Wiesława Pajdak trafia do więzienia na Rakowieckiej za działalność w antykomunistycznym podziemiu. Niedługo potem w sąsiedniej celi zostaje osadzony Jerzy Śmiechowski. Zaczynają rozmawiać, stukając w ścianę alfabetem Morse'a.",
+      "filmweb": {
+        "rating": 7.4,
+        "votes": 1300,
+        "url": "https://www.filmweb.pl/film/Przez+%C5%9Bcian%C4%99-2026-10058563"
+      },
+      "image": "https://fwcdn.pl/fpo/85/63/10058563/8276620.3.jpg",
+      "trailer": {
+        "youtubeId": "z7DipVBBsl8"
+      }
+    },
+    {
+      "title": "Club Kid",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "dramat, komedia",
+      "why": "Od dziś. Komediodramat, który Jordan Firstman napisał, wyreżyserował i w którym gra główną rolę; w obsadzie Cara Delevingne.",
+      "url": "https://www.filmweb.pl/film/Club+Kid-2026-10120909",
+      "description": "Peter od lat żyje nocnym życiem Nowego Jorku jako promotor imprez i unika wszelkich zobowiązań. Pewnego dnia w jego drzwiach staje dziesięcioletni Arlo, syn, o którego istnieniu nie miał pojęcia. Chłopiec po śmierci matki potrzebuje opieki, więc Peter musi zmierzyć się z rolą ojca.",
+      "filmweb": {
+        "rating": 7.6,
+        "votes": 1200,
+        "url": "https://www.filmweb.pl/film/Club+Kid-2026-10120909"
+      },
+      "image": "https://fwcdn.pl/fpo/09/09/10120909/8279986.3.jpg",
+      "trailer": {
+        "youtubeId": "uSDJEVOqxeU"
+      }
+    },
+    {
+      "title": "Król królów",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "animacja, familijny",
+      "why": "Od dziś. Familijna animacja o życiu Jezusa, oparta na opowieści Charlesa Dickensa.",
+      "url": "https://www.filmweb.pl/film/Kr%C3%B3l+kr%C3%B3l%C3%B3w-2025-10053669/dates",
+      "description": "Ojciec opowiada synowi historię życia Jezusa. Wyobraźnia chłopca sprawia, że opowieść ożywa, a on sam towarzyszy Jezusowi w drodze pełnej cudów i trudnych prób.",
+      "filmweb": {
+        "rating": 6.5,
+        "votes": 67,
+        "url": "https://www.filmweb.pl/film/The+King+of+Kings-2025-10053669"
+      },
+      "image": "https://fwcdn.pl/fpo/36/69/10053669/8274078.3.jpg",
+      "trailer": {
+        "youtubeId": "9lDccxBx-58"
+      }
+    },
+    {
+      "title": "Òpi",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "horror",
+      "why": "Od dziś. Kaszubski folk horror Marty Giec z Wiktorią Kruszczyńską, Magdaleną Boczarską i Gabrielą Muskałą.",
+      "url": "https://www.filmweb.pl/film/%C3%92pi-2026-10093448",
+      "description": "Osiemnastoletnia Trina marzy o wyrwaniu się spod wpływu toksycznej matki. Gdy do domu przyjeżdżają ciotka Helena i sparaliżowana babcia Regina, codzienność zaczyna mieszać się z kaszubskimi wierzeniami i koszmarami dziewczyny.",
+      "image": "https://fwcdn.pl/fpo/34/48/10093448/8269001.3.jpg",
+      "trailer": {
+        "youtubeId": "5C2-o1p9jxc"
+      }
+    },
+    {
+      "title": "Wiklinowy mąż",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "komedia romantyczna, fantasy",
+      "why": "Od 11.12. Olivia Colman zamawia sobie męża z wikliny, a gra go Alexander Skarsgård.",
+      "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008",
+      "description": "W małej nadmorskiej wiosce samotna rybaczka jest wyśmiewana przez sąsiadów, bo nie ma męża. Zleca więc miejscowemu koszykarzowi, żeby uplótł jej go z wikliny. Wiklinowy mężczyzna ożywa, a jego obecność budzi w zamkniętej społeczności zazdrość i fascynację.",
+      "filmweb": {
+        "rating": 6.8,
+        "votes": 2100,
+        "url": "https://www.filmweb.pl/film/Wiklinowy+m%C4%85%C5%BC-2026-10108008"
+      },
+      "image": "https://fwcdn.pl/fpo/80/08/10108008/8279451.3.jpg",
+      "trailer": {
+        "youtubeId": "MJOEqYrr_LY"
+      }
+    },
+    {
+      "title": "Asteriks i Obeliks: Królestwo Nubii",
+      "kind": "Film",
+      "where": "Kino",
+      "genre": "animacja, familijny",
+      "why": "Od 04.12. Nowa animowana przygoda Galów dla całej rodziny, tym razem z wyprawą do Nubii.",
+      "url": "https://www.rankino.pl/premiery/grudzien-2026",
+      "description": "Ostatnia galijska wioska wciąż opiera się Rzymianom dzięki magicznemu napojowi druida. Przez pomyłkę do wywaru trafia eliksir młodości i większość mieszkańców zamienia się w dzieci. Asteriks, Obeliks i Idefiks ruszają daleko na południe, do królestwa Nubii, po nasiono baobabu potrzebne do antidotum.",
+      "filmweb": {
+        "rating": 6.6,
+        "votes": 599,
+        "url": "https://www.filmweb.pl/film/Asteriks+i+Obeliks%3A+Kr%C3%B3lestwo+Nubii-2026-10053410"
+      },
+      "image": "https://fwcdn.pl/fpo/34/10/10053410/8271988.3.jpg",
+      "trailer": {
+        "youtubeId": "0S5foqi9y40"
+      }
+    }
+  ]
+}
