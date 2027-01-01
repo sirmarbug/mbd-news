@@ -1,0 +1,160 @@
+{
+  "date": "2027-01-01",
+  "title": "Codziennik AI",
+  "readingMinutes": 5,
+  "sections": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "items": [
+        {
+          "title": "Akcje Apple zamknęły 2026 rok wzrostem o 24 procent",
+          "summary": "Akcje Apple zakończyły ostatnią sesję 2026 roku kursem 337,33 dolara, co oznacza wzrost o 24,08 proc. w skali roku, prawie trzy razy więcej niż w 2025 roku (8,56 proc.). To czwarty z rzędu rok wzrostów, a od końca 2022 roku kurs zyskał blisko 160 proc. W gronie „Wspaniałej Siódemki” Apple wypadł najlepiej, przed Amazonem (+16,98 proc.), a Nvidia straciła 27,69 proc. Wartość rynkowa firmy na koniec roku wyniosła 4,9 bln dolarów, co daje jej pozycję najcenniejszej spółki giełdowej. 14 października Apple po raz pierwszy zamknął sesję z wyceną powyżej 5 bln dolarów. Od odejścia Tima Cooka, którego 1 września zastąpił John Ternus, kurs wzrósł o 6,46 proc.",
+          "sources": [
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014"
+            }
+          ]
+        },
+        {
+          "title": "Sąd sam przejrzy 50 spornych dokumentów Apple w sprawie z Epic Games",
+          "summary": "Sędzia Thomas Hixson nakazał Apple i Epic Games przekazanie sądowi 50 przykładowych dokumentów, które sędzia przejrzy sam, bez udziału stron. Chodzi o spór o setki dokumentów, które Apple wcześniej uznał za nieistotne, a wśród których mają być m.in. zestawienia zysków i strat App Store. Epic przeanalizował próbkę 3808 dokumentów i twierdzi, że co najmniej 390, czyli nieco ponad 10 proc., powinno było trafić do niego. Apple w piśmie z 22 grudnia, powołując się na analizę profesora MIT, wylicza ten odsetek na około 2,74 proc. Według serwisu postanowienie sędziego nie przesądza o winie Apple.",
+          "sources": [
+            {
+              "name": "MacDailyNews",
+              "url": "https://macdailynews.com/2026/12/31/judge-orders-physical-review-of-50-disputed-apple-documents-in-epic-games-battle/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ai",
+      "name": "AI",
+      "items": [
+        {
+          "lead": true,
+          "title": "Anthropic odparł próby włamania w czasie ataku na Google",
+          "summary": "Anthropic wykrył i udaremnił próby włamania do swoich systemów podobne do tych, które ujawnił Google, podała agencja Reuters, powołując się na osobę znającą sprawę. Według tego źródła nic nie zostało skradzione, a kod, dane klientów i pracowników, modele ani ich wagi nie zostały naruszone. Google poinformował wcześniej, że 24 i 25 grudnia napastnik ukradł kod dwóch niedawno wydanych modeli, Gemini 4 Hydrogen i Gemini 4 Carbon. Prezes Anthropic Dario Amodei napisał na X, że firma uniknęła skutków „ataków z tego tygodnia”, ale duża część zasługi to szczęście. Zapowiedział, że w styczniu Anthropic jeszcze mocniej przesunie najlepszych inżynierów do zespołów bezpieczeństwa, i zaapelował do branży o większe inwestycje w ochronę, nawet kosztem wolniejszego rozwoju modeli. Reuters nie ustalił, czy za oboma incydentami stoi ten sam sprawca.",
+          "sources": [
+            {
+              "name": "TimesLIVE (Reuters)",
+              "url": "https://www.timeslive.co.za/news/business/2026-12-31-anthropic-saw-unsuccessful-hacking-attempts-around-same-time-as-google-ai-breach/"
+            },
+            {
+              "name": "AI Affairs",
+              "url": "https://www.aiaffairs.com/news/anthropic-break-in-attempts-google-gemini-code-theft/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gry-wideo",
+      "name": "Gry wideo",
+      "items": [
+        {
+          "title": "PAYDAY 3 za darmo w Epic Games Store przez cały tydzień",
+          "summary": "PAYDAY 3 to szesnasta i ostatnia „gra niespodzianka” świątecznej akcji Epic Games Store. Można ją odebrać za darmo od 31 grudnia 2026 roku, godz. 8:00 czasu pacyficznego, do 7 stycznia 2027 roku, czyli przez cały tydzień zamiast zwykłych 24 godzin. Odebrana kopia zostaje na koncie na stałe, a instalacja nie jest wymagana. To kooperacyjna strzelanka o napadach od studia Starbreeze dla jednego do czterech graczy, wydana we wrześniu 2023 roku. Za darmo jest tylko podstawowa wersja na PC, bez dodatków i bez wersji konsolowych.",
+          "sources": [
+            {
+              "name": "Respect My Region",
+              "url": "https://respectmyregion.com/payday-3-free-epic-mystery-game"
+            }
+          ]
+        },
+        {
+          "title": "Osiem gier, w tym cztery jRPG, zniknęło z Xbox Game Pass",
+          "summary": "31 grudnia Microsoft usunął z Xbox Game Pass osiem gier, co jest ostatnią zaplanowaną zmianą w katalogu w 2026 roku. Z usługi zniknęły Arkheron, Brews & Bastards, Final Fantasy, House Flipper, Legend of Mana, Nickelodeon All-Star Brawl 2, Trials of Mana i Visions of Mana. Cztery z nich to japońskie gry RPG: Final Fantasy (w wersji Pixel Remaster) i trzy gry z serii Mana. Arkheron po zamknięciu Bonfire Studios zostanie trwale wyłączony. Microsoft nie ogłosił jeszcze gier, które trafią do Game Pass w 2027 roku.",
+          "sources": [
+            {
+              "name": "Geo TV",
+              "url": "https://www.geo.tv/latest/696626-xbox-game-pass-removes-eight-games-on-december-31-including-four-jrpgs"
+            },
+            {
+              "name": "Screen Rant",
+              "url": "https://screenrant.com/xbox-game-pass-games-leaving-december-31-2026/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja",
+      "items": [
+        {
+          "title": "Od 1 stycznia wyższe kary za brak OC, od 18 stycznia rejestracja w mObywatelu",
+          "summary": "Od 1 stycznia 2027 roku płaca minimalna wynosi 4950 zł brutto, a razem z nią rosną kary Ubezpieczeniowego Funduszu Gwarancyjnego za brak polisy OC. Właściciel samochodu osobowego zapłaci do 1980 zł przy przerwie do trzech dni, do 4950 zł przy przerwie od 4 do 14 dni i do 9900 zł przy dłuższej. UFG może wykryć brak polisy w swoim systemie, bez kontroli drogowej. Od 18 stycznia, według Ministerstwa Infrastruktury, auto będzie można zarejestrować przez aplikację mObywatel, a wizyta w urzędzie pozostanie możliwa. Norma Euro 7 obejmie wszystkie nowe osobówki i lekkie auta dostawcze rejestrowane w UE od 29 listopada 2027 roku, ale nie dotyczy aut już jeżdżących.",
+          "sources": [
+            {
+              "name": "RMF24",
+              "url": "https://www.rmf24.pl/fakty/polska/news-wazne-zmiany-dla-kierowcow-w-2027-roku-juz-od-1-stycznia-trz,nIdn,1032059"
+            }
+          ]
+        },
+        {
+          "title": "USA zamykają rynek dla aut chińskich firm od 1 stycznia",
+          "summary": "Od 1 stycznia 2027 roku firmy kontrolowane z Chin nie mogą sprzedawać samochodów w USA, na mocy ustawy Connected Vehicle Security Act (H.R. 8730). Izba Reprezentantów przyjęła ją 17 grudnia stosunkiem głosów 405 do 7, a według urzędnika Białego Domu cytowanego przez Reutersa prezydent Donald Trump podpisał ją 30 grudnia. Zakaz ma obowiązywać 15 lat, do 30 grudnia 2041 roku. Serwis EVXL uznał go za najważniejsze wydarzenie roku w branży aut elektrycznych. Według EVXL BYD sprzedał w 2025 roku 2,26 mln aut w pełni elektrycznych, a Tesla 1,64 mln.",
+          "sources": [
+            {
+              "name": "EVXL",
+              "url": "https://evxl.co/2026/12/31/ev-industry-2026-year-in-review-10-stories"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauka",
+      "name": "Nauka",
+      "items": [
+        {
+          "title": "Zegary wieloionowe zmierzyły czas z dokładnością do 17 miejsc po przecinku",
+          "summary": "Fizycy z Instytutu Weizmanna w Izraelu zbudowali dwa optyczne zegary wieloionowe, jeden na sześciu jonach strontu, drugi na jednym, trzech lub dziewięciu jonach wapnia. Przez łącznie około 170 godzin mierzyli stosunek częstotliwości obu zegarów i ustalili go z dokładnością do 17 miejsc po przecinku. Zegarom jednojonowym dojście do 18 miejsc zajęło około trzech miesięcy. Wyniki opublikowano w Physical Review Letters. Kierujący laboratorium prof. Roee Ozeri mówi, że to jeden z najdokładniejszych pomiarów jakiejkolwiek wielkości fizycznej. Zegary optyczne mogą zostać oficjalnym wzorcem czasu już w 2030 roku.",
+          "sources": [
+            {
+              "name": "BrightSurf (Instytut Weizmanna)",
+              "url": "https://www.brightsurf.com/news/1EOM6YQL/just-a-second.html"
+            }
+          ]
+        },
+        {
+          "title": "Naukowcy odkryli, jak słodkie białko z afrykańskiego owocu oszukuje receptor smaku",
+          "summary": "Badacze z Instytutu Zuckermana Uniwersytetu Columbia pokazali, jak taumatyna, białko z zachodnioafrykańskiego owocu, aktywuje ludzki receptor słodkiego smaku. Taumatyna jest ponad 60 razy większa od cząsteczki cukru i według badaczy, w przeliczeniu na cząsteczkę, ponad 100 tys. razy słodsza od cukru stołowego. Jest za duża, by wejść do „kieszeni” receptora, w której wiążą się cukry i słodziki, dlatego przyczepia się do kilku jego części i zamyka ją od zewnątrz. Zespół użył mikroskopii krioelektronowej, a wyniki opublikował 31 grudnia w Cell. Odkrycie może pomóc w projektowaniu białkowych słodzików.",
+          "sources": [
+            {
+              "name": "BrightSurf (Uniwersytet Columbia)",
+              "url": "https://www.brightsurf.com/news/1GRY2KX8/much-sweeter-than-sugar-fruit-protein-gives-up-secrets.html"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inne",
+      "name": "Inne, dobre wieści",
+      "items": [
+        {
+          "title": "Świat powitał 2027 rok fajerwerkami i dronami",
+          "summary": "Auckland i Sydney jako pierwsze duże miasta powitały 2027 rok, a jeszcze wcześniej zrobiło to Kiritimati. W Sydney z mostu Harbour Bridge, opery i barek wystrzelono ponad 9,9 t fajerwerków w 12-minutowym pokazie. Fortunato Foti, którego rodzinna firma przygotowała pokaz, powiedział, że to największy północny pokaz od 30 lat jej działalności. W emiracie Ras al-Chajma w ZEA zaplanowano 15-minutowy pokaz „New Horizons” z 4 tys. dronów i, jak zapowiadali organizatorzy, największym pociskiem pirotechnicznym w historii, w ramach próby bicia rekordu Guinnessa. Świętowano też m.in. w Bangkoku, na Wielkim Murze w Badalingu i przy Burdż Chalifa w Dubaju.",
+          "sources": [
+            {
+              "name": "PBS NewsHour",
+              "url": "https://www.pbs.org/newshour/world/photos-world-greets-2027-with-spectacular-fireworks-and-celebrations"
+            },
+            {
+              "name": "Gulf News",
+              "url": "https://gulfnews.com/uae/government/ras-al-khaimah-to-welcome-2027-with-worlds-largest-fireworks-shell-and-4000-drones-1.500788522"
+            },
+            {
+              "name": "Emirates 24|7",
+              "url": "https://www.emirates247.com/uae/in-pictures-ras-al-khaimahs-record-setting-new-year-2027-celebrations/9453"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
