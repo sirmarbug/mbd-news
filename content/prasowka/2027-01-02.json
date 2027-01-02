@@ -1,0 +1,102 @@
+{
+  "date": "2027-01-02",
+  "title": "Codziennik AI",
+  "readingMinutes": 3,
+  "sections": [
+    {
+      "id": "apple",
+      "name": "Apple",
+      "items": [
+        {
+          "title": "Apple przerwało 19-letnią tradycję corocznego iPhone’a",
+          "summary": "Według MacRumors Apple w 2026 roku po raz pierwszy od 2007 roku nie wydało nowej generacji standardowego iPhone’a. We wrześniu 2026 zadebiutowały iPhone 18 Pro, iPhone 18 Pro Max i składany iPhone Duo, ale bez podstawowego iPhone’a 18. Najnowszym standardowym modelem pozostaje iPhone 17, a w marcu 2026 dołączył do niego iPhone 17e. Nieoficjalnie, według Marka Gurmana z Bloomberga, iPhone 18 i iPhone 18e mają się pojawić około lutego lub marca 2027, czyli 17–18 miesięcy po iPhonie 17. Podstawowy model ma dostać czip A20, modem C2 i więcej pamięci.",
+          "sources": [
+            {
+              "name": "MacRumors",
+              "url": "https://www.macrumors.com/2027/01/01/apple-just-broke-a-tradition-of-19-years/"
+            }
+          ]
+        },
+        {
+          "title": "Apple TV w styczniu: Neuromancer, serial z Hugh Lauriem i dokument o Fleetwood Mac",
+          "summary": "Serwis 9to5Mac zebrał styczniowe premiery Apple TV: trzy nowe seriale i film dokumentalny. 6 stycznia startuje kryminał „The Wanted Man” z Hugh Lauriem w roli szefa przestępczego Felixa Carmichaela, który zostaje zdradzony i trafia do więzienia. 22 stycznia zadebiutuje serial science fiction „Neuromancer” z Callumem Turnerem jako Case’em i Brianą Middleton jako Molly. 27 stycznia pojawi się komedia „She’s Fine” z Elizabeth Banks, a 29 stycznia dokument „Fleetwood Mac: The Chain” w reżyserii Franka Marshalla. Według 9to5Mac Apple TV kosztuje 14,99 dolara miesięcznie.",
+          "sources": [
+            {
+              "name": "9to5Mac",
+              "url": "https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "motoryzacja",
+      "name": "Motoryzacja",
+      "items": [
+        {
+          "title": "Geely sprzedało w 2026 roku rekordowe 3,12 mln aut i celuje w 3,5 mln",
+          "summary": "Geely Auto sprzedało w 2026 roku 3 120 533 samochody, o 3,17 proc. więcej niż rok wcześniej, co jest rekordem firmy, choć oznacza realizację celu 3,45 mln tylko w 90,45 proc. W samym grudniu sprzedaż wyniosła 262 632 auta, o 10,9 proc. więcej rok do roku. Auta elektryczne i hybrydowe (NEV) stanowiły 62,8 proc. sprzedaży, a eksport po raz pierwszy przekroczył milion sztuk i wyniósł 1 080 242 auta, o 157 proc. więcej. Sprzedaż w Chinach spadła natomiast o 21,66 proc. Na 2027 rok Geely wyznaczyło cel 3,5 mln aut, przy czym marka Zeekr ma sprzedać 420 tys., a Lynk & Co już tylko 300 tys.",
+          "sources": [
+            {
+              "name": "CnEVPost",
+              "url": "https://cnevpost.com/2027/01/01/geely-sales-dec-2026-sets-2027-sales-target"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nauka",
+      "name": "Nauka",
+      "items": [
+        {
+          "lead": true,
+          "title": "ATLAS w CERN mógł po raz pierwszy zobaczyć ślady instantonów",
+          "summary": "Współpraca ATLAS przy Wielkim Zderzaczu Hadronów w CERN zaobserwowała nadmiar zderzeń protonów, w których cząstki rozlatują się bardzo równomiernie we wszystkich kierunkach. To możliwy ślad procesów z udziałem instantonów chromodynamiki kwantowej, przewidzianych około 50 lat temu i nigdy wcześniej nie zaobserwowanych bezpośrednio. Do analizy użyto sieci neuronowej wytrenowanej na rozpoznawanie zwykłych zderzeń. W pracy uczestniczyli fizycy z Bonn, Oksfordu i Pragi, a wyniki opisano w preprincie w serwisie arXiv. Według badaczy wynik jest zgodny z Modelem Standardowym, a kolejnym krokiem będzie sprawdzenie innych typów zderzeń.",
+          "sources": [
+            {
+              "name": "ScienceDaily",
+              "url": "https://www.sciencedaily.com/releases/2026/12/261215010435.htm"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pilka-nozna",
+      "name": "Piłka nożna",
+      "items": [
+        {
+          "title": "Leeds pokonało Everton 3:1 na otwarcie roku w Premier League",
+          "summary": "Leeds United wygrało w noworocznym meczu Premier League z Evertonem 3:1. Gospodarze rozstrzygnęli spotkanie w pierwszej połowie: gole strzelili Okafor w 9. minucie, Longstaff w 24. i Calvert-Lewin w 45. Honorowego gola dla Evertonu zdobył Alcaraz w 81. minucie. Mecz obejrzało 37 060 widzów. Według tabeli po meczach z 27 grudnia 2026 Leeds zajmowało szóste miejsce z 27 punktami.",
+          "sources": [
+            {
+              "name": "Football Web Pages",
+              "url": "https://www.footballwebpages.co.uk/premier-league/fixtures-results"
+            },
+            {
+              "name": "Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inne",
+      "name": "Inne, dobre wieści",
+      "items": [
+        {
+          "title": "Łódka uczniów z Karoliny Północnej przepłynęła Atlantyk i dotarła do Kornwalii",
+          "summary": "Miniaturowa łódka „Mr. Boat-Jangles”, zbudowana przez uczniów Newport Middle School w Karolinie Północnej, po 197 dniach rejsu przez Atlantyk wyrzucona została na plażę w Kornwalii. Znalazła ją rodzina Farrellych z Londynu. Łódkę zwodowano około 40 mil od Morehead City z kutra rybackiego Welder’s Ark, którym dowodzi kapitan Dale Britt. Projekt był częścią programu organizacji non-profit Educational Passages, a nad pracą uczniów czuwał nauczyciel przyrody Todd Stehle. Rodzina zabrała łódkę do Londynu i zamierza skontaktować się ze szkołą.",
+          "sources": [
+            {
+              "name": "Good News Network",
+              "url": "https://www.goodnewsnetwork.org/middle-schools-mini-sailboat-project-mr-boat-jangles-completes-197-day-trip-lands-in-england/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
